@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Архив работ: сайты, Telegram-боты, скрипты</title>
+  <meta name="description" content="Выполненные проекты: сайты, Telegram-боты и скрипты автоматизации с указанием стека, стоимости и сроков.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Crect width='24' height='24' rx='5' fill='%23141413'/%3E%3Crect x='5' y='5' width='6' height='6' rx='1' fill='%23F6F6F4'/%3E%3Crect x='13' y='5' width='6' height='6' rx='1' fill='%237CC4A8'/%3E%3Crect x='5' y='13' width='6' height='6' rx='1' fill='%237C7B76'/%3E%3Crect x='13' y='13' width='6' height='6' rx='1' fill='%23F6F6F4'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('portfolio-theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header container">
+      <div class="header-eyebrow-row">
+        <span class="header-eyebrow">АРХИВ ПРОЕКТОВ</span>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Переключить цветовую тему" aria-pressed="false">
+          <svg class="theme-icon theme-icon-moon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M13.5 9.8A5.8 5.8 0 0 1 6.2 2.5a5.8 5.8 0 1 0 7.3 7.3Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+          </svg>
+          <svg class="theme-icon theme-icon-sun" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.35"/>
+            <path d="M8 1.5V3M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+          </svg>
+          <span id="theme-toggle-label">Тёмная</span>
+        </button>
+      </div>
+
+      <h1 class="site-title">Архив работ: сайты, Telegram-боты, скрипты</h1>
+      <p class="site-subtitle">Выполненные проекты с фактической стоимостью, сроками разработки и кратким разбором задачи.</p>
+    </header>
+
+    <div class="filter-wrapper container">
+      <nav class="filter-bar" role="tablist" aria-label="Фильтр проектов по категориям">
+        <button class="filter-tab" type="button" role="tab" aria-selected="true" data-filter="all" id="tab-all">
+          <span class="tab-label">Все</span>
+          <span class="tab-count" data-count-for="all">0</span>
+        </button>
+        <button class="filter-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-filter="sites" id="tab-sites">
+          <span class="tab-label">Сайты и лендинги</span>
+          <span class="tab-count" data-count-for="sites">0</span>
+        </button>
+        <button class="filter-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-filter="bots" id="tab-bots">
+          <span class="tab-label">Telegram-боты</span>
+          <span class="tab-count" data-count-for="bots">0</span>
+        </button>
+        <button class="filter-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-filter="scripts" id="tab-scripts">
+          <span class="tab-label">Скрипты и парсеры</span>
+          <span class="tab-count" data-count-for="scripts">0</span>
+        </button>
+        <span id="tab-indicator" class="tab-indicator" aria-hidden="true"></span>
+      </nav>
+    </div>
+
+    <main class="main-content container">
+      <div id="projects-grid" class="projects-grid" role="tabpanel" aria-labelledby="tab-all"></div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p id="empty-state-text" class="empty-state-text">В этом разделе пока нет опубликованных работ.</p>
+        <button id="reset-filter-btn" class="reset-filter-btn" type="button">Показать все проекты</button>
+      </div>
+    </main>
+
+    <footer class="site-footer container">
+      <p class="footer-note">Архив выполненных работ · Стоимость и сроки указаны по фактическим задачам</p>
+    </footer>
+  </div>
+
+  <dialog id="project-modal" class="project-modal" aria-labelledby="modal-title">
+    <div id="modal-surface" class="modal-surface">
+      <div class="modal-header">
+        <div class="modal-header-left">
+          <span class="category-dot" aria-hidden="true"></span>
+          <span id="modal-category" class="modal-category"></span>
+        </div>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Закрыть окно">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3.5 3.5L12.5 12.5M12.5 3.5L3.5 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <h2 id="modal-title" class="modal-title"></h2>
+
+        <dl class="modal-specs">
+          <div class="spec-cell">
+            <dt>Стоимость</dt>
+            <dd id="modal-price" class="spec-price"></dd>
+          </div>
+          <div class="spec-cell">
+            <dt>Срок</dt>
+            <dd id="modal-duration" class="spec-mono"></dd>
+          </div>
+          <div class="spec-cell spec-cell-wide">
+            <dt>Стек</dt>
+            <dd id="modal-stack" class="spec-mono"></dd>
+          </div>
+        </dl>
+
+        <div id="modal-preview" class="modal-preview"></div>
+
+        <section class="modal-section">
+          <h3 class="modal-section-title">Что было нужно</h3>
+          <p id="modal-needed" class="modal-text"></p>
+        </section>
+
+        <section class="modal-section">
+          <h3 class="modal-section-title">Что сделано</h3>
+          <ul id="modal-done" class="modal-list"></ul>
+        </section>
+
+        <div id="modal-links" class="modal-links" hidden>
+          <a id="modal-demo-link" class="ext-link" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            <span>Открыть демо</span>
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a id="modal-code-link" class="ext-link" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            <span>Исходный код</span>
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+              <path d="M4 10L10 4M10 4H5M10 4V9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="data/projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
