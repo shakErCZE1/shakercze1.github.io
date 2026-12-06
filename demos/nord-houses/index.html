@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NORD HOUSES — Каталог проектов частных жилых домов</title>
+  <meta name="description" content="Демо-версия архитектурного каталога типовых проектов частных жилых домов с переключением комплектаций, фото фасадов, SVG-планировками и расчётом сметы под участок.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none'%3E%3Crect width='32' height='32' rx='3' fill='%231F3D33' stroke='%23B85D3B' stroke-width='1.5'/%3E%3Cpath d='M5 16L16 7L27 16' stroke='%23F6F3EC' stroke-width='2' stroke-linecap='square'/%3E%3Cpath d='M8 14.5V25H24V14.5' stroke='%23F6F3EC' stroke-width='1.75'/%3E%3Crect x='13.5' y='17.5' width='5' height='7.5' stroke='%23B85D3B' stroke-width='1.5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="NORD HOUSES — наверх страницы">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="0.75" y="0.75" width="26.5" height="26.5" rx="2" fill="#162D25" stroke="#4D6E61" stroke-width="1.25"/>
+          <path d="M4.5 14L14 6.5L23.5 14" stroke="#B85D3B" stroke-width="1.9" stroke-linecap="square"/>
+          <path d="M7 12.5V22H21V12.5" stroke="#F6F3EC" stroke-width="1.5"/>
+          <line x1="14" y1="15" x2="14" y2="22" stroke="#F6F3EC" stroke-width="1.4"/>
+          <line x1="10.5" y1="18" x2="17.5" y2="18" stroke="#B85D3B" stroke-width="1.2"/>
+        </svg>
+        <span class="brand-copy">
+          <span class="brand-name">NORD HOUSES</span>
+          <span class="brand-sub">Архитектурное бюро</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a href="#catalog" class="nav-link">Каталог</a>
+        <a href="#specs-matrix" class="nav-link">Комплектации</a>
+        <a href="#wall-systems" class="nav-link">Стеновые узлы</a>
+        <a href="#site-calc" class="nav-link">Смета</a>
+        <a href="#contacts" class="nav-link">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+74950123456" class="header-phone" aria-label="Демо-телефон +7 (495) 012-34-56">+7 (495) 012-34-56</a>
+
+        <button type="button" class="btn btn-header-secondary btn-sm" id="open-quick-calc">Быстрый расчёт</button>
+        <button type="button" class="btn btn-primary btn-sm" id="open-callback-btn">Заказать звонок</button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Открыть меню навигации"
+        >
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M2.5 5H15.5M2.5 9H15.5M2.5 13H15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="header-mobile-bar">
+      <div class="container header-mobile-inner">
+        <a href="tel:+74950123456" class="header-phone">+7 (495) 012-34-56</a>
+        <button type="button" class="btn btn-header-secondary btn-xs" id="mobile-quick-calc">Быстрый расчёт</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img
+          src="assets/img/nh-232.jpg"
+          alt="Загородный дом NORD HOUSES в сосновом лесу"
+          class="hero-bg-img"
+          fetchpriority="high"
+          decoding="async"
+        >
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-kicker">Архитектурное бюро загородного домостроения</div>
+          <h1 id="hero-title">Частные дома с архитектурой, в которой хочется жить</h1>
+          <p class="hero-lead">
+            Готовые архитектурные серии от 94 до 232 м² в газобетоне, клеёном брусе и камерном каркасе — с выверенными планировками, фиксированной сметой и привязкой к рельефу участка.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary btn-hero">Смотреть каталог проектов</a>
+            <button type="button" class="btn btn-hero-ghost btn-hero" id="hero-quick-calc" data-open-quick-calc="true">Быстрый расчёт</button>
+          </div>
+        </div>
+
+        <div class="hero-foot">
+          <div class="hero-foot-metrics">
+            <span>8 типовых серий 94–232 м²</span>
+            <span>3 конструктивные технологии</span>
+            <span>Прозрачная поэтапная смета</span>
+          </div>
+          <span class="hero-foot-caption">Резиденция «Селигер 232» · газобетон и термоясень</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="catalog-top">
+          <div class="catalog-heading">
+            <div class="eyebrow">Серийная архитектура · 94–232 м²</div>
+            <h2 id="catalog-title">Коллекция типовых проектов</h2>
+            <p class="catalog-lead">
+              8 серийных проектов в газобетоне, каркасе и клеёном брусе: наведите на фасад, чтобы открыть планировку, или переключите контур комплектации.
+            </p>
+          </div>
+
+          <div class="global-tier-box" aria-label="Базовая комплектация каталога">
+            <span class="control-label">Отображать контур:</span>
+            <div class="segmented global-tier-switch" id="global-tier-switch" role="group" aria-label="Выбор базовой комплектации">
+              <button type="button" class="seg-btn" data-tier="box" aria-pressed="false">Коробка и кровля</button>
+              <button type="button" class="seg-btn is-active" data-tier="warm" aria-pressed="true">Тёплый контур</button>
+              <button type="button" class="seg-btn" data-tier="turnkey" aria-pressed="false">Под ключ</button>
+            </div>
+          </div>
+        </div>
+
+        <section class="filters-panel" id="filters-panel" aria-label="Фильтры каталога">
+          <div class="filters-grid">
+            <div class="filter-group">
+              <span class="filter-label" id="label-material">Материал стен</span>
+              <div class="segmented" role="group" aria-labelledby="label-material" id="filter-material">
+                <button type="button" class="seg-btn is-active" data-material="all" aria-pressed="true">Все</button>
+                <button type="button" class="seg-btn" data-material="gazobeton" aria-pressed="false">Газобетон</button>
+                <button type="button" class="seg-btn" data-material="karkas" aria-pressed="false">Каркас</button>
+                <button type="button" class="seg-btn" data-material="brus" aria-pressed="false">Клеёный брус</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label" id="label-floors">Этажность</span>
+              <div class="segmented" role="group" aria-labelledby="label-floors" id="filter-floors">
+                <button type="button" class="seg-btn is-active" data-floors="all" aria-pressed="true">Все</button>
+                <button type="button" class="seg-btn" data-floors="1" aria-pressed="false">1 этаж</button>
+                <button type="button" class="seg-btn" data-floors="2" aria-pressed="false">2 этажа</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <label class="filter-label" for="filter-area">Площадь дома</label>
+              <select class="field-select" id="filter-area">
+                <option value="all">Любая площадь (94–232 м²)</option>
+                <option value="small">До 125 м²</option>
+                <option value="medium">125 – 180 м²</option>
+                <option value="large">От 180 м²</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <div class="range-header">
+                <label class="filter-label" for="filter-budget">Бюджет (в контуре)</label>
+                <output class="range-output" id="budget-output" for="filter-budget">до 25,0 млн ₽</output>
+              </div>
+              <input
+                type="range"
+                class="range-input"
+                id="filter-budget"
+                min="6"
+                max="25"
+                step="0.5"
+                value="25"
+                aria-label="Максимальный бюджет в миллионах рублей"
+              >
+              <div class="range-scale" aria-hidden="true">
+                <span>6 млн</span>
+                <span>15 млн</span>
+                <span>25 млн</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="filters-statusbar">
+            <div class="status-left">
+              <span class="results-count" id="results-count">Показано проектов: 8 из 8</span>
+              <span class="filter-badge" id="header-filter-badge" hidden>0</span>
+              <div class="active-tags" id="active-tags" aria-live="polite"></div>
+            </div>
+
+            <div class="status-right">
+              <label class="sort-wrap" for="sort-select">
+                <span class="sort-label">Сортировка:</span>
+                <select class="field-select field-select-sm" id="sort-select">
+                  <option value="series">По индексу серии</option>
+                  <option value="price-asc">По возрастанию цены</option>
+                  <option value="price-desc">По убыванию цены</option>
+                  <option value="area-asc">По площади</option>
+                </select>
+              </label>
+
+              <button type="button" class="btn btn-text" id="reset-filters-btn" hidden>Сбросить фильтры</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="catalog-grid" id="catalog-grid" aria-live="polite"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-title">По заданным критериям проекты не найдены</p>
+          <p class="empty-desc">Увеличьте порог бюджета, выберите другой диапазон площади или сбросьте фильтры каталога.</p>
+          <button type="button" class="btn btn-outline" id="empty-reset-btn">Показать все 8 проектов</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" id="specs-matrix" aria-labelledby="specs-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">СТРУКТУРА СТРОИТЕЛЬНЫХ ЭТАПОВ</div>
+            <h2 id="specs-title">Сравнительная ведомость комплектаций</h2>
+          </div>
+          <p class="section-note">Каждый уровень готовности фиксирует объём материалов, конструктив и срок сдачи в договоре подряда.</p>
+        </div>
+
+        <div class="matrix-grid">
+          <article class="matrix-card">
+            <div class="matrix-head">
+              <span class="mono-tag">КОНТУР 01</span>
+              <h3>Коробка и кровля</h3>
+              <p class="matrix-desc">Силовой несущий остов здания с гидрозащитой кровли и подготовленными закладными вводами.</p>
+            </div>
+            <dl class="matrix-list">
+              <div>
+                <dt>Фундамент</dt>
+                <dd>Монолитная ж/б плита 250 мм на песчано-щебёночном основании с гильзами под коммуникации.</dd>
+              </div>
+              <div>
+                <dt>Стены и перекрытия</dt>
+                <dd>Возведение наружных и несущих внутренних стен, армопояса, балочные или монолитные перекрытия.</dd>
+              </div>
+              <div>
+                <dt>Кровля</dt>
+                <dd>Стропильная ферма, супердиффузионная мембрана, контробрешётка, фальцевое или металлочерепичное покрытие.</dd>
+              </div>
+              <div>
+                <dt>Инженерия</dt>
+                <dd>Прокладка закладных труб водоснабжения, канализации и ввода силового кабеля под плитой.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="matrix-card matrix-card-featured">
+            <div class="matrix-head">
+              <span class="mono-pill">КОНТУР 02 · БАЗОВЫЙ</span>
+              <h3>Тёплый контур</h3>
+              <p class="matrix-desc">Полностью закрытое энергоэффективное здание, готовое к началу монтажа внутренних сетей и отделки.</p>
+            </div>
+            <dl class="matrix-list">
+              <div>
+                <dt>Фундамент</dt>
+                <dd>Утеплённая шведская или монолитная плита с утеплённым цоколем ЭППС 100 мм и отмосткой.</dd>
+              </div>
+              <div>
+                <dt>Стены и фасад</dt>
+                <dd>Силовой контур + утепление 200–250 мм (для каркаса), пароизоляционный контур, фасадная отделка и подшивка свесов.</dd>
+              </div>
+              <div>
+                <dt>Остекление и двери</dt>
+                <dd>Профильные окна 70–82 мм с двухкамерным энергосберегающим стеклопакетом, входная дверь с терморазрывом.</dd>
+              </div>
+              <div>
+                <dt>Инженерия</dt>
+                <dd>Установленные водосточная система, снегозадержатели, кровельная вентиляция и проходные элементы.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="matrix-card">
+            <div class="matrix-head">
+              <span class="mono-tag">КОНТУР 03</span>
+              <h3>Под ключ</h3>
+              <p class="matrix-desc">Полная строительная и инженерная готовность с разводкой сетей, котельной и финишной подготовкой поверхностей.</p>
+            </div>
+            <dl class="matrix-list">
+              <div>
+                <dt>Фундамент и полы</dt>
+                <dd>Полусухая стяжка со встроенным контуром водяного тёплого пола 1-го этажа и гидроизоляцией мокрых зон.</dd>
+              </div>
+              <div>
+                <dt>Внутренний контур</dt>
+                <dd>Межкомнатные перегородки с шумоизоляцией, чистовая обшивка или выравнивание стен под окраску/покрытие.</dd>
+              </div>
+              <div>
+                <dt>Отопление и вода</dt>
+                <dd>Обвязка котельной, коллекторный узел, радиаторы 2-го этажа, скрытая разводка ХВС/ГВС и канализации.</dd>
+              </div>
+              <div>
+                <dt>Электрика и вентиляция</dt>
+                <dd>Кабель-каналы с негорючим кабелем ВВГнг-LS, распределительный щит с УЗО, приточно-вытяжные клапаны.</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band section-band-white" id="wall-systems" aria-labelledby="walls-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">ТЕПЛОТЕХНИКА И КОНСТРУКТИВ</div>
+            <h2 id="walls-title">Инженерные узлы стеновых конструкций</h2>
+          </div>
+          <div class="segmented" id="wall-tabs" role="tablist" aria-label="Технологии стеновых конструкций">
+            <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-wall="gazobeton">Газобетон D400</button>
+            <button type="button" class="seg-btn" role="tab" aria-selected="false" data-wall="karkas">Сухой каркас 245 мм</button>
+            <button type="button" class="seg-btn" role="tab" aria-selected="false" data-wall="brus">Клеёный брус 220 мм</button>
+          </div>
+        </div>
+
+        <div class="wall-detail" id="wall-detail-box"></div>
+      </div>
+    </section>
+
+    <section class="section-band" id="site-calc" aria-labelledby="site-calc-title">
+      <div class="container">
+        <div class="site-calc-banner">
+          <div class="site-calc-copy">
+            <div class="eyebrow">ПРИВЯЗКА К ЗЕМЕЛЬНОМУ УЧАСТКУ</div>
+            <h2 id="site-calc-title">Уточнение сметы с учётом грунтов, уклона и логистики</h2>
+            <p>
+              Базовая стоимость типового проекта рассчитывается для ровного пятна застройки с нормативной несущей способностью грунтов.
+              Чтобы получить точную калькуляцию с фундаментом под геологию участка, удалённостью доставки и автономными коммуникациями,
+              откройте карточку нужного проекта или запустите общий расчёт.
+            </p>
+            <ul class="site-calc-points">
+              <li>Учёт логистики домокомплекта по удалённости от кольцевой трассы</li>
+              <li>Корректировка нулевого цикла под перепад высот и уровень грунтовых вод</li>
+              <li>Добавление станции биологической очистки и водозаборной скважины</li>
+            </ul>
+          </div>
+
+          <div class="site-calc-actions">
+            <div class="calc-meta-box">
+              <div class="calc-meta-row">
+                <span>Срок подготовки ведомости</span>
+                <strong>Мгновенно в браузере</strong>
+              </div>
+              <div class="calc-meta-row">
+                <span>Экспорт расчёта</span>
+                <strong>Файл ведомости (.txt)</strong>
+              </div>
+              <div class="calc-meta-row">
+                <span>База нормативов</span>
+                <strong>СП 50.13330 / СП 31-105</strong>
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary btn-block" id="open-site-calc-btn">Рассчитать смету под участок</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band section-band-white" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">СВЯЗЬ С АРХИТЕКТУРНЫМ БЮРО</div>
+            <h2 id="contacts-title">Проектный отдел и инженерные консультации</h2>
+          </div>
+          <span class="demo-badge">Демо-контакты для портфолио</span>
+        </div>
+
+        <div class="contacts-grid">
+          <article class="contact-card">
+            <div class="contact-card-kicker">ОТДЕЛ ПРОЕКТИРОВАНИЯ И ПОДБОРА</div>
+            <div class="contact-phone-row">
+              <a href="tel:+74950123456" class="contact-phone-link">+7 (495) 012-34-56</a>
+              <button
+                type="button"
+                class="copy-phone-btn copy-phone-btn-light"
+                data-copy-phone="+7 (495) 012-34-56"
+                aria-label="Скопировать телефон отдела проектирования"
+              >
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="5.5" y="5.5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M10.5 3.5H3.5V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+                </svg>
+                <span>Копировать</span>
+                <span class="copy-toast" role="status" hidden>Скопировано</span>
+              </button>
+            </div>
+            <p class="contact-desc">Подбор типовых серий по параметрам участка, адаптация планировок, согласование комплектаций.</p>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-card-kicker">ИНЖЕНЕРНО-СМЕТНЫЙ ОТДЕЛ</div>
+            <div class="contact-phone-row">
+              <a href="tel:+74950127890" class="contact-phone-link">+7 (495) 012-78-90</a>
+              <button
+                type="button"
+                class="copy-phone-btn copy-phone-btn-light"
+                data-copy-phone="+7 (495) 012-78-90"
+                aria-label="Скопировать телефон инженерно-сметного отдела"
+              >
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <rect x="5.5" y="5.5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M10.5 3.5H3.5V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+                </svg>
+                <span>Копировать</span>
+                <span class="copy-toast" role="status" hidden>Скопировано</span>
+              </button>
+            </div>
+            <p class="contact-desc">Расчёт фундаментов по геологии, логистика домокомплекта, автономная инженерия и календарный график.</p>
+          </article>
+
+          <article class="contact-card contact-card-schedule">
+            <div class="contact-card-kicker">РЕЖИМ РАБОТЫ БЮРО</div>
+            <dl class="schedule-list">
+              <div><dt>Пн – Пт</dt><dd>09:30 – 20:00</dd></div>
+              <div><dt>Суббота</dt><dd>10:00 – 18:00</dd></div>
+              <div><dt>Воскресенье</dt><dd>Выезд инженера по записи</dd></div>
+            </dl>
+            <button type="button" class="btn btn-primary btn-block" data-open-callback="true">Заказать звонок инженера</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col-main">
+        <div class="footer-brand">
+          <span class="footer-logo">NORD HOUSES</span>
+          <span class="footer-demo-tag">Демо-контакты для портфолио</span>
+        </div>
+        <p class="footer-meta">
+          Демонстрационный веб-интерфейс каталога типовых проектов частных домов. Реальные контактные данные и персональная информация не используются.
+        </p>
+      </div>
+
+      <div class="footer-contacts">
+        <div class="footer-phone-line">
+          <span>Заказчикам:</span>
+          <a href="tel:+74950123456">+7 (495) 012-34-56</a>
+          <button
+            type="button"
+            class="copy-phone-btn copy-phone-btn-footer"
+            data-copy-phone="+7 (495) 012-34-56"
+            aria-label="Скопировать номер +7 (495) 012-34-56"
+            title="Скопировать телефон"
+          >
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <rect x="5.5" y="5.5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M10.5 3.5H3.5V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+            </svg>
+            <span class="copy-toast copy-toast-up" role="status" hidden>Скопировано</span>
+          </button>
+        </div>
+        <div class="footer-phone-line">
+          <span>Инженерный отдел:</span>
+          <a href="tel:+74950127890">+7 (495) 012-78-90</a>
+          <button
+            type="button"
+            class="copy-phone-btn copy-phone-btn-footer"
+            data-copy-phone="+7 (495) 012-78-90"
+            aria-label="Скопировать номер +7 (495) 012-78-90"
+            title="Скопировать телефон"
+          >
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <rect x="5.5" y="5.5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M10.5 3.5H3.5V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+            </svg>
+            <span class="copy-toast copy-toast-up" role="status" hidden>Скопировано</span>
+          </button>
+        </div>
+        <div class="footer-schedule">Пн–Пт 09:30–20:00 · Сб 10:00–18:00</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно детального просмотра проекта -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" hidden>
+    <div class="modal-dialog modal-dialog-wide">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <div class="modal-badges">
+            <span class="mono-tag" id="modal-code">NH-000</span>
+            <span class="badge-material" id="modal-material">Газобетон</span>
+            <span class="badge-floors" id="modal-floors">1 этаж</span>
+          </div>
+          <h2 id="modal-project-title">Название проекта</h2>
+        </div>
+
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Закрыть окно проекта">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4 4L14 14M14 4L4 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-toolbar">
+        <div class="modal-specs-strip" id="modal-specs-strip"></div>
+        <div class="modal-tier-wrap">
+          <span class="control-label">Комплектация проекта:</span>
+          <div class="segmented" id="modal-tier-switch" role="group" aria-label="Выбор комплектации проекта">
+            <button type="button" class="seg-btn" data-tier="box" aria-pressed="false">Коробка и кровля</button>
+            <button type="button" class="seg-btn" data-tier="warm" aria-pressed="false">Тёплый контур</button>
+            <button type="button" class="seg-btn" data-tier="turnkey" aria-pressed="false">Под ключ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-main-col">
+          <section class="modal-block" aria-label="Фото фасада и планировки проекта">
+            <div class="block-head">
+              <h3>Фасад, планировка и экспликация</h3>
+              <div class="segmented segmented-sm" id="modal-view-tabs" role="tablist" aria-label="Переключение фото и чертежа"></div>
+            </div>
+
+            <div class="blueprint-frame" id="modal-blueprint"></div>
+
+            <div class="explication-wrap">
+              <div class="explication-title" id="modal-explication-title">Экспликация помещений</div>
+              <div class="explication-grid" id="modal-explication"></div>
+            </div>
+          </section>
+
+          <section class="modal-block" aria-label="Состав комплектации по этапам">
+            <div class="block-head">
+              <h3>Состав комплектации по этапам строительства</h3>
+              <span class="mono-pill" id="modal-stage-tier-label">Контур: Тёплый контур</span>
+            </div>
+            <div class="stages-list" id="modal-stages"></div>
+          </section>
+        </div>
+
+        <aside class="modal-side-col" aria-label="Расчёт сметы под участок заказчика">
+          <div class="estimate-card">
+            <div class="estimate-summary">
+              <div class="summary-kicker">Предварительная смета с привязкой к участку</div>
+              <div class="summary-total" id="modal-total-price">0 ₽</div>
+              <div class="summary-meta">
+                <span>База проекта: <strong id="modal-base-price">0 ₽</strong></span>
+                <span>Цена за м²: <strong id="modal-sqm-price">0 ₽/м²</strong></span>
+                <span>Ориентировочный срок: <strong id="modal-duration">0 мес.</strong></span>
+              </div>
+              <div class="summary-breakdown" id="modal-breakdown"></div>
+            </div>
+
+            <form class="estimate-form" id="project-estimate-form" novalidate>
+              <div class="form-section-title">Параметры участка и инженерия</div>
+
+              <div class="form-field">
+                <label for="site-distance">Удалённость от кольцевой трассы</label>
+                <select id="site-distance" name="distance" class="field-select">
+                  <option value="0">До 30 км (базовая доставка)</option>
+                  <option value="140000">30–70 км (+140 000 ₽)</option>
+                  <option value="290000">70–120 км (+290 000 ₽)</option>
+                  <option value="460000">Свыше 120 км (+460 000 ₽)</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="site-relief">Рельеф и грунтовые условия</label>
+                <select id="site-relief" name="relief" class="field-select">
+                  <option value="0">Ровный участок, плотные грунты (0 ₽)</option>
+                  <option value="320000">Уклон до 80 см / суглинок (+320 000 ₽)</option>
+                  <option value="640000">Перепад свыше 80 см / высокий УГВ (+640 000 ₽)</option>
+                </select>
+              </div>
+
+              <div class="checkbox-group">
+                <label class="checkbox-row">
+                  <input type="checkbox" name="septic" value="280000" id="opt-septic">
+                  <span>Станция биоочистки и дренаж (+280 000 ₽)</span>
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" name="well" value="310000" id="opt-well">
+                  <span>Скважина с адаптером и вводом (+310 000 ₽)</span>
+                </label>
+              </div>
+
+              <div class="form-section-title">Данные для расчётной ведомости</div>
+
+              <div class="form-field">
+                <label for="client-name">Имя заказчика <span class="req">*</span></label>
+                <input type="text" id="client-name" name="clientName" class="field-input" placeholder="Например, Алексей" autocomplete="off">
+                <div class="field-error" data-error-for="clientName"></div>
+              </div>
+
+              <div class="form-field">
+                <label for="client-phone">Контактный телефон <span class="req">*</span></label>
+                <input type="tel" id="client-phone" name="clientPhone" class="field-input" placeholder="+7 (900) 000-00-00" autocomplete="off">
+                <div class="field-error" data-error-for="clientPhone"></div>
+              </div>
+
+              <div class="form-field">
+                <label for="site-location">Район или населённый пункт участка <span class="req">*</span></label>
+                <input type="text" id="site-location" name="siteLocation" class="field-input" placeholder="Например, Всеволожский р-н" autocomplete="off">
+                <div class="field-error" data-error-for="siteLocation"></div>
+              </div>
+
+              <div class="form-field">
+                <label for="build-horizon">Планируемый старт работ</label>
+                <select id="build-horizon" name="buildHorizon" class="field-select">
+                  <option value="В ближайшие 3 месяца">В ближайшие 3 месяца</option>
+                  <option value="Весенне-летний сезон">Весенне-летний сезон</option>
+                  <option value="Осенне-зимний сезон">Осенне-зимний сезон</option>
+                  <option value="Пока подбираем участок">Пока подбираем участок</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label class="checkbox-row checkbox-consent">
+                  <input type="checkbox" id="client-consent" name="consent">
+                  <span>Подтверждаю корректность введённых параметров для формирования демо-расчёта</span>
+                </label>
+                <div class="field-error" data-error-for="consent"></div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Сформировать смету под участок</button>
+            </form>
+
+            <div class="form-result" id="project-form-result" hidden></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно быстрого расчёта -->
+  <div class="modal-backdrop" id="quick-modal" role="dialog" aria-modal="true" aria-labelledby="quick-modal-title" hidden>
+    <div class="modal-dialog modal-dialog-compact">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <div class="modal-badges">
+            <span class="mono-tag">ЭКСПРЕСС-СМЕТА</span>
+          </div>
+          <h2 id="quick-modal-title">Быстрый расчёт стоимости строительства</h2>
+        </div>
+
+        <button type="button" class="modal-close" id="quick-close-btn" aria-label="Закрыть быстрый расчёт">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4 4L14 14M14 4L4 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="quick-body">
+        <div class="quick-config">
+          <div class="form-field">
+            <label for="quick-project-select">Типовой проект или своя площадь</label>
+            <select id="quick-project-select" class="field-select"></select>
+          </div>
+
+          <div class="quick-custom-grid" id="quick-custom-fields" hidden>
+            <div class="form-field">
+              <label for="quick-custom-area">Площадь дома, м²: <strong id="quick-area-val">150 м²</strong></label>
+              <input type="range" id="quick-custom-area" class="range-input" min="80" max="260" step="5" value="150">
+            </div>
+            <div class="form-field">
+              <label for="quick-custom-material">Материал стен</label>
+              <select id="quick-custom-material" class="field-select">
+                <option value="gazobeton">Газобетон D400</option>
+                <option value="karkas">Сухой каркас</option>
+                <option value="brus">Клеёный брус</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <span class="filter-label">Комплектация</span>
+            <div class="segmented" id="quick-tier-switch" role="group" aria-label="Комплектация в быстром расчёте">
+              <button type="button" class="seg-btn" data-tier="box" aria-pressed="false">Коробка и кровля</button>
+              <button type="button" class="seg-btn is-active" data-tier="warm" aria-pressed="true">Тёплый контур</button>
+              <button type="button" class="seg-btn" data-tier="turnkey" aria-pressed="false">Под ключ</button>
+            </div>
+          </div>
+
+          <div class="estimate-summary">
+            <div class="summary-kicker">Предварительный ориентир бюджета</div>
+            <div class="summary-total" id="quick-total-price">0 ₽</div>
+            <div class="summary-meta">
+              <span>Срок строительства: <strong id="quick-duration">0 мес.</strong></span>
+              <span>Стоимость за м²: <strong id="quick-sqm-price">0 ₽/м²</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <form class="estimate-form" id="quick-estimate-form" novalidate>
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="quick-distance">Удалённость участка</label>
+              <select id="quick-distance" name="distance" class="field-select">
+                <option value="0">До 30 км (0 ₽)</option>
+                <option value="140000">30–70 км (+140 000 ₽)</option>
+                <option value="290000">70–120 км (+290 000 ₽)</option>
+                <option value="460000">Свыше 120 км (+460 000 ₽)</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="quick-relief">Грунты и рельеф</label>
+              <select id="quick-relief" name="relief" class="field-select">
+                <option value="0">Ровный участок (0 ₽)</option>
+                <option value="320000">Уклон до 80 см (+320 000 ₽)</option>
+                <option value="640000">Сложный рельеф (+640 000 ₽)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="quick-name">Имя заказчика <span class="req">*</span></label>
+              <input type="text" id="quick-name" name="clientName" class="field-input" placeholder="Например, Алексей" autocomplete="off">
+              <div class="field-error" data-error-for="clientName"></div>
+            </div>
+            <div class="form-field">
+              <label for="quick-phone">Контактный телефон <span class="req">*</span></label>
+              <input type="tel" id="quick-phone" name="clientPhone" class="field-input" placeholder="+7 (900) 000-00-00" autocomplete="off">
+              <div class="field-error" data-error-for="clientPhone"></div>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="quick-location">Район или ориентир участка <span class="req">*</span></label>
+            <input type="text" id="quick-location" name="siteLocation" class="field-input" placeholder="Например, Приозерское направление" autocomplete="off">
+            <div class="field-error" data-error-for="siteLocation"></div>
+          </div>
+
+          <div class="form-field">
+            <label class="checkbox-row checkbox-consent">
+              <input type="checkbox" id="quick-consent" name="consent">
+              <span>Подтверждаю параметры для формирования предварительной ведомости</span>
+            </label>
+            <div class="field-error" data-error-for="consent"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Получить предварительный расчёт</button>
+        </form>
+
+        <div class="form-result" id="quick-form-result" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Модальное окно заказа обратного звонка -->
+  <div class="modal-backdrop" id="callback-modal" role="dialog" aria-modal="true" aria-labelledby="callback-modal-title" hidden>
+    <div class="modal-dialog modal-dialog-narrow">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <div class="modal-badges">
+            <span class="mono-tag">ОБРАТНАЯ СВЯЗЬ · ДЕМО</span>
+          </div>
+          <h2 id="callback-modal-title">Заказать звонок инженера</h2>
+        </div>
+
+        <button type="button" class="modal-close" id="callback-close-btn" aria-label="Закрыть окно заказа звонка">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4 4L14 14M14 4L4 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="quick-body">
+        <p class="callback-intro">
+          Укажите удобное время и тему консультации. Заявка работает в демонстрационном режиме без передачи персональных данных.
+        </p>
+
+        <form class="estimate-form" id="callback-form" novalidate>
+          <div class="form-field">
+            <label for="cb-name">Ваше имя <span class="req">*</span></label>
+            <input type="text" id="cb-name" name="clientName" class="field-input" placeholder="Например, Дмитрий" autocomplete="off">
+            <div class="field-error" data-error-for="clientName"></div>
+          </div>
+
+          <div class="form-field">
+            <label for="cb-phone">Контактный телефон <span class="req">*</span></label>
+            <input type="tel" id="cb-phone" name="clientPhone" class="field-input" placeholder="+7 (900) 000-00-00" autocomplete="off">
+            <div class="field-error" data-error-for="clientPhone"></div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="cb-time">Удобное время звонка</label>
+              <select id="cb-time" name="callTime" class="field-select">
+                <option value="В течение 30 минут">В течение 30 минут</option>
+                <option value="Сегодня, 10:00–14:00">Сегодня, 10:00–14:00</option>
+                <option value="Сегодня, 14:00–19:00">Сегодня, 14:00–19:00</option>
+                <option value="Завтра в первой половине дня">Завтра утром</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="cb-topic">Тема обращения</label>
+              <select id="cb-topic" name="callTopic" class="field-select">
+                <option value="Подбор типового проекта">Подбор типового проекта</option>
+                <option value="Привязка к участку и фундамент">Привязка к участку</option>
+                <option value="Комплектации и сроки">Комплектации и сроки</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label class="checkbox-row checkbox-consent">
+              <input type="checkbox" id="cb-consent" name="consent">
+              <span>Подтверждаю отправку демонстрационной заявки на обратный звонок</span>
+            </label>
+            <div class="field-error" data-error-for="consent"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Отправить заявку на звонок</button>
+        </form>
+
+        <div class="form-result" id="callback-form-result" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

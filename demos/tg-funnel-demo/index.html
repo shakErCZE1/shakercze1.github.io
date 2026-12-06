@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вектор Роста — Симулятор 2-веточной Telegram-воронки</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23229ED9'/%3E%3Cpath d='M23.5 9.2L8.4 15.1c-.8.3-.8 1.1-.1 1.4l3.8 1.2 1.5 4.7c.2.5.7.6 1.1.2l2.3-2.1 4.1 3c.6.4 1.3.1 1.5-.6l2.4-12.5c.2-.8-.6-1.5-1.5-1.2z' fill='%23fff'/%3E%3C/svg%3E"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Верхняя панель конструктора -->
+    <header class="topbar">
+      <div class="brand-block">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+            <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z" fill="currentColor"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Вектор Роста — Симулятор Telegram-воронки</h1>
+          <p>Демонстрация 2 веток квиза, проверки подписки, выдачи PDF и автодожима +24 часа</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <span class="tech-pill">aiogram 3.x • SQLite • +24ч</span>
+        <a
+          href="https://t.me/VectorRostaFunnelBot"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          Открыть живого бота
+        </a>
+        <button type="button" id="btn-reset" class="btn btn-secondary">
+          <svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true">
+            <path d="M4.5 9.5a5.5 5.5 0 0 1 9.6-3.6M15.5 4.5v3h-3M15.5 10.5a5.5 5.5 0 0 1-9.6 3.6M4.5 15.5v-3h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Сбросить диалог</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Мобильные вкладки (только для узких экранов) -->
+    <nav class="mobile-tabs" aria-label="Переключение разделов симулятора">
+      <button type="button" id="tab-chat" class="mobile-tab is-active" aria-selected="true">
+        Чат с ботом
+      </button>
+      <button type="button" id="tab-admin" class="mobile-tab" aria-selected="false">
+        Схема и панель
+      </button>
+    </nav>
+
+    <!-- Основная двухколоночная область -->
+    <main class="workspace" data-mobile-view="chat">
+      <!-- Левая колонка: управление, блок-схема, мини-админка и логи -->
+      <section id="panel-admin" class="admin-column" aria-label="Схема воронки и панель управления">
+        <!-- Панель симуляции условий -->
+        <div class="card controls-card">
+          <div class="controls-grid">
+            <div class="control-block">
+              <div class="control-head">
+                <span class="control-label">Подписка на канал</span>
+                <span class="channel-tag">@vector_rosta_demo_ch</span>
+              </div>
+              <div class="segmented-toggle" role="group" aria-label="Статус подписки на канал">
+                <button type="button" id="sub-btn-subscribed" class="seg-btn is-active" aria-pressed="true">
+                  Подписан
+                </button>
+                <button type="button" id="sub-btn-unsubscribed" class="seg-btn" aria-pressed="false">
+                  Не подписан
+                </button>
+              </div>
+              <p class="control-hint">Переключите тумблер, чтобы проверить оба исхода перед выдачей PDF</p>
+            </div>
+
+            <div class="control-block control-block-divider">
+              <div class="control-head">
+                <span class="control-label">Триггер автодожима</span>
+                <span id="timer-status-badge" class="status-pill pill-neutral">Ожидание старта</span>
+              </div>
+              <button type="button" id="btn-sim-24h" class="btn btn-primary btn-full">
+                <svg viewBox="0 0 20 20" width="15" height="15" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M10 6.2v4.1l2.7 1.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Симулировать +24 часа</span>
+              </button>
+              <p class="control-hint">При активной заявке автодожим автоматически отменяется</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Интерактивная блок-схема воронки -->
+        <div class="card diagram-card">
+          <div class="card-header">
+            <h2>Схема 2-веточной воронки</h2>
+            <span class="card-subtitle">Подсветка текущего этапа в реальном времени</span>
+          </div>
+
+          <div id="funnel-diagram" class="diagram-flow">
+            <div class="node-row node-row-single">
+              <div class="flow-node" data-node="start">
+                <span class="node-step">1</span>
+                <div class="node-body">
+                  <strong>Старт диалога (/start)</strong>
+                  <span>Приветствие и сегментация</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flow-connector" aria-hidden="true"></div>
+
+            <div class="node-row node-row-split">
+              <div class="flow-node" data-node="branch_launch">
+                <span class="node-step">2А</span>
+                <div class="node-body">
+                  <strong>Запуск с нуля</strong>
+                  <span id="node-launch-meta">Квиз • 3 вопроса</span>
+                </div>
+              </div>
+              <div class="flow-node" data-node="branch_scale">
+                <span class="node-step">2Б</span>
+                <div class="node-body">
+                  <strong>Масштабирование бизнеса</strong>
+                  <span id="node-scale-meta">Квиз • 3 вопроса</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flow-connector" aria-hidden="true"></div>
+
+            <div class="node-row node-row-split">
+              <div class="flow-node" data-node="sub_check">
+                <span class="node-step">3</span>
+                <div class="node-body">
+                  <strong>Проверка подписки</strong>
+                  <span id="node-sub-meta">getChatMember</span>
+                </div>
+              </div>
+              <div class="flow-node" data-node="pdf_delivery">
+                <span class="node-step">4</span>
+                <div class="node-body">
+                  <strong>Выдача assets/guide.pdf</strong>
+                  <span>Лид-магнит в чат</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flow-connector" aria-hidden="true"></div>
+
+            <div class="node-row node-row-split">
+              <div class="flow-node" data-node="consultation">
+                <span class="node-step">5</span>
+                <div class="node-body">
+                  <strong>Заявка на консультацию</strong>
+                  <span>Валидация имени и контакта</span>
+                </div>
+              </div>
+              <div class="flow-node" data-node="followup_24h">
+                <span class="node-step">24ч</span>
+                <div class="node-body">
+                  <strong>Автодожим +24 часа</strong>
+                  <span id="node-followup-meta">Ожидает условия</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Мини-админка лида и лог событий -->
+        <div class="card admin-card">
+          <div class="card-header">
+            <h2>Мини-админка лида и журнал SQLite</h2>
+            <span id="lead-status" class="status-pill pill-neutral">Ожидание старта</span>
+          </div>
+
+          <div class="lead-summary">
+            <div class="metric-item">
+              <span class="metric-key">Ветка</span>
+              <strong id="lead-branch" class="metric-val">Не выбрана</strong>
+            </div>
+            <div class="metric-item">
+              <span class="metric-key">Прогресс квиза</span>
+              <strong id="lead-progress" class="metric-val">0 / 3</strong>
+            </div>
+            <div class="metric-item">
+              <span class="metric-key">Контакт лида</span>
+              <strong id="lead-contact" class="metric-val">—</strong>
+            </div>
+            <div class="metric-item">
+              <span class="metric-key">Дожим +24ч</span>
+              <strong id="lead-followup-state" class="metric-val">Ожидание</strong>
+            </div>
+          </div>
+
+          <div class="log-wrapper">
+            <div class="log-header">
+              <span>Лог событий бота</span>
+              <span id="log-count" class="log-count">1 запись</span>
+            </div>
+            <ul id="event-log" class="event-log"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Правая колонка: окно Telegram-чата -->
+      <section id="panel-chat" class="chat-column" aria-label="Интерактивный Telegram-чат">
+        <div class="tg-window">
+          <div class="tg-header">
+            <div class="tg-peer">
+              <div class="tg-avatar" aria-hidden="true">ВР</div>
+              <div class="tg-peer-meta">
+                <h2>Вектор Роста | Бот-воронка</h2>
+                <p>бот • @VectorRostaFunnelBot</p>
+              </div>
+            </div>
+            <span id="chat-sub-indicator" class="sub-badge is-on">Канал: подписан</span>
+          </div>
+
+          <div id="chat-messages" class="tg-messages" role="log" aria-live="polite">
+            <!-- Сообщения рендерятся динамически через app.js -->
+          </div>
+
+          <form id="chat-form" class="tg-input-bar" autocomplete="off">
+            <button type="button" id="btn-quick-start" class="btn-command" title="Отправить команду /start">
+              /start
+            </button>
+            <input
+              type="text"
+              id="chat-input"
+              class="tg-text-input"
+              placeholder="Введите /start или сообщение..."
+              aria-label="Поле ввода сообщения боту"
+            >
+            <button type="submit" id="btn-send-msg" class="btn-send" aria-label="Отправить сообщение">
+              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+                <path d="M17.2 2.8L2.5 8.7l5.4 2 2 5.4 7.3-13.3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

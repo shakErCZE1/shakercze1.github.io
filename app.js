@@ -46,6 +46,9 @@
   let activeFilter = 'all';
   let lastFocusedTrigger = null;
 
+  /**
+   * Создаёт DOM-элемент с классом и текстовым содержимым.
+   */
   function createEl(tag, className, text) {
     const node = document.createElement(tag);
     if (className) node.className = className;
@@ -53,6 +56,9 @@
     return node;
   }
 
+  /**
+   * Создаёт SVG-элемент по указанному viewBox и пути.
+   */
   function createSvgIcon(size, viewBox, paths) {
     const svgNS = 'http://www.w3.org/2000/svg';
     const svg = document.createElementNS(svgNS, 'svg');
@@ -72,12 +78,18 @@
     return svg;
   }
 
+  /**
+   * Синхронизирует UI-состояние кнопки переключения темы.
+   */
   function syncThemeUI() {
     const isDark = document.documentElement.dataset.theme === 'dark';
     themeToggleBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
     themeToggleLabelEl.textContent = isDark ? 'Светлая' : 'Тёмная';
   }
 
+  /**
+   * Переключает цветовую тему и сохраняет выбор.
+   */
   function toggleTheme() {
     const isDark = document.documentElement.dataset.theme === 'dark';
     const nextTheme = isDark ? 'light' : 'dark';
@@ -88,15 +100,21 @@
     syncThemeUI();
   }
 
+  /**
+   * Обновляет позицию скользящего индикатора под активной вкладкой.
+   */
   function updateTabIndicator(activeBtn) {
     if (!tabIndicatorEl || !activeBtn) return;
     const width = activeBtn.offsetWidth;
     const left = activeBtn.offsetLeft;
-    tabIndicatorEl.style.width = width + 'px';
-    tabIndicatorEl.style.transform = 'translateX(' + left + 'px)';
+    tabIndicatorEl.style.width = `${width}px`;
+    tabIndicatorEl.style.transform = `translateX(${left}px)`;
     tabIndicatorEl.classList.add('is-ready');
   }
 
+  /**
+   * Обновляет счётчики проектов на вкладках.
+   */
   function updateCounts() {
     const counts = { all: projects.length, sites: 0, bots: 0, scripts: 0 };
     projects.forEach((item) => {
@@ -106,13 +124,17 @@
     });
 
     Object.keys(counts).forEach((key) => {
-      const badge = document.querySelector('[data-count-for="' + key + '"]');
+      const badge = document.querySelector(`[data-count-for="${key}"]`);
       if (badge) badge.textContent = String(counts[key]);
     });
   }
 
+  /**
+   * Стилизованный мокап Telegram-бота (окно чата с карточкой заказа и кнопками).
+   */
   function buildBotMockup(project) {
     const win = createEl('div', 'ui-window');
+
     const header = createEl('div', 'tg-header');
     const botId = createEl('div', 'tg-bot-id');
 
@@ -183,8 +205,12 @@
     return win;
   }
 
+  /**
+   * Стилизованный мокап браузерного окна для сайтов и лендингов.
+   */
   function buildSiteMockup(project) {
     const win = createEl('div', 'ui-window');
+
     const bar = createEl('div', 'browser-bar');
     const dots = createEl('div', 'browser-dots');
     dots.append(
@@ -217,10 +243,11 @@
         }
       ])
     );
-    urlBox.appendChild(createEl('span', '', (project.id || 'project') + '.vercel.app'));
+    urlBox.appendChild(createEl('span', '', `${project.id || 'project'}.vercel.app`));
     bar.append(dots, urlBox);
 
     const body = createEl('div', 'browser-body');
+
     const nav = createEl('div', 'browser-nav');
     nav.appendChild(createEl('div', 'browser-brand'));
     const navLinks = createEl('div', 'browser-nav-links');
@@ -244,10 +271,14 @@
     return win;
   }
 
+  /**
+   * Стилизованный мокап окна скрипта/парсера.
+   */
   function buildScriptMockup(project) {
     const win = createEl('div', 'ui-window');
+
     const header = createEl('div', 'script-header');
-    header.appendChild(createEl('span', '', (project.id || 'worker') + '.py'));
+    header.appendChild(createEl('span', '', `${project.id || 'worker'}.py`));
     header.appendChild(createEl('span', 'script-status', 'DONE'));
 
     const body = createEl('div', 'script-body');
@@ -268,6 +299,9 @@
     return win;
   }
 
+  /**
+   * Выбирает подходящий мокап по категории проекта.
+   */
   function buildMockup(project) {
     if (project.category === 'bots' || project.mockup === 'kwork-bot') {
       return buildBotMockup(project);
@@ -278,16 +312,20 @@
     return buildScriptMockup(project);
   }
 
+  /**
+   * Заполняет контейнер превью (скриншот 16:10 поверх/вместо мокапа).
+   */
   function renderPreviewInto(container, project) {
     container.innerHTML = '';
+
     const stage = createEl('div', 'preview-stage');
 
     if (project.image) {
       stage.classList.add('is-image');
       const img = document.createElement('img');
       img.src = project.image;
-      img.alt = 'Превью проекта: ' + project.title;
-      img.loading = 'lazy';
+      img.alt = `Превью проекта: ${project.title}`;
+      img.loading = 'eager';
       img.addEventListener('error', () => {
         stage.classList.remove('is-image');
         stage.innerHTML = '';
@@ -301,14 +339,17 @@
     container.appendChild(stage);
   }
 
+  /**
+   * Создаёт карточку проекта.
+   */
   function createProjectCard(project, index) {
     const card = createEl('article', 'project-card');
-    card.style.animationDelay = Math.min(index * 45, 220) + 'ms';
+    card.style.animationDelay = `${Math.min(index * 45, 220)}ms`;
 
     const preview = createEl('div', 'card-preview');
     preview.setAttribute('role', 'button');
     preview.setAttribute('tabindex', '0');
-    preview.setAttribute('aria-label', 'Открыть подробности проекта ' + project.title);
+    preview.setAttribute('aria-label', `Открыть подробности проекта ${project.title}`);
     renderPreviewInto(preview, project);
     preview.addEventListener('click', () => openProjectModal(project, preview));
     preview.addEventListener('keydown', (event) => {
@@ -319,6 +360,7 @@
     });
 
     const body = createEl('div', 'card-body');
+
     const topRow = createEl('div', 'card-top-row');
     const categoryEl = createEl('div', 'card-category');
     categoryEl.appendChild(createEl('span', 'category-dot'));
@@ -335,11 +377,33 @@
 
     const summaryEl = createEl('p', 'card-summary', project.summary);
 
-    const footer = createEl('div', 'card-footer');
     const stackWrap = createEl('div', 'card-stack');
     (project.stack || []).forEach((tech) => {
       stackWrap.appendChild(createEl('span', 'stack-chip', tech));
     });
+
+    const footer = createEl('div', 'card-footer');
+    if (project.demoUrl && project.demoUrl.trim()) {
+      const demoLink = createEl('a', 'demo-btn');
+      demoLink.href = project.demoUrl.trim();
+      demoLink.target = '_blank';
+      demoLink.rel = 'noopener noreferrer';
+      demoLink.appendChild(createEl('span', '', 'Открыть демо'));
+      demoLink.appendChild(
+        createSvgIcon(12, '0 0 14 14', [
+          {
+            attrs: {
+              d: 'M4 10L10 4M10 4H5M10 4V9',
+              stroke: 'currentColor',
+              'stroke-width': '1.45',
+              'stroke-linecap': 'round',
+              'stroke-linejoin': 'round'
+            }
+          }
+        ])
+      );
+      footer.appendChild(demoLink);
+    }
 
     const moreBtn = createEl('button', 'more-btn');
     moreBtn.type = 'button';
@@ -359,12 +423,15 @@
     );
     moreBtn.addEventListener('click', () => openProjectModal(project, moreBtn));
 
-    footer.append(stackWrap, moreBtn);
-    body.append(topRow, titleEl, summaryEl, footer);
+    footer.appendChild(moreBtn);
+    body.append(topRow, titleEl, summaryEl, stackWrap, footer);
     card.append(preview, body);
     return card;
   }
 
+  /**
+   * Отрисовывает сетку проектов для активной вкладки.
+   */
   function renderGrid() {
     const filtered =
       activeFilter === 'all'
@@ -377,7 +444,7 @@
       gridEl.hidden = true;
       emptyStateEl.hidden = false;
       const categoryTitle = CATEGORY_NAMES[activeFilter] || 'Выбранная категория';
-      emptyTextEl.textContent = 'В разделе «' + categoryTitle + '» пока нет опубликованных работ.';
+      emptyTextEl.textContent = `В разделе «${categoryTitle}» пока нет опубликованных работ.`;
       return;
     }
 
@@ -391,6 +458,9 @@
     gridEl.appendChild(fragment);
   }
 
+  /**
+   * Переключает активную вкладку, сдвигает индикатор и перерисовывает сетку.
+   */
   function setActiveFilter(filterKey) {
     activeFilter = filterKey;
     let selectedBtn = null;
@@ -413,6 +483,9 @@
     renderGrid();
   }
 
+  /**
+   * Открывает модальное окно с разбором проекта.
+   */
   function openProjectModal(project, triggerEl) {
     lastFocusedTrigger = triggerEl || document.activeElement;
 
@@ -449,6 +522,9 @@
     modalCloseBtn.focus();
   }
 
+  /**
+   * Закрывает модальное окно.
+   */
   function closeProjectModal() {
     if (modalEl.open) {
       modalEl.close();

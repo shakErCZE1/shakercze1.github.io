@@ -1,0 +1,23 @@
+# Локальные черновики и системные файлы
+бета версии/
+Thumbs.db
+.DS_Store
+
+# Секреты окружения (шаблон .env.example сохраняется)
+.env
+.env.*
+!.env.example
+
+# Локальные базы SQLite
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite*
+
+# Кэш и виртуальные окружения Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
