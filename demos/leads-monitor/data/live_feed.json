@@ -1,15 +1,15 @@
 {
   "stats": {
-    "exported_at": "2026-12-15 15:33",
+    "exported_at": "2026-12-15 16:33",
     "timezone": "UTC+7",
     "total_kwork_seen": 175,
     "total_kwork_evaluated": 108,
-    "total_external_leads": 66,
-    "total_processed": 241,
+    "total_external_leads": 67,
+    "total_processed": 242,
     "active_sources_count": 13,
     "db_breakdown": {
       "kwork": 175,
-      "fl": 16,
+      "fl": 17,
       "work24": 8,
       "workspace": 5,
       "tg": 37,
@@ -17,18 +17,35 @@
     },
     "feed_breakdown": {
       "all": 95,
-      "kwork": 29,
-      "fl": 16,
+      "kwork": 28,
+      "fl": 17,
       "work24": 8,
       "workspace": 5,
       "tg": 37
     },
-    "latest_event_at": "2026-12-15 08:32",
+    "latest_event_at": "2026-12-15 09:17",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "75–180 сек"
   },
   "items": [
+    {
+      "id": "ext:fl:5532520",
+      "source_group": "fl",
+      "source_label": "FL.ru",
+      "title": "Разработка Telegram-бота для мониторинга недостоверности сведений в ЕГРЮЛ (для всех)",
+      "summary": "1. Цель проекта Создать Telegram-бота, который в автоматическом режиме отслеживает появление новых записей о недостоверности сведений в ЕГРЮЛ (по данным ФНС РФ или через API агрегаторов) и оперативно отправляет карточку компании…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://www.fl.ru/projects/5532520/razrabotka-telegram-bota-dlya-monitoringa-nedostovernosti-svedeniy-v-egryul.html",
+      "published_label": "2026-12-15 09:17",
+      "sort_ts": "2026-12-15 09:17:57",
+      "category": "FL.ru",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:rueventjob:19972",
       "source_group": "tg",
@@ -1624,23 +1641,6 @@
       "category": "Юзабилити, тесты и помощь",
       "offers_count": 0,
       "hired_percent": 67,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "kw:3277961",
-      "source_group": "kwork",
-      "source_label": "Kwork",
-      "title": "Создать одностраничный сайт на Tilda по ТЗ",
-      "summary": "Нужно создать простой одностраничный сайт на Tilda по готовому техническому заданию и предоставленному визуальному референсу. Необходимо реализовать очень простой дизайн, ориентируясь на референс и адаптировать под разные устройс…",
-      "budget_num": 4500,
-      "budget_label": "4 500 ₽",
-      "url": "https://kwork.ru/projects/3277961",
-      "published_label": "2026-12-08 11:32",
-      "sort_ts": "2026-12-08 11:32:23",
-      "category": "Создание сайта",
-      "offers_count": 0,
-      "hired_percent": 0,
       "fit_score": null,
       "risk_verdict": ""
     }
