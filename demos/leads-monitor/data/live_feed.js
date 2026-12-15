@@ -1,15 +1,15 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-15 18:03",
+    "exported_at": "2026-12-15 18:33",
     "timezone": "UTC+7",
     "total_kwork_seen": 175,
     "total_kwork_evaluated": 108,
-    "total_external_leads": 68,
-    "total_processed": 243,
+    "total_external_leads": 69,
+    "total_processed": 244,
     "active_sources_count": 13,
     "db_breakdown": {
       "kwork": 175,
-      "fl": 17,
+      "fl": 18,
       "work24": 8,
       "workspace": 5,
       "tg": 38,
@@ -17,18 +17,35 @@ window.LIVE_FEED_FALLBACK = {
     },
     "feed_breakdown": {
       "all": 95,
-      "kwork": 27,
-      "fl": 17,
+      "kwork": 26,
+      "fl": 18,
       "work24": 8,
       "workspace": 5,
       "tg": 38
     },
-    "latest_event_at": "2026-12-15 11:01",
+    "latest_event_at": "2026-12-15 11:30",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "75–180 сек"
   },
   "items": [
+    {
+      "id": "ext:fl:5532543",
+      "source_group": "fl",
+      "source_label": "FL.ru",
+      "title": "SEO-аудит сайта выездного шиномонтажа и анализ конкурентов в Google (для всех)",
+      "summary": "Ищу SEO-специалиста для аудита сайта по услугам выездного шиномонтажа. Сайт давно не обновлялся и просел в Google относительно конкурентов. Нужен практичный план с приоритетами, а не общий отчет. Что сделать: 1) Проверить индекса…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://www.fl.ru/projects/5532543/seo-audit-sayta-vyiezdnogo-shinomontaja-i-analiz-konkurentov-v-google.html",
+      "published_label": "2026-12-15 11:30",
+      "sort_ts": "2026-12-15 11:30:51",
+      "category": "FL.ru",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:udafrii:16617",
       "source_group": "tg",
@@ -1624,23 +1641,6 @@ window.LIVE_FEED_FALLBACK = {
       "category": "Сервера и хостинг",
       "offers_count": 0,
       "hired_percent": 63,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "kw:3273517",
-      "source_group": "kwork",
-      "source_label": "Kwork",
-      "title": "Правки wordpress",
-      "summary": "до 10 мелких правок, горит кнопкаотключена, сползла строка-сделать отдельную страницу в коде, исправить итд,",
-      "budget_num": 500,
-      "budget_label": "500 ₽",
-      "url": "https://kwork.ru/projects/3273517",
-      "published_label": "2026-12-08 12:04",
-      "sort_ts": "2026-12-08 12:04:06",
-      "category": "Доработка и настройка сайта",
-      "offers_count": 0,
-      "hired_percent": 57,
       "fit_score": null,
       "risk_verdict": ""
     }
