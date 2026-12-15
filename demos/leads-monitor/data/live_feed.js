@@ -1,34 +1,51 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-15 12:03",
+    "exported_at": "2026-12-15 13:33",
     "timezone": "UTC+7",
     "total_kwork_seen": 175,
     "total_kwork_evaluated": 108,
-    "total_external_leads": 64,
-    "total_processed": 239,
+    "total_external_leads": 65,
+    "total_processed": 240,
     "active_sources_count": 13,
     "db_breakdown": {
       "kwork": 175,
       "fl": 16,
-      "work24": 7,
+      "work24": 8,
       "workspace": 5,
       "tg": 36,
       "other": 0
     },
     "feed_breakdown": {
       "all": 95,
-      "kwork": 31,
+      "kwork": 30,
       "fl": 16,
-      "work24": 7,
+      "work24": 8,
       "workspace": 5,
       "tg": 36
     },
-    "latest_event_at": "2026-12-15 05:02",
+    "latest_event_at": "2026-12-15 06:20",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "75–180 сек"
   },
   "items": [
+    {
+      "id": "ext:w24:40157",
+      "source_group": "work24",
+      "source_label": "Work24",
+      "title": "Дизайн карточек травяного чая для Wildberries и Ozon",
+      "summary": "Открыт 15 Дек в 09:20 Открыт Дизайн карточек травяного чая для Wildberries и Ozon Дизайн в маркетплейсах 15 000 ₽",
+      "budget_num": 15000,
+      "budget_label": "15 000 ₽",
+      "url": "https://work24.ru/order/40157-dizayn-kartochek-travyanogo-chaya-dlya-wildberries-i-ozon",
+      "published_label": "2026-12-15 06:20",
+      "sort_ts": "2026-12-15 06:20:53",
+      "category": "Work24",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7291",
       "source_group": "tg",
@@ -1624,23 +1641,6 @@ window.LIVE_FEED_FALLBACK = {
       "category": "Скрипты, боты и mini apps",
       "offers_count": 0,
       "hired_percent": 0,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "kw:3277963",
-      "source_group": "kwork",
-      "source_label": "Kwork",
-      "title": "Заменить дубли старой компании на новые",
-      "summary": "Описание и фото оставшиеся от старой компании заменить на многостраничном сайте! Анг язык. Много мы уже заменили, осталось что-то.. сайт - whiterivergroups.com/ исполнители без отзывов не рассматриваются!",
-      "budget_num": 3000,
-      "budget_label": "3 000 ₽",
-      "url": "https://kwork.ru/projects/3277963",
-      "published_label": "2026-12-08 11:28",
-      "sort_ts": "2026-12-08 11:28:18",
-      "category": "Доработка и настройка сайта",
-      "offers_count": 0,
-      "hired_percent": 90,
       "fit_score": null,
       "risk_verdict": ""
     }
