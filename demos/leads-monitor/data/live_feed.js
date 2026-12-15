@@ -1,34 +1,51 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-15 18:33",
+    "exported_at": "2026-12-15 20:33",
     "timezone": "UTC+7",
     "total_kwork_seen": 175,
     "total_kwork_evaluated": 108,
-    "total_external_leads": 69,
-    "total_processed": 244,
+    "total_external_leads": 70,
+    "total_processed": 245,
     "active_sources_count": 13,
     "db_breakdown": {
       "kwork": 175,
       "fl": 18,
-      "work24": 8,
+      "work24": 9,
       "workspace": 5,
       "tg": 38,
       "other": 0
     },
     "feed_breakdown": {
       "all": 95,
-      "kwork": 26,
+      "kwork": 25,
       "fl": 18,
-      "work24": 8,
+      "work24": 9,
       "workspace": 5,
       "tg": 38
     },
-    "latest_event_at": "2026-12-15 11:30",
+    "latest_event_at": "2026-12-15 13:12",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "75–180 сек"
   },
   "items": [
+    {
+      "id": "ext:w24:40209",
+      "source_group": "work24",
+      "source_label": "Work24",
+      "title": "Дизайн карточек шиповника и боярышника для Wildberries и Ozon",
+      "summary": "Открыт 15 Дек в 16:12 Открыт Дизайн карточек шиповника и боярышника для Wildberries и Ozon Дизайн в маркетплейсах 4 400 ₽ 18 Дек в 19:55",
+      "budget_num": 4400,
+      "budget_label": "4 400 ₽",
+      "url": "https://work24.ru/order/40209-dizayn-kartochek-shipovnika-i-boyaryshnika-dlya-wildberries-i-ozon",
+      "published_label": "2026-12-15 13:12",
+      "sort_ts": "2026-12-15 13:12:37",
+      "category": "Work24",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:fl:5532543",
       "source_group": "fl",
@@ -1624,23 +1641,6 @@ window.LIVE_FEED_FALLBACK = {
       "category": "Юзабилити, тесты и помощь",
       "offers_count": 0,
       "hired_percent": 50,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "kw:3276418",
-      "source_group": "kwork",
-      "source_label": "Kwork",
-      "title": "Куплю прокси для ПФ",
-      "summary": "нужен прокси для ПФ, любой не пойдет, в идеале чтоб вы на своем оборудовании его проверили , оплачу после проверки",
-      "budget_num": 3000,
-      "budget_label": "3 000 ₽",
-      "url": "https://kwork.ru/projects/3276418",
-      "published_label": "2026-12-08 12:08",
-      "sort_ts": "2026-12-08 12:08:16",
-      "category": "Сервера и хостинг",
-      "offers_count": 0,
-      "hired_percent": 63,
       "fit_score": null,
       "risk_verdict": ""
     }
