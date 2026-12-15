@@ -1,34 +1,51 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-15 16:33",
+    "exported_at": "2026-12-15 18:03",
     "timezone": "UTC+7",
     "total_kwork_seen": 175,
     "total_kwork_evaluated": 108,
-    "total_external_leads": 67,
-    "total_processed": 242,
+    "total_external_leads": 68,
+    "total_processed": 243,
     "active_sources_count": 13,
     "db_breakdown": {
       "kwork": 175,
       "fl": 17,
       "work24": 8,
       "workspace": 5,
-      "tg": 37,
+      "tg": 38,
       "other": 0
     },
     "feed_breakdown": {
       "all": 95,
-      "kwork": 28,
+      "kwork": 27,
       "fl": 17,
       "work24": 8,
       "workspace": 5,
-      "tg": 37
+      "tg": 38
     },
-    "latest_event_at": "2026-12-15 09:17",
+    "latest_event_at": "2026-12-15 11:01",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "75–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:udafrii:16617",
+      "source_group": "tg",
+      "source_label": "TG @udafrii",
+      "title": "Менеджер по развитию источников данных и сегментации аудитории в ABC.Data ABC.Data разрабатывает р...",
+      "summary": "Менеджер по развитию источников данных и сегментации аудитории в ABC.Data ABC.Data разрабатывает решения для работы с данными, лидогенерации и обработки информации. Команда работает в Big Data и Telecom. 🎯 Задачи: — Искать и разв…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/udafrii/16617",
+      "published_label": "2026-12-15 11:01",
+      "sort_ts": "2026-12-15 11:01:12",
+      "category": "TG @udafrii",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:fl:5532520",
       "source_group": "fl",
@@ -1624,23 +1641,6 @@ window.LIVE_FEED_FALLBACK = {
       "category": "Доработка и настройка сайта",
       "offers_count": 0,
       "hired_percent": 57,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "kw:3277960",
-      "source_group": "kwork",
-      "source_label": "Kwork",
-      "title": "Аналитик 1С ERP - разработка технического задания",
-      "summary": "Ищу опытного системного аналитика 1С для проекта по модернизации автоматизированного расчёта пени в крупной энергосбытовой компании. Необходимо: Изучить существующую архитектуру и бизнес-процессы. Описать AS-IS и TO-BE в BPMN. Пр…",
-      "budget_num": 4000,
-      "budget_label": "4 000 ₽",
-      "url": "https://kwork.ru/projects/3277960",
-      "published_label": "2026-12-08 11:43",
-      "sort_ts": "2026-12-08 11:43:51",
-      "category": "Юзабилити, тесты и помощь",
-      "offers_count": 0,
-      "hired_percent": 67,
       "fit_score": null,
       "risk_verdict": ""
     }
