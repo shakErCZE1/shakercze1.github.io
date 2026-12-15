@@ -1,34 +1,51 @@
 {
   "stats": {
-    "exported_at": "2026-12-15 09:27",
+    "exported_at": "2026-12-15 12:03",
     "timezone": "UTC+7",
     "total_kwork_seen": 175,
     "total_kwork_evaluated": 108,
-    "total_external_leads": 63,
-    "total_processed": 238,
+    "total_external_leads": 64,
+    "total_processed": 239,
     "active_sources_count": 13,
     "db_breakdown": {
       "kwork": 175,
       "fl": 16,
       "work24": 7,
       "workspace": 5,
-      "tg": 35,
+      "tg": 36,
       "other": 0
     },
     "feed_breakdown": {
       "all": 95,
-      "kwork": 32,
+      "kwork": 31,
       "fl": 16,
       "work24": 7,
       "workspace": 5,
-      "tg": 35
+      "tg": 36
     },
-    "latest_event_at": "2026-12-15 01:42",
+    "latest_event_at": "2026-12-15 05:02",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "75–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7291",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "⁠ #ищу Ищу разработчика для создания сайта SaaS-агрегатора нейросетей с доступом к популярным ИИ-м...",
+      "summary": "⁠ #ищу Ищу разработчика для создания сайта SaaS-агрегатора нейросетей с доступом к популярным ИИ-моделям и подключением платёжного провайдера. Нужно связать стек через собственное ядро, доработать UI LibreChat в едином стиле и вс…",
+      "budget_num": 90000,
+      "budget_label": "90 000 ₽",
+      "url": "https://t.me/program_job/7291",
+      "published_label": "2026-12-15 05:02",
+      "sort_ts": "2026-12-15 05:02:03",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7290",
       "source_group": "tg",
@@ -1624,23 +1641,6 @@
       "category": "Доработка и настройка сайта",
       "offers_count": 0,
       "hired_percent": 90,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "kw:3277959",
-      "source_group": "kwork",
-      "source_label": "Kwork",
-      "title": "Требуется СЕО оптимизация сайта https://mebeli-sajt.ru",
-      "summary": "Требуется техническая и СЕО оптимизация сайта https://mebeli-sajt.ru. Сайт частично оптимизирован, требуется исправление ошибок, техническая СЕО оптимизация, продвижение",
-      "budget_num": 20000,
-      "budget_label": "20 000 ₽",
-      "url": "https://kwork.ru/projects/3277959",
-      "published_label": "2026-12-08 11:18",
-      "sort_ts": "2026-12-08 11:18:07",
-      "category": "Доработка и настройка сайта",
-      "offers_count": 0,
-      "hired_percent": 60,
       "fit_score": null,
       "risk_verdict": ""
     }
