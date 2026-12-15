@@ -1,34 +1,51 @@
 {
   "stats": {
-    "exported_at": "2026-12-15 13:33",
+    "exported_at": "2026-12-15 15:33",
     "timezone": "UTC+7",
     "total_kwork_seen": 175,
     "total_kwork_evaluated": 108,
-    "total_external_leads": 65,
-    "total_processed": 240,
+    "total_external_leads": 66,
+    "total_processed": 241,
     "active_sources_count": 13,
     "db_breakdown": {
       "kwork": 175,
       "fl": 16,
       "work24": 8,
       "workspace": 5,
-      "tg": 36,
+      "tg": 37,
       "other": 0
     },
     "feed_breakdown": {
       "all": 95,
-      "kwork": 30,
+      "kwork": 29,
       "fl": 16,
       "work24": 8,
       "workspace": 5,
-      "tg": 36
+      "tg": 37
     },
-    "latest_event_at": "2026-12-15 06:20",
+    "latest_event_at": "2026-12-15 08:32",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "75–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:rueventjob:19972",
+      "source_group": "tg",
+      "source_label": "TG @rueventjob",
+      "title": "( #Удалёнка ) Требуется #специалист по карточкам товаров 🛍 💯 Оплата: 3 000–4 000 ₽ за рабочий день +...",
+      "summary": "( #Удалёнка ) Требуется #специалист по карточкам товаров 🛍 💯 Оплата: 3 000–4 000 ₽ за рабочий день + бонусы 🕐 Работай от 2 часов в день или по выходным 💻 Спокойная работа онлайн без звонков Что нужно делать: • загружать фото и ма…",
+      "budget_num": 3000,
+      "budget_label": "3 000 ₽",
+      "url": "https://t.me/rueventjob/19972",
+      "published_label": "2026-12-15 08:32",
+      "sort_ts": "2026-12-15 08:32:20",
+      "category": "TG @rueventjob",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:w24:40157",
       "source_group": "work24",
@@ -1622,23 +1639,6 @@
       "published_label": "2026-12-08 11:32",
       "sort_ts": "2026-12-08 11:32:23",
       "category": "Создание сайта",
-      "offers_count": 0,
-      "hired_percent": 0,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "kw:3277958",
-      "source_group": "kwork",
-      "source_label": "Kwork",
-      "title": "Написать легкого бота в ТГ для выдачи файлов",
-      "summary": "Ищу программиста на простую разовую задачу: собрать небольшого бота, который проверяет подписку на канал и после этого скидывает пользователю текстовый файл или ссылку. Мы стриминг-студия, работы с софтом и контентом много, поэто…",
-      "budget_num": 5000,
-      "budget_label": "5 000 ₽",
-      "url": "https://kwork.ru/projects/3277958",
-      "published_label": "2026-12-08 11:31",
-      "sort_ts": "2026-12-08 11:31:06",
-      "category": "Скрипты, боты и mini apps",
       "offers_count": 0,
       "hired_percent": 0,
       "fit_score": null,
