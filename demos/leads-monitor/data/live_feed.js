@@ -1,34 +1,51 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-16 07:58",
+    "exported_at": "2026-12-16 12:28",
     "timezone": "UTC+7",
     "total_kwork_seen": 175,
     "total_kwork_evaluated": 108,
-    "total_external_leads": 74,
-    "total_processed": 249,
+    "total_external_leads": 75,
+    "total_processed": 250,
     "active_sources_count": 13,
     "db_breakdown": {
       "kwork": 175,
       "fl": 18,
       "work24": 11,
       "workspace": 5,
-      "tg": 40,
+      "tg": 41,
       "other": 0
     },
     "feed_breakdown": {
       "all": 95,
-      "kwork": 21,
+      "kwork": 20,
       "fl": 18,
       "work24": 11,
       "workspace": 5,
-      "tg": 40
+      "tg": 41
     },
-    "latest_event_at": "2026-12-16 00:45",
+    "latest_event_at": "2026-12-16 05:17",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "75–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7308",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "🔥 Срочно ищу веб-разработчика / вайбкодера для создания сайта 💻 Формат: удалённо 💰 Бюджет: обсуждает...",
+      "summary": "🔥 Срочно ищу веб-разработчика / вайбкодера для создания сайта 💻 Формат: удалённо 💰 Бюджет: обсуждается индивидуально после ознакомления с задачей. Что необходимо сделать: — Разработать сайт с нуля. — Реализовать современный адапт…",
+      "budget_num": 0,
+      "budget_label": "обсуждается индивидуально после озн",
+      "url": "https://t.me/program_job/7308",
+      "published_label": "2026-12-16 05:17",
+      "sort_ts": "2026-12-16 05:17:02",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:w24:40229",
       "source_group": "work24",
@@ -1621,23 +1638,6 @@ window.LIVE_FEED_FALLBACK = {
       "url": "https://kwork.ru/projects/3277984",
       "published_label": "2026-12-08 13:12",
       "sort_ts": "2026-12-08 13:12:11",
-      "category": "Скрипты, боты и mini apps",
-      "offers_count": 0,
-      "hired_percent": 57,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "kw:3277981",
-      "source_group": "kwork",
-      "source_label": "Kwork",
-      "title": "Tik-Tok автоматизировать",
-      "summary": "Нужен разработчик, который предоставит рабочий скрипт для TikTok. Можно написать его с нуля или предложить готовое решение с доработкой под задачу. Что должен уметь скрипт: публиковать комментарий к видео по ссылке или ID; отвеча…",
-      "budget_num": 5000,
-      "budget_label": "5 000 ₽",
-      "url": "https://kwork.ru/projects/3277981",
-      "published_label": "2026-12-08 12:42",
-      "sort_ts": "2026-12-08 12:42:09",
       "category": "Скрипты, боты и mini apps",
       "offers_count": 0,
       "hired_percent": 57,
