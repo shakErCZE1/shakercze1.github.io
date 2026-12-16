@@ -1,34 +1,51 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-16 12:28",
+    "exported_at": "2026-12-16 12:58",
     "timezone": "UTC+7",
     "total_kwork_seen": 175,
     "total_kwork_evaluated": 108,
-    "total_external_leads": 75,
-    "total_processed": 250,
+    "total_external_leads": 76,
+    "total_processed": 251,
     "active_sources_count": 13,
     "db_breakdown": {
       "kwork": 175,
       "fl": 18,
-      "work24": 11,
+      "work24": 12,
       "workspace": 5,
       "tg": 41,
       "other": 0
     },
     "feed_breakdown": {
       "all": 95,
-      "kwork": 20,
+      "kwork": 19,
       "fl": 18,
-      "work24": 11,
+      "work24": 12,
       "workspace": 5,
       "tg": 41
     },
-    "latest_event_at": "2026-12-16 05:17",
+    "latest_event_at": "2026-12-16 05:47",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "75–180 сек"
   },
   "items": [
+    {
+      "id": "ext:w24:40259",
+      "source_group": "work24",
+      "source_label": "Work24",
+      "title": "Создание карточек товара на Ozon, Wilberies",
+      "summary": "Открыт 16 Дек в 08:47 Открыт Создание карточек товара на Ozon, Wilberies Маркетплейсы 300 ₽ 16 Дек в 19:55",
+      "budget_num": 300,
+      "budget_label": "300 ₽",
+      "url": "https://work24.ru/order/40259-sozdanie-kartochek-tovara-na-ozon-wilberies",
+      "published_label": "2026-12-16 05:47",
+      "sort_ts": "2026-12-16 05:47:19",
+      "category": "Work24",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7308",
       "source_group": "tg",
@@ -1624,23 +1641,6 @@ window.LIVE_FEED_FALLBACK = {
       "category": "Базы данных и клиентов",
       "offers_count": 0,
       "hired_percent": 85,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "kw:3277984",
-      "source_group": "kwork",
-      "source_label": "Kwork",
-      "title": "Создание своей ии модели или ии агента",
-      "summary": "Ищу программиста который сделает для меня собственную модель(ии) нейронку , владение программированием от 8 лет, владение им продвинутое , умение работать с api серверами , хостинги , выполнять весь функционал которой я хочу и ко…",
-      "budget_num": 14000,
-      "budget_label": "14 000 ₽",
-      "url": "https://kwork.ru/projects/3277984",
-      "published_label": "2026-12-08 13:12",
-      "sort_ts": "2026-12-08 13:12:11",
-      "category": "Скрипты, боты и mini apps",
-      "offers_count": 0,
-      "hired_percent": 57,
       "fit_score": null,
       "risk_verdict": ""
     }
