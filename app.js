@@ -12,7 +12,7 @@
     all: 'Все',
     sites: 'Сайты и лендинги',
     bots: 'Telegram-боты',
-    scripts: 'Скрипты и парсеры'
+    scripts: 'AI-агенты и скрипты'
   };
 
   const projects = Array.isArray(window.PROJECTS) ? window.PROJECTS : [];

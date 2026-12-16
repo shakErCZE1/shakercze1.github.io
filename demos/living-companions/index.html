@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Живые персонажи — мультимодальный AI-агент и 3D-компаньоны</title>
+  <meta name="description" content="Инженерный кейс-разбор десктопного мультимодального AI-агента: 20.8k строк ядра, 11 обученных с нуля RVC-голосов, Vision + Function Calling, память и 582 MoCap-клипа.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none'%3E%3Crect width='32' height='32' rx='6' fill='%230B0F17' stroke='%23A855F7' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='8' stroke='%2310B981' stroke-width='1.8'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23F97316'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <a href="../../" class="back-link" title="Вернуться в портфолио">← Портфолио</a>
+          <span class="divider" aria-hidden="true"></span>
+          <div class="brand">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <div class="brand-text">
+              <h1>Живые персонажи</h1>
+              <span class="brand-sub">PET-ПРОЕКТ · В РАЗРАБОТКЕ</span>
+            </div>
+          </div>
+          <span class="updated-pill">E2E-аудит PASS · 06.12.2026</span>
+        </div>
+
+        <div class="topbar-right">
+          <a
+            href="https://t.me/snak_kozinak"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Обсудить AI-агента (@snak_kozinak)
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-wrap">
+      <section class="notice-banner" aria-label="Статус и концепция проекта">
+        <div class="notice-badge">AI-АГЕНТ · 3 ФАЗЫ PASS</div>
+        <p class="notice-text">
+          Личный десктопный мультимодальный AI-агент (Electron + Three.js + Node.js + локальный Python STT/TTS/RVC).
+          Проект делался для себя и сейчас на паузе перед финальной полировкой оставшихся MoCap-анимаций, но всё базовое ядро,
+          безопасный Function Calling, 11 обученных с нуля голосов и мультиагентные сценки уже прошли автоматический E2E QA-аудит.
+        </p>
+      </section>
+
+      <section class="kpi-grid" aria-label="Ключевые инженерные показатели">
+        <article class="kpi-card">
+          <span class="kpi-label">Ядро системы</span>
+          <strong class="kpi-value">20 794</strong>
+          <span class="kpi-sub">строк кода (src/ + native/, без сторонних пакетов)</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Голоса с нуля</span>
+          <strong class="kpi-value">11 / 11</strong>
+          <span class="kpi-sub">F5-TTS + RVC · среднее сходство 87.0%</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Скорость и рендер</span>
+          <strong class="kpi-value">1.95 с · 162 FPS</strong>
+          <span class="kpi-sub">средний ответ LLM · 0 ошибок консоли</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">3D и MoCap-анимация</span>
+          <strong class="kpi-value">582 клипа</strong>
+          <span class="kpi-sub">6 VRM + 5 PBR GLB · посадка на окна 0 px</span>
+        </article>
+      </section>
+
+      <section class="section-card" aria-label="Архитектура AI-агента">
+        <div class="section-head">
+          <div>
+            <h2>Архитектура AI-агента: от микрофона до 3D-оверлея</h2>
+            <p class="section-desc">Нажмите на любой этап конвейера, чтобы посмотреть модули, инженерные решения и реальные замеры.</p>
+          </div>
+          <span class="mono-pill">STT → Router → LLM + Tools + Memory → RVC</span>
+        </div>
+
+        <div class="arch-grid">
+          <div id="archNodes" class="arch-nodes" role="tablist" aria-label="Этапы конвейера AI-агента"></div>
+          <article id="archDetail" class="arch-detail" aria-live="polite"></article>
+        </div>
+      </section>
+
+      <section class="studio-grid" aria-label="Живые голоса и мультиагентная сценка">
+        <section class="section-card voice-studio">
+          <div class="section-head">
+            <div>
+              <h2>Обученные с нуля RVC-голоса</h2>
+              <p class="section-desc">Реальные записи из WASAPI loopback после прохождения F5-TTS + собственной RVC-модели и Web Audio DSP.</p>
+            </div>
+            <span class="mono-pill mono-pill-purple">5 из 11 семплов</span>
+          </div>
+
+          <div id="voiceTabs" class="voice-list" role="tablist" aria-label="Выбор голоса персонажа"></div>
+
+          <div class="audio-box">
+            <div class="audio-box-head">
+              <div>
+                <strong id="voiceTitle">—</strong>
+                <span id="voiceMeta" class="audio-meta">—</span>
+              </div>
+              <span id="voiceSim" class="sim-badge">—</span>
+            </div>
+            <p id="voiceTranscript" class="voice-transcript">—</p>
+            <audio id="voiceAudio" class="native-audio" controls preload="metadata"></audio>
+          </div>
+        </section>
+
+        <section class="section-card band-studio">
+          <div class="section-head">
+            <div>
+              <h2>Мультиагентная сценка (3 героя)</h2>
+              <p class="section-desc">Аня, Гоуст и Кира «Они» в реальном времени видят открытую вкладку YouTube, спорят между собой и наводят взгляд на говорящего.</p>
+            </div>
+            <span class="mono-pill mono-pill-emerald">0.57 ₽ за сценку</span>
+          </div>
+
+          <div class="band-metrics">
+            <span class="meta-chip">Модель: gemini-3.5-flash-lite</span>
+            <span class="meta-chip">Длительность: 48.7 с</span>
+            <span class="meta-chip meta-chip-emerald">Перекрытие речи: 0.0 мс</span>
+            <span class="meta-chip">Предсинтез TTS: 6/6</span>
+          </div>
+
+          <audio id="bandAudio" class="native-audio" controls preload="metadata" src="./media/band_scene.mp3"></audio>
+
+          <div id="bandTurns" class="band-turns"></div>
+        </section>
+      </section>
+
+      <section class="section-card" aria-label="Реальные кадры оверлея и интерфейса">
+        <div class="section-head">
+          <div>
+            <h2>Живые кадры из рабочего приложения и 3D-аудита</h2>
+            <p class="section-desc">Нажмите на любой кадр, чтобы открыть его в полном размере.</p>
+          </div>
+          <span class="mono-pill">VRM + PBR GLB · Electron α-канал</span>
+        </div>
+
+        <div id="galleryGrid" class="gallery-grid"></div>
+      </section>
+
+      <section class="section-card" aria-label="Итоги автоматического E2E QA-аудита">
+        <div class="section-head">
+          <div>
+            <h2>Автоматический E2E QA-аудитор (прогон от 06.12.2026)</h2>
+            <p class="section-desc">Самописный Python-аудитор сам поднимает приложение, гонит синтетическую речь в VB-Cable, проверяет физику окон и VRAM.</p>
+          </div>
+          <span class="pass-badge">ALL PHASES PASS</span>
+        </div>
+
+        <div class="table-wrap">
+          <table class="qa-table">
+            <thead>
+              <tr>
+                <th>Контур проверки</th>
+                <th>Что проверялось</th>
+                <th>Фактический результат</th>
+                <th>Статус</th>
+              </tr>
+            </thead>
+            <tbody id="qaTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="lightboxDialog" class="lightbox-dialog" aria-labelledby="lightboxCaption">
+    <div class="lightbox-box">
+      <div class="lightbox-head">
+        <strong id="lightboxCaption">Кадр</strong>
+        <button type="button" id="lightboxClose" class="btn btn-ghost btn-sm" aria-label="Закрыть просмотр">Закрыть ✕</button>
+      </div>
+      <div id="lightboxMedia"></div>
+    </div>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>
