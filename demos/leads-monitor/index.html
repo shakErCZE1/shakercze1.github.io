@@ -44,47 +44,57 @@
     <main class="container main-wrap">
       <section class="notice-banner" aria-label="Как работают данные">
         <div class="notice-badge">Реальная БД</div>
-        <p class="notice-text">
-          На этой странице показаны обезличенные заказы напрямую из рабочей SQLite-базы активного бота
-          <a href="https://t.me/KworkMonitoriBot?start=demo" target="_blank" rel="noopener noreferrer">@KworkMonitoriBot</a>
-          (автовыгрузка каждые 30 минут). Веб-витрина доступна 24/7, а гостевой режим в Telegram отвечает в реальном времени при запущенном сервере мониторинга.
-        </p>
-      </section>
+          <p class="notice-text">
+            На этой странице показаны обезличенные заказы и вакансии напрямую из рабочей SQLite-базы активного бота
+            <a href="https://t.me/KworkMonitoriBot?start=demo" target="_blank" rel="noopener noreferrer">@KworkMonitoriBot</a>
+            — сбор с фриланс-бирж, 25 профильных Telegram-каналов и hh.ru + реактивный радар чатов (автовыгрузка каждые 30 минут). Веб-витрина доступна 24/7, а гостевой режим в Telegram отвечает в реальном времени.
+          </p>
+        </section>
 
-      <section class="kpi-grid" aria-label="Ключевые показатели">
-        <article class="kpi-card">
-          <span class="kpi-label">Всего обработано</span>
-          <strong id="kpiTotal" class="kpi-value">—</strong>
-          <span id="kpiTotalSub" class="kpi-sub">загружаем статистику...</span>
-        </article>
-        <article class="kpi-card">
-          <span class="kpi-label">Площадок и лент</span>
-          <strong id="kpiSources" class="kpi-value">—</strong>
-          <span class="kpi-sub">биржи + профильные TG-каналы</span>
-        </article>
-        <article class="kpi-card">
-          <span class="kpi-label">Свежая находка</span>
-          <strong id="kpiLatest" class="kpi-value kpi-value-sm">—</strong>
-          <span id="kpiExportedSub" class="kpi-sub">время UTC+7</span>
-        </article>
-        <article class="kpi-card">
-          <span class="kpi-label">Цикл опроса</span>
-          <strong id="kpiInterval" class="kpi-value">75–180 с</strong>
-          <span class="kpi-sub">дедупликация SQLite без повторов</span>
-        </article>
-      </section>
+        <section class="kpi-grid" aria-label="Ключевые показатели">
+          <article class="kpi-card">
+            <span class="kpi-label">Всего обработано</span>
+            <strong id="kpiTotal" class="kpi-value">—</strong>
+            <span id="kpiTotalSub" class="kpi-sub">загружаем статистику...</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Площадок и лент</span>
+            <strong id="kpiSources" class="kpi-value">—</strong>
+            <span id="kpiSourcesSub" class="kpi-sub">6 площадок + 25 TG-каналов</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Свежая находка</span>
+            <strong id="kpiLatest" class="kpi-value kpi-value-sm">—</strong>
+            <span id="kpiExportedSub" class="kpi-sub">время UTC+7</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Цикл опроса</span>
+            <strong id="kpiInterval" class="kpi-value">25–180 с</strong>
+            <span class="kpi-sub">чаты 25–180 с · биржи и 25 TG 75 с · SQLite без дублей</span>
+          </article>
+        </section>
 
-      <section class="filters-panel" aria-label="Живые фильтры ленты">
-        <div id="sourceTabs" class="source-tabs" role="tablist" aria-label="Фильтр по площадке">
-          <button type="button" class="source-tab is-active" data-source="all" role="tab" aria-selected="true">
-            Все <span class="tab-count" data-cnt="all">0</span>
-          </button>
-          <button type="button" class="source-tab" data-source="kwork" role="tab" aria-selected="false">
-            Kwork <span class="tab-count" data-cnt="kwork">0</span>
-          </button>
-          <button type="button" class="source-tab" data-source="fl" role="tab" aria-selected="false">
-            FL.ru <span class="tab-count" data-cnt="fl">0</span>
-          </button>
+        <section class="contours-strip" aria-label="Активные контуры системы">
+          <span id="chipTgChannels" class="contour-chip">25 TG-каналов · asyncio</span>
+          <span id="chipHhFeeds" class="contour-chip">7 профильных лент hh.ru</span>
+          <span id="chipPlatforms" class="contour-chip">5 бирж · Kwork, FL, Work24, Workspace, Freelancejob</span>
+          <span id="chipChatWatchers" class="contour-chip">6 чатов в CDP-радаре · TG, hh, Kwork, FL, Авито, Яндекс</span>
+        </section>
+
+        <section class="filters-panel" aria-label="Живые фильтры ленты">
+          <div id="sourceTabs" class="source-tabs" role="tablist" aria-label="Фильтр по площадке">
+            <button type="button" class="source-tab is-active" data-source="all" role="tab" aria-selected="true">
+              Все <span class="tab-count" data-cnt="all">0</span>
+            </button>
+            <button type="button" class="source-tab" data-source="kwork" role="tab" aria-selected="false">
+              Kwork <span class="tab-count" data-cnt="kwork">0</span>
+            </button>
+            <button type="button" class="source-tab" data-source="hh" role="tab" aria-selected="false">
+              hh.ru <span class="tab-count" data-cnt="hh">0</span>
+            </button>
+            <button type="button" class="source-tab" data-source="fl" role="tab" aria-selected="false">
+              FL.ru <span class="tab-count" data-cnt="fl">0</span>
+            </button>
           <button type="button" class="source-tab" data-source="work24" role="tab" aria-selected="false">
             Work24 <span class="tab-count" data-cnt="work24">0</span>
           </button>
@@ -99,7 +109,7 @@
         <div class="filters-controls">
           <label class="field-box">
             <span class="field-label">Поиск по задачам</span>
-            <input type="search" id="searchInput" class="field-input" placeholder="Например: парсер, бот, сайт, CRM">
+            <input type="search" id="searchInput" class="field-input" placeholder="Например: парсер, бот, сайт, hh.ru">
           </label>
 
           <label class="field-box">
@@ -176,10 +186,10 @@
             <section class="pipeline-card" aria-label="Устройство системы">
               <h3>Как устроен конвейер</h3>
               <ol class="pipeline-steps">
-                <li><strong>Сбор 24/7:</strong> параллельный опрос Kwork, FL.ru, Work24, Workspace и Telegram-каналов на <code>httpx</code>.</li>
-                <li><strong>Дедупликация SQLite:</strong> таблицы <code>seen_projects</code> и <code>external_leads</code> исключают дубли при перезапусках.</li>
-                <li><strong>Умный отбор:</strong> отсечка по бюджету, проценту найма, числу откликов и стоп-словам.</li>
-                <li><strong>Доставка:</strong> мгновенная карточка в <code>aiogram 3</code> (для админа и в гостевом демо) + авто-снимок на сайт.</li>
+                <li><strong>Параллельный сбор 24/7:</strong> асинхронный парсинг 25 Telegram-каналов (<code>asyncio.Semaphore</code>), 5 бирж (Kwork, FL.ru, Work24, Workspace, Freelancejob) на <code>httpx</code> и 7 профильных лент hh.ru.</li>
+                <li><strong>Реактивный радар чатов:</strong> фоновый CDP-наблюдатель отслеживает входящие в Telegram, hh.ru, Kwork, FL.ru, Авито и Яндекс Исполнителях каждые 25–180 сек без сброса сессии.</li>
+                <li><strong>Дедупликация SQLite и фильтры:</strong> таблицы <code>seen_projects</code>, <code>external_leads</code> и <code>hh_vacancies_seen</code> исключают дубли, отсекают стоп-слова, нецелевой график и 0% найма.</li>
+                <li><strong>Доставка и витрина:</strong> мгновенная карточка в <code>aiogram 3</code> (админу и гостевой демо-режим) + авто-снимок <code>JSON/JS</code> на сайт 24/7.</li>
               </ol>
               <div class="cta-row">
                 <a href="https://t.me/snak_kozinak" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">

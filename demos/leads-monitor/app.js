@@ -6,9 +6,11 @@
 (function () {
   const SOURCE_CLASS_MAP = {
     kwork: 'src-kwork',
+    hh: 'src-hh',
     fl: 'src-fl',
     work24: 'src-work24',
     workspace: 'src-workspace',
+    freelancejob: 'src-freelancejob',
     tg: 'src-tg',
     other: 'src-other',
   };
@@ -31,9 +33,14 @@
     kpiTotal: document.getElementById('kpiTotal'),
     kpiTotalSub: document.getElementById('kpiTotalSub'),
     kpiSources: document.getElementById('kpiSources'),
+    kpiSourcesSub: document.getElementById('kpiSourcesSub'),
     kpiLatest: document.getElementById('kpiLatest'),
     kpiExportedSub: document.getElementById('kpiExportedSub'),
     kpiInterval: document.getElementById('kpiInterval'),
+    chipTgChannels: document.getElementById('chipTgChannels'),
+    chipHhFeeds: document.getElementById('chipHhFeeds'),
+    chipPlatforms: document.getElementById('chipPlatforms'),
+    chipChatWatchers: document.getElementById('chipChatWatchers'),
     sourceTabs: document.getElementById('sourceTabs'),
     searchInput: document.getElementById('searchInput'),
     stopWordsInput: document.getElementById('stopWordsInput'),
@@ -77,20 +84,33 @@
       : 'Данные загружены';
 
     el.kpiTotal.textContent = String(st.total_processed ?? state.allItems.length);
-    el.kpiTotalSub.textContent = `${st.total_kwork_seen || 0} Kwork + ${st.total_external_leads || 0} внешние`;
-    el.kpiSources.textContent = String(st.active_sources_count || 7);
+    el.kpiTotalSub.textContent = `${st.total_kwork_seen || 0} Kwork + ${st.total_external_leads || 0} биржи/TG + ${st.total_hh_vacancies || 0} hh.ru`;
+    el.kpiSources.textContent = String(st.active_sources_count || 31);
+    if (el.kpiSourcesSub && st.sources_sub) {
+      el.kpiSourcesSub.textContent = st.sources_sub;
+    }
     el.kpiLatest.textContent = st.latest_event_at || '—';
     el.kpiExportedSub.textContent = `экспорт в ${st.exported_at || '—'}`;
     if (st.intervals) el.kpiInterval.textContent = st.intervals;
+
+    if (el.chipTgChannels && st.tg_channels_count) {
+      el.chipTgChannels.textContent = `${st.tg_channels_count} TG-каналов · asyncio`;
+    }
+    if (el.chipHhFeeds && st.hh_queries_count) {
+      el.chipHhFeeds.textContent = `${st.hh_queries_count} профильных лент hh.ru`;
+    }
+    if (el.chipChatWatchers && st.chat_watchers_count) {
+      el.chipChatWatchers.textContent = `${st.chat_watchers_count} чатов в CDP-радаре · TG, hh, Kwork, FL, Авито, Яндекс`;
+    }
   }
 
   function updateTabCounts() {
     const search = state.searchQuery.trim().toLowerCase();
     const stopWords = parseStopWords(state.stopWordsRaw);
-    const counts = { all: 0, kwork: 0, fl: 0, work24: 0, workspace: 0, tg: 0 };
+    const counts = { all: 0, kwork: 0, hh: 0, fl: 0, work24: 0, workspace: 0, tg: 0 };
 
     state.allItems.forEach((item) => {
-      const hay = `${item.title} ${item.summary} ${item.source_label}`.toLowerCase();
+      const hay = `${item.title} ${item.summary} ${item.source_label} ${item.employer || ''} ${item.schedule || ''}`.toLowerCase();
       if (search && !hay.includes(search)) return;
       if (stopWords.some((w) => hay.includes(w))) return;
       if (state.minBudget > 0 && (item.budget_num || 0) < state.minBudget) return;
@@ -117,7 +137,7 @@
       if (state.activeSource !== 'all' && item.source_group !== state.activeSource) {
         return false;
       }
-      const hay = `${item.title} ${item.summary} ${item.source_label}`.toLowerCase();
+      const hay = `${item.title} ${item.summary} ${item.source_label} ${item.employer || ''} ${item.schedule || ''}`.toLowerCase();
       if (search && !hay.includes(search)) {
         return false;
       }
@@ -155,23 +175,36 @@
       el.tgTime.textContent = '—';
       el.tgSummary.textContent = 'Измените параметры фильтра слева, чтобы увидеть карточку уведомления.';
       el.tgExtraMeta.textContent = '';
+      el.tgOriginalLink.textContent = 'Открыть оригинал заказа';
       el.tgOriginalLink.href = '#';
       return;
     }
 
-    el.tgSourceLine.textContent = `Новый заказ · ${item.source_label}`;
+    const isHh = item.source_group === 'hh';
+    el.tgSourceLine.textContent = isHh
+      ? 'Новая вакансия · hh.ru'
+      : `Новый заказ · ${item.source_label}`;
     el.tgTitle.textContent = item.title;
-    el.tgBudget.textContent = `Бюджет: ${item.budget_label}`;
+    el.tgBudget.textContent = isHh
+      ? `Зарплата: ${item.budget_label}`
+      : `Бюджет: ${item.budget_label}`;
     el.tgTime.textContent = item.published_label || '';
-    el.tgSummary.textContent = item.summary || 'Описание доступно по ссылке заказа.';
+    el.tgSummary.textContent = item.summary || 'Описание доступно по ссылке.';
 
     const parts = [];
-    if (item.category && item.category !== item.source_label) parts.push(item.category);
-    if (item.offers_count !== null && item.offers_count !== undefined) parts.push(`Откликов: ${item.offers_count}`);
-    if (item.hired_percent !== null && item.hired_percent !== undefined) parts.push(`Найм: ${item.hired_percent}%`);
-    if (item.fit_score) parts.push(`Скоринг: ${item.fit_score}/100`);
+    if (isHh) {
+      if (item.employer) parts.push(item.employer);
+      if (item.schedule) parts.push(item.schedule);
+      if (item.experience) parts.push(`Опыт: ${item.experience}`);
+    } else {
+      if (item.category && item.category !== item.source_label) parts.push(item.category);
+      if (item.offers_count !== null && item.offers_count !== undefined) parts.push(`Откликов: ${item.offers_count}`);
+      if (item.hired_percent !== null && item.hired_percent !== undefined) parts.push(`Найм: ${item.hired_percent}%`);
+      if (item.fit_score) parts.push(`Скоринг: ${item.fit_score}/100`);
+    }
     el.tgExtraMeta.textContent = parts.join(' · ');
 
+    el.tgOriginalLink.textContent = isHh ? 'Открыть вакансию' : 'Открыть оригинал заказа';
     el.tgOriginalLink.href = item.url && item.url.startsWith('http') ? item.url : 'https://t.me/KworkMonitoriBot?start=demo';
   }
 
@@ -217,6 +250,11 @@
         if (item.offers_count !== null) tags.appendChild(createNode('span', 'meta-chip', `Откликов: ${item.offers_count}`));
         if (item.hired_percent !== null) tags.appendChild(createNode('span', 'meta-chip', `Найм: ${item.hired_percent}%`));
         if (item.fit_score) tags.appendChild(createNode('span', 'meta-chip meta-chip-score', `Fit ${item.fit_score}/100`));
+      } else if (item.source_group === 'hh') {
+        if (item.employer) tags.appendChild(createNode('span', 'meta-chip', item.employer));
+        if (item.schedule) tags.appendChild(createNode('span', 'meta-chip', item.schedule));
+        if (item.experience) tags.appendChild(createNode('span', 'meta-chip', `Опыт: ${item.experience}`));
+        if (tags.childElementCount === 0) tags.appendChild(createNode('span', 'meta-chip', 'SQLite дедупликация hh.ru'));
       } else {
         tags.appendChild(createNode('span', 'meta-chip', 'SQLite дедупликация'));
       }
@@ -224,7 +262,11 @@
 
       const actions = createNode('div', 'lead-actions');
       if (item.url && item.url.startsWith('http')) {
-        const link = createNode('a', 'card-link-btn', 'Открыть заказ →');
+        const link = createNode(
+          'a',
+          'card-link-btn',
+          item.source_group === 'hh' ? 'Открыть вакансию →' : 'Открыть заказ →'
+        );
         link.href = item.url;
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
