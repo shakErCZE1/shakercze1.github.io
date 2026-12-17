@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-17 18:56",
+    "exported_at": "2026-12-17 19:26",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
     "total_external_leads": 84,
-    "total_hh_vacancies": 117,
-    "total_processed": 416,
+    "total_hh_vacancies": 119,
+    "total_processed": 418,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,7 +15,7 @@ window.LIVE_FEED_FALLBACK = {
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 117,
+      "hh": 119,
       "fl": 18,
       "work24": 12,
       "workspace": 5,
@@ -26,39 +26,19 @@ window.LIVE_FEED_FALLBACK = {
     "feed_breakdown": {
       "all": 100,
       "kwork": 13,
-      "hh": 18,
-      "fl": 14,
+      "hh": 17,
+      "fl": 15,
       "work24": 12,
       "workspace": 1,
       "freelancejob": 0,
       "tg": 42
     },
-    "latest_event_at": "2026-12-17 18:56",
+    "latest_event_at": "2026-12-17 18:39",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
-    {
-      "id": "hh:140260107",
-      "source_group": "hh",
-      "source_label": "hh.ru",
-      "title": "Продюсер онлайн-курса",
-      "summary": "Хотите превратить сильную программу по востребованной теме и уже собранную аудиторию в успешный запуск?Ищем продюсера на запуск конкретного курса «AI-first KAM: продажи и развитие ключевых клиентов» по использованию ИИ в сфере пр…",
-      "budget_num": 150000,
-      "budget_label": "150 000 ₽",
-      "url": "https://kemerovo.hh.ru/vacancy/140260107",
-      "published_label": "2026-12-17 18:56",
-      "sort_ts": "2026-12-17 18:56",
-      "category": "ATERRA Consulting",
-      "employer": "ATERRA Consulting",
-      "schedule": "График: свободный",
-      "experience": "1–3 года",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
     {
       "id": "hh:140616730",
       "source_group": "hh",
@@ -1790,6 +1770,23 @@ window.LIVE_FEED_FALLBACK = {
       "category": "Создание сайта",
       "offers_count": 0,
       "hired_percent": 0,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
+    {
+      "id": "ext:fl:5531875",
+      "source_group": "fl",
+      "source_label": "FL.ru",
+      "title": "Баннер для медицинского центра (Бюджет: 5 000 ₽, для всех)",
+      "summary": "Верстка баннера с рекламой услуг медицинского центра для размещения на остановках общественного транспорта. Бриф предоставляется заказчиком. Дедлайн до 14.12.2026",
+      "budget_num": 5000,
+      "budget_label": "5 000 ₽",
+      "url": "https://www.fl.ru/projects/5531875/banner-dlya-meditsinskogo-tsentra.html",
+      "published_label": "2026-12-09 00:06",
+      "sort_ts": "2026-12-09 00:06",
+      "category": "FL.ru",
+      "offers_count": null,
+      "hired_percent": null,
       "fit_score": null,
       "risk_verdict": ""
     }
