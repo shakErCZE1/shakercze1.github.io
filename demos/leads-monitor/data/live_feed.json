@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-17 17:56",
+    "exported_at": "2026-12-17 18:26",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
     "total_external_leads": 84,
-    "total_hh_vacancies": 108,
-    "total_processed": 407,
+    "total_hh_vacancies": 112,
+    "total_processed": 411,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,7 +15,7 @@
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 108,
+      "hh": 112,
       "fl": 18,
       "work24": 12,
       "workspace": 5,
@@ -25,20 +25,40 @@
     },
     "feed_breakdown": {
       "all": 100,
-      "kwork": 15,
-      "hh": 15,
+      "kwork": 14,
+      "hh": 16,
       "fl": 15,
       "work24": 12,
       "workspace": 1,
       "freelancejob": 0,
       "tg": 42
     },
-    "latest_event_at": "2026-12-17 17:08",
+    "latest_event_at": "2026-12-17 18:17",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "hh:139248781",
+      "source_group": "hh",
+      "source_label": "hh.ru",
+      "title": "Асессор",
+      "summary": "Объединённая компания Wildberries и Russ — это международная технологическая компания, образованная в результате слияния двух лидеров рынка — IT-компании Wildberries и оператора наружной рекламы Russ. Присоединяйтесь к команде ас…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://kemerovo.hh.ru/vacancy/139248781",
+      "published_label": "2026-12-17 18:17",
+      "sort_ts": "2026-12-17 18:17",
+      "category": "RWB (Wildberries & Russ)",
+      "employer": "RWB (Wildberries & Russ)",
+      "schedule": "График: свободный",
+      "experience": "1–3 года",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "kw:3279338",
       "source_group": "kwork",
@@ -1764,23 +1784,6 @@
       "category": "Доработка и настройка сайта",
       "offers_count": 0,
       "hired_percent": 70,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "kw:3277927",
-      "source_group": "kwork",
-      "source_label": "Kwork",
-      "title": "База каналов поставщиков одежды рынка Тяк и Садовод",
-      "summary": "Необходим сбор (парсинг) актуальных чатов поставщиков одежды г.Москва (Садовод, Тяк, Южные ворота, прочие оптовые базы).",
-      "budget_num": 500,
-      "budget_label": "500 ₽",
-      "url": "https://kwork.ru/projects/3277927",
-      "published_label": "2026-12-08 23:20",
-      "sort_ts": "2026-12-08 23:20",
-      "category": "Базы данных и клиентов",
-      "offers_count": 0,
-      "hired_percent": 37,
       "fit_score": null,
       "risk_verdict": ""
     }
