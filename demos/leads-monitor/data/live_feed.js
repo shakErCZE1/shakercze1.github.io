@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-18 01:26",
+    "exported_at": "2026-12-18 02:27",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 98,
-    "total_hh_vacancies": 143,
-    "total_processed": 456,
+    "total_external_leads": 99,
+    "total_hh_vacancies": 144,
+    "total_processed": 458,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,12 +15,12 @@ window.LIVE_FEED_FALLBACK = {
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 143,
+      "hh": 144,
       "fl": 18,
       "work24": 12,
       "workspace": 5,
       "freelancejob": 2,
-      "tg": 61,
+      "tg": 62,
       "other": 0
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 0,
       "tg": 54
     },
-    "latest_event_at": "2026-12-17 22:11",
+    "latest_event_at": "2026-12-18 02:01",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:makingmoney:305",
+      "source_group": "tg",
+      "source_label": "TG @makingmoney",
+      "title": "💻 Make Money From Your Laptop Tonight — No Excuses You don't need a fancy office, a big budget, or a...",
+      "summary": "💻 Make Money From Your Laptop Tonight — No Excuses You don't need a fancy office, a big budget, or a business degree — just an internet connection and the right moves. - Sell a micro-service on Fiverr or Contra. Pick ONE thing yo…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/makingmoney/305",
+      "published_label": "2026-12-18 02:01",
+      "sort_ts": "2026-12-18 02:01",
+      "category": "TG @makingmoney",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:rabota_onlain:8671",
       "source_group": "tg",
@@ -1757,23 +1774,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-09 18:32",
       "sort_ts": "2026-12-09 18:32",
       "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:javascript_jobs_feed:45845",
-      "source_group": "tg",
-      "source_label": "TG @javascript_jobs_feed",
-      "title": "🔥 Резюме Full-stack developer от @VdoxnovenieMoyaMuza , от 150 000 ₽, удаленно, фуллтайм или проект...",
-      "summary": "🔥 Резюме Full-stack developer от @VdoxnovenieMoyaMuza , от 150 000 ₽, удаленно, фуллтайм или проект ⭐ Живые нетривиальные кейсы: фототерминалы для VK с ffmpeg и интерактивные карты для РосНефти ⭐ Оцифрованная польза для бизнеса…",
-      "budget_num": 150000,
-      "budget_label": "150 000 ₽",
-      "url": "https://t.me/javascript_jobs_feed/45845",
-      "published_label": "2026-12-09 18:32",
-      "sort_ts": "2026-12-09 18:32",
-      "category": "TG @javascript_jobs_feed",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
