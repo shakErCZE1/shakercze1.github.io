@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-17 19:26",
+    "exported_at": "2026-12-17 19:56",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
     "total_external_leads": 84,
-    "total_hh_vacancies": 119,
-    "total_processed": 418,
+    "total_hh_vacancies": 123,
+    "total_processed": 422,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,7 +15,7 @@ window.LIVE_FEED_FALLBACK = {
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 119,
+      "hh": 123,
       "fl": 18,
       "work24": 12,
       "workspace": 5,
@@ -26,19 +26,39 @@ window.LIVE_FEED_FALLBACK = {
     "feed_breakdown": {
       "all": 100,
       "kwork": 13,
-      "hh": 17,
-      "fl": 15,
+      "hh": 18,
+      "fl": 14,
       "work24": 12,
       "workspace": 1,
       "freelancejob": 0,
       "tg": 42
     },
-    "latest_event_at": "2026-12-17 18:39",
+    "latest_event_at": "2026-12-17 19:32",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "hh:140619965",
+      "source_group": "hh",
+      "source_label": "hh.ru",
+      "title": "Технический специалист/разработчик",
+      "summary": "Обязанности: Организация учёта и безопасного структурированного хранения данных, включая данные доступа и восстановления (логины, пароли, ключи, токены, привязанные адреса и номера, резервные коды и контрольные вопросы). Профильн…",
+      "budget_num": 90000,
+      "budget_label": "90 000 ₽",
+      "url": "https://kemerovo.hh.ru/vacancy/140619965",
+      "published_label": "2026-12-17 19:32",
+      "sort_ts": "2026-12-17 19:32",
+      "category": "АО Свобода",
+      "employer": "АО Свобода",
+      "schedule": "Опыт работы: 1–3 года | 1–3 года | Формат работы: удалённо | Москва…",
+      "experience": "1–3 года",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "hh:140616730",
       "source_group": "hh",
@@ -1770,23 +1790,6 @@ window.LIVE_FEED_FALLBACK = {
       "category": "Создание сайта",
       "offers_count": 0,
       "hired_percent": 0,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:fl:5531875",
-      "source_group": "fl",
-      "source_label": "FL.ru",
-      "title": "Баннер для медицинского центра (Бюджет: 5 000 ₽, для всех)",
-      "summary": "Верстка баннера с рекламой услуг медицинского центра для размещения на остановках общественного транспорта. Бриф предоставляется заказчиком. Дедлайн до 14.12.2026",
-      "budget_num": 5000,
-      "budget_label": "5 000 ₽",
-      "url": "https://www.fl.ru/projects/5531875/banner-dlya-meditsinskogo-tsentra.html",
-      "published_label": "2026-12-09 00:06",
-      "sort_ts": "2026-12-09 00:06",
-      "category": "FL.ru",
-      "offers_count": null,
-      "hired_percent": null,
       "fit_score": null,
       "risk_verdict": ""
     }
