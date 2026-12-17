@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-17 20:56",
+    "exported_at": "2026-12-17 21:26",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
     "total_external_leads": 96,
-    "total_hh_vacancies": 129,
-    "total_processed": 440,
+    "total_hh_vacancies": 134,
+    "total_processed": 445,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,7 +15,7 @@ window.LIVE_FEED_FALLBACK = {
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 129,
+      "hh": 134,
       "fl": 18,
       "work24": 12,
       "workspace": 5,
@@ -25,20 +25,40 @@ window.LIVE_FEED_FALLBACK = {
     },
     "feed_breakdown": {
       "all": 100,
-      "kwork": 6,
-      "hh": 18,
+      "kwork": 5,
+      "hh": 19,
       "fl": 12,
       "work24": 12,
       "workspace": 0,
       "freelancejob": 0,
       "tg": 52
     },
-    "latest_event_at": "2026-12-17 20:38",
+    "latest_event_at": "2026-12-17 21:26",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "hh:140630969",
+      "source_group": "hh",
+      "source_label": "hh.ru",
+      "title": "Специалист по поиску трендов в соцсетях: автоматизация и ИИ-агенты",
+      "summary": "LETRESÓR Agency - контент-завод, который снимает ролики для брендов. Каждую неделю нам нужно знать, какие ролики сейчас взлетают в TikTok, Reels и Shorts в русском сегменте, и быстро отдавать эти форматы креаторам. Что нужно сдел…",
+      "budget_num": 80000,
+      "budget_label": "80 000 ₽",
+      "url": "https://kemerovo.hh.ru/vacancy/140630969",
+      "published_label": "2026-12-17 21:26",
+      "sort_ts": "2026-12-17 21:26",
+      "category": "LE TRESOR",
+      "employer": "LE TRESOR",
+      "schedule": "График: свободный",
+      "experience": "1–3 года",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7325",
       "source_group": "tg",
@@ -1773,23 +1793,6 @@ window.LIVE_FEED_FALLBACK = {
       "category": "Доработка и настройка сайта",
       "offers_count": 6,
       "hired_percent": 100,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "kw:3278072",
-      "source_group": "kwork",
-      "source_label": "Kwork",
-      "title": "Бот для скачивания видео",
-      "summary": "Мне нужен бот для скачивания видео с Ютуба в Телеграме. Чтобы можно было отправить ссылку и скачивать видео в максимально доступном качестве. В отклике напишите цену и сроки.",
-      "budget_num": 2000,
-      "budget_label": "2 000 ₽",
-      "url": "https://kwork.ru/projects/3278072",
-      "published_label": "2026-12-09 11:31",
-      "sort_ts": "2026-12-09 11:31",
-      "category": "Скрипты, боты и mini apps",
-      "offers_count": 0,
-      "hired_percent": 0,
       "fit_score": null,
       "risk_verdict": ""
     }
