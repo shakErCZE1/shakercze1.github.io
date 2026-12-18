@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-18 02:27",
+    "exported_at": "2026-12-18 08:27",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
     "total_external_leads": 99,
-    "total_hh_vacancies": 144,
-    "total_processed": 458,
+    "total_hh_vacancies": 145,
+    "total_processed": 459,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,7 +15,7 @@
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 144,
+      "hh": 145,
       "fl": 18,
       "work24": 12,
       "workspace": 5,
@@ -25,20 +25,40 @@
     },
     "feed_breakdown": {
       "all": 100,
-      "kwork": 5,
-      "hh": 19,
+      "kwork": 4,
+      "hh": 20,
       "fl": 10,
       "work24": 12,
       "workspace": 0,
       "freelancejob": 0,
       "tg": 54
     },
-    "latest_event_at": "2026-12-18 02:01",
+    "latest_event_at": "2026-12-18 08:03",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "hh:140658651",
+      "source_group": "hh",
+      "source_label": "hh.ru",
+      "title": "AI инженер",
+      "summary": "AI-инженер / дата-сайентист Нам нужен специалист, который поможет встроить ИИ не в одну отдельную задачу, а в повседневную работу компании — от первых идей и прототипов до решений, которыми действительно пользуются команды. Мы ст…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://kemerovo.hh.ru/vacancy/140658651",
+      "published_label": "2026-12-18 08:03",
+      "sort_ts": "2026-12-18 08:03",
+      "category": "IntelCom",
+      "employer": "IntelCom",
+      "schedule": "График: 5/2",
+      "experience": "1–3 года",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:makingmoney:305",
       "source_group": "tg",
@@ -1776,23 +1796,6 @@
       "category": "TG @program_job",
       "offers_count": null,
       "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "kw:3278073",
-      "source_group": "kwork",
-      "source_label": "Kwork",
-      "title": "Интеграция OpenCart с Ozon Доставкой и МойСклад",
-      "summary": "Интернет-магазин тандыров и товаров для отдыха подключает доставку по России через «Ozon Доставка для бизнеса». Основа уже работает, нужно довести до ума. Стек: OpenCart 1.5.6.4, оформление заказа Simple 4.9.7, правки через vqmod…",
-      "budget_num": 40000,
-      "budget_label": "40 000 ₽",
-      "url": "https://kwork.ru/projects/3278073",
-      "published_label": "2026-12-09 11:37",
-      "sort_ts": "2026-12-09 11:37",
-      "category": "Доработка и настройка сайта",
-      "offers_count": 6,
-      "hired_percent": 100,
       "fit_score": null,
       "risk_verdict": ""
     }
