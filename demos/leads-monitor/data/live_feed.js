@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-19 21:28",
+    "exported_at": "2026-12-20 03:28",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 115,
+    "total_external_leads": 116,
     "total_hh_vacancies": 180,
-    "total_processed": 510,
+    "total_processed": 511,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 13,
       "workspace": 5,
       "freelancejob": 2,
-      "tg": 75,
+      "tg": 76,
       "other": 1
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 0,
       "tg": 57
     },
-    "latest_event_at": "2026-12-19 21:00",
+    "latest_event_at": "2026-12-20 03:02",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7382",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "#ищу #сайт #вёрстка Ищу специалиста для постоянной поддержки сайта. Нужно ставить обновления, делать...",
+      "summary": "#ищу #сайт #вёрстка Ищу специалиста для постоянной поддержки сайта. Нужно ставить обновления, делать резервные копии и вносить мелкие правки по мере поступления. Нужны WordPress и опыт восстановления сайта после сбоев. На запросы…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7382",
+      "published_label": "2026-12-20 03:02",
+      "sort_ts": "2026-12-20 03:02",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:udafrii:16667",
       "source_group": "tg",
@@ -1780,23 +1797,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-10 23:01",
       "sort_ts": "2026-12-10 23:01",
       "category": "TG @frilans",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:udafrii:16564",
-      "source_group": "tg",
-      "source_label": "TG @udafrii",
-      "title": "Подработка с телефона с 10 по 13 декабря!!! Оплата 3500р! Требуется: 1) поставить оценку 5 звезд про...",
-      "summary": "Подработка с телефона с 10 по 13 декабря!!! Оплата 3500р! Требуется: 1) поставить оценку 5 звезд продавцу корма для животных на Вайлдбериз и Озон 2) посмотреть ДО КОНЦА его рекламный ролик 3) подписаться на группу ВК Это займет н…",
-      "budget_num": 3500,
-      "budget_label": "3 500 ₽",
-      "url": "https://t.me/udafrii/16564",
-      "published_label": "2026-12-10 23:01",
-      "sort_ts": "2026-12-10 23:01",
-      "category": "TG @udafrii",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
