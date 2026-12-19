@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-19 14:58",
+    "exported_at": "2026-12-19 17:58",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 111,
+    "total_external_leads": 112,
     "total_hh_vacancies": 180,
-    "total_processed": 506,
+    "total_processed": 507,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@
       "work24": 12,
       "workspace": 5,
       "freelancejob": 2,
-      "tg": 73,
+      "tg": 74,
       "other": 1
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@
       "freelancejob": 0,
       "tg": 59
     },
-    "latest_event_at": "2026-12-19 09:26",
+    "latest_event_at": "2026-12-19 17:40",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7372",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "#Верстальщик Строительной компании нужен лендинг на WordPress. Нужно сверстать адаптивную страницу п...",
+      "summary": "#Верстальщик Строительной компании нужен лендинг на WordPress. Нужно сверстать адаптивную страницу по макету Figma, добавить форму заявки, подключить метрику и обеспечить быструю загрузку. Бюджет 30к₽, срок — неделя 📝 @olga_selez…",
+      "budget_num": 30000,
+      "budget_label": "30 000 ₽",
+      "url": "https://t.me/program_job/7372",
+      "published_label": "2026-12-19 17:40",
+      "sort_ts": "2026-12-19 17:40",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:kadrof:112555",
       "source_group": "other",
@@ -1780,23 +1797,6 @@
       "published_label": "2026-12-10 19:22",
       "sort_ts": "2026-12-10 19:22",
       "category": "TG @freelancechoice",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7225",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "#ищу #вайбкодер #сайт приветствую! меня зовут Валерия ищу сильного вайбкодера с реальными кейсами)....",
-      "summary": "#ищу #вайбкодер #сайт приветствую! меня зовут Валерия ищу сильного вайбкодера с реальными кейсами). нужен человек, который быстро и грамотно собирает сайты (с помощью Claude Code, Cursor, Replit Agent, Windsurf. не вручную в фигм…",
-      "budget_num": 0,
-      "budget_label": "обсуждается индивидуально контакт д",
-      "url": "https://t.me/program_job/7225",
-      "published_label": "2026-12-10 18:48",
-      "sort_ts": "2026-12-10 18:48",
-      "category": "TG @program_job",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
