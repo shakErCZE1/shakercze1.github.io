@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-20 14:29",
+    "exported_at": "2026-12-20 15:29",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 118,
+    "total_external_leads": 119,
     "total_hh_vacancies": 180,
-    "total_processed": 513,
+    "total_processed": 514,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 14,
       "workspace": 5,
       "freelancejob": 2,
-      "tg": 76,
+      "tg": 77,
       "other": 1
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 0,
       "tg": 55
     },
-    "latest_event_at": "2026-12-20 14:16",
+    "latest_event_at": "2026-12-20 15:00",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:makingmoney:310",
+      "source_group": "tg",
+      "source_label": "TG @makingmoney",
+      "title": "Morning Money Digest - Sunday, 20 December 2026 Good morning, money makers! ☀️ Here's your Sunday ro...",
+      "summary": "Morning Money Digest - Sunday, 20 December 2026 Good morning, money makers! ☀️ Here's your Sunday roundup — the stories worth your attention before the week kicks off. Side Hustles & Online Income - Thinking about starting a lawn…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/makingmoney/310",
+      "published_label": "2026-12-20 15:00",
+      "sort_ts": "2026-12-20 15:00",
+      "category": "TG @makingmoney",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:fl:5532968",
       "source_group": "fl",
@@ -1780,23 +1797,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-11 11:04",
       "sort_ts": "2026-12-11 11:04",
       "category": "FL.ru",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7236",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "Нужен опытный Frontend разработчик для создание казино miniapp пишите Контакты: @duxym",
-      "summary": "Нужен опытный Frontend разработчик для создание казино miniapp пишите Контакты: @duxym",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/program_job/7236",
-      "published_label": "2026-12-11 03:05",
-      "sort_ts": "2026-12-11 03:05",
-      "category": "TG @program_job",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
