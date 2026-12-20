@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-20 20:29",
+    "exported_at": "2026-12-20 21:29",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 122,
+    "total_external_leads": 123,
     "total_hh_vacancies": 183,
-    "total_processed": 520,
+    "total_processed": 521,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 15,
       "workspace": 5,
       "freelancejob": 2,
-      "tg": 78,
+      "tg": 79,
       "other": 1
     },
     "feed_breakdown": {
@@ -28,17 +28,34 @@ window.LIVE_FEED_FALLBACK = {
       "kwork": 4,
       "hh": 21,
       "fl": 9,
-      "work24": 11,
+      "work24": 10,
       "workspace": 0,
       "freelancejob": 0,
-      "tg": 54
+      "tg": 55
     },
-    "latest_event_at": "2026-12-20 19:47",
+    "latest_event_at": "2026-12-20 21:12",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:vakansii_it:5420",
+      "source_group": "tg",
+      "source_label": "TG @vakansii_it",
+      "title": "Инженер-программист Компания: ООО \"НПФ БЕРКУТ\" Зарплата: 80 000 – 100 000 ₽ Удалённая работа Требова...",
+      "summary": "Инженер-программист Компания: ООО \"НПФ БЕРКУТ\" Зарплата: 80 000 – 100 000 ₽ Удалённая работа Требования • Высшее или незаконченное высшее техническое образование • Уверенное владение Python 3.x и стандартными библиотеками • Умени…",
+      "budget_num": 80000,
+      "budget_label": "80 000 ₽",
+      "url": "https://t.me/vakansii_it/5420",
+      "published_label": "2026-12-20 21:12",
+      "sort_ts": "2026-12-20 21:12",
+      "category": "TG @vakansii_it",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:w24:40615",
       "source_group": "work24",
@@ -1780,23 +1797,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-11 17:32",
       "sort_ts": "2026-12-11 17:32",
       "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:w24:39902",
-      "source_group": "work24",
-      "source_label": "Work24",
-      "title": "Разработка дизайн-макета главной страницы сайта",
-      "summary": "Открыт 11 Дек в 10:24 Открыт Разработка дизайн-макета главной страницы сайта Создание сайта 16 568 ₽",
-      "budget_num": 16568,
-      "budget_label": "16 568 ₽",
-      "url": "https://work24.ru/order/39902-razrabotka-dizayn-maketa-glavnoy-stranicy-sayta",
-      "published_label": "2026-12-11 17:18",
-      "sort_ts": "2026-12-11 17:18",
-      "category": "Work24",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
