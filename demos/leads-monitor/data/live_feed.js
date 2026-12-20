@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-20 16:59",
+    "exported_at": "2026-12-20 19:29",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 120,
+    "total_external_leads": 121,
     "total_hh_vacancies": 180,
-    "total_processed": 515,
+    "total_processed": 516,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 14,
       "workspace": 5,
       "freelancejob": 2,
-      "tg": 77,
+      "tg": 78,
       "other": 1
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 0,
       "tg": 55
     },
-    "latest_event_at": "2026-12-20 16:49",
+    "latest_event_at": "2026-12-20 18:59",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7385",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "Ищу того, кто сделает лендинг, бюджет до 150$, на Тильде. Пишите в лс. ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты:...",
+      "summary": "Ищу того, кто сделает лендинг, бюджет до 150$, на Тильде. Пишите в лс. ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @Lolita184",
+      "budget_num": 150,
+      "budget_label": "150 ₽",
+      "url": "https://t.me/program_job/7385",
+      "published_label": "2026-12-20 18:59",
+      "sort_ts": "2026-12-20 18:59",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:fl:5532994",
       "source_group": "fl",
@@ -1780,23 +1797,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-11 16:01",
       "sort_ts": "2026-12-11 16:01",
       "category": "TG @udafrii",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7238",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "Нужен парсинг ссылок на тг с сайтов ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @Hsisowkwm",
-      "summary": "Нужен парсинг ссылок на тг с сайтов ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @Hsisowkwm",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/program_job/7238",
-      "published_label": "2026-12-11 15:09",
-      "sort_ts": "2026-12-11 15:09",
-      "category": "TG @program_job",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
