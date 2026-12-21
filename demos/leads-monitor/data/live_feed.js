@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-21 18:00",
+    "exported_at": "2026-12-21 19:00",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 128,
-    "total_hh_vacancies": 202,
-    "total_processed": 545,
+    "total_external_leads": 129,
+    "total_hh_vacancies": 203,
+    "total_processed": 547,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,12 +15,12 @@ window.LIVE_FEED_FALLBACK = {
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 202,
+      "hh": 203,
       "fl": 23,
       "work24": 16,
       "workspace": 5,
       "freelancejob": 2,
-      "tg": 81,
+      "tg": 82,
       "other": 1
     },
     "feed_breakdown": {
@@ -28,17 +28,34 @@ window.LIVE_FEED_FALLBACK = {
       "kwork": 4,
       "hh": 24,
       "fl": 10,
-      "work24": 11,
+      "work24": 10,
       "workspace": 0,
       "freelancejob": 0,
-      "tg": 50
+      "tg": 51
     },
-    "latest_event_at": "2026-12-21 15:32",
+    "latest_event_at": "2026-12-21 18:43",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7395",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "Необходимо запарсить гитарный раздел сайта, собственно, вот он – https://www.thomann.de/intl/guitars...",
+      "summary": "Необходимо запарсить гитарный раздел сайта, собственно, вот он – https://www.thomann.de/intl/guitars_and_basses.html . Сортировка должна на первом этапе, по 4 категориям – Электрогитары, Акустические Гитары, Классические гитары…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7395",
+      "published_label": "2026-12-21 18:43",
+      "sort_ts": "2026-12-21 18:43",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "hh:140874557",
       "source_group": "hh",
@@ -1788,23 +1805,6 @@ window.LIVE_FEED_FALLBACK = {
       "url": "https://work24.ru/order/39981-dizayn-kartochki-dlya-marketpleysa",
       "published_label": "2026-12-13 12:52",
       "sort_ts": "2026-12-13 12:52",
-      "category": "Work24",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:w24:39979",
-      "source_group": "work24",
-      "source_label": "Work24",
-      "title": "Дизайн карточка",
-      "summary": "Открыт 12 Дек в 23:58 Открыт Дизайн карточка Дизайн в маркетплейсах 350 ₽",
-      "budget_num": 350,
-      "budget_label": "350 ₽",
-      "url": "https://work24.ru/order/39979-dizayn-kartochka",
-      "published_label": "2026-12-13 03:58",
-      "sort_ts": "2026-12-13 03:58",
       "category": "Work24",
       "offers_count": null,
       "hired_percent": null,
