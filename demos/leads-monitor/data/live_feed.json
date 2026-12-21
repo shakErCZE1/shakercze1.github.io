@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-21 19:30",
+    "exported_at": "2026-12-21 20:00",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 129,
-    "total_hh_vacancies": 206,
-    "total_processed": 550,
+    "total_external_leads": 130,
+    "total_hh_vacancies": 208,
+    "total_processed": 553,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,12 +15,12 @@
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 206,
+      "hh": 208,
       "fl": 23,
       "work24": 16,
       "workspace": 5,
       "freelancejob": 2,
-      "tg": 82,
+      "tg": 83,
       "other": 1
     },
     "feed_breakdown": {
@@ -28,17 +28,34 @@
       "kwork": 4,
       "hh": 24,
       "fl": 10,
-      "work24": 10,
+      "work24": 9,
       "workspace": 0,
       "freelancejob": 0,
-      "tg": 51
+      "tg": 52
     },
-    "latest_event_at": "2026-12-21 18:43",
+    "latest_event_at": "2026-12-21 19:35",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:vdhl_good:34179",
+      "source_group": "tg",
+      "source_label": "TG @vdhl_good",
+      "title": "Яндекс Практикум ищет ГЛАВНОГО РЕДАКТОРА блога. Задачи: управление редакцией и подрядчиками: планиро...",
+      "summary": "Яндекс Практикум ищет ГЛАВНОГО РЕДАКТОРА блога. Задачи: управление редакцией и подрядчиками: планирование редакционного выпуска, распределение загрузки команды и подрядчиков, контроль сроков и стоимости производства материалов; к…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/vdhl_good/34179",
+      "published_label": "2026-12-21 19:35",
+      "sort_ts": "2026-12-21 19:35",
+      "category": "TG @vdhl_good",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7395",
       "source_group": "tg",
@@ -1789,23 +1806,6 @@
       "published_label": "2026-12-13 16:50",
       "sort_ts": "2026-12-13 16:50",
       "category": "FL.ru",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:w24:39981",
-      "source_group": "work24",
-      "source_label": "Work24",
-      "title": "Дизайн карточки для маркетплейса",
-      "summary": "Открыт 13 Дек в 08:51 Открыт Дизайн карточки для маркетплейса Маркетплейсы 150 ₽",
-      "budget_num": 150,
-      "budget_label": "150 ₽",
-      "url": "https://work24.ru/order/39981-dizayn-kartochki-dlya-marketpleysa",
-      "published_label": "2026-12-13 12:52",
-      "sort_ts": "2026-12-13 12:52",
-      "category": "Work24",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
