@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-22 03:31",
+    "exported_at": "2026-12-22 06:01",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 134,
+    "total_external_leads": 135,
     "total_hh_vacancies": 216,
-    "total_processed": 565,
+    "total_processed": 566,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 16,
       "workspace": 5,
       "freelancejob": 2,
-      "tg": 87,
+      "tg": 88,
       "other": 1
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 0,
       "tg": 53
     },
-    "latest_event_at": "2026-12-22 03:10",
+    "latest_event_at": "2026-12-22 05:40",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7403",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "Добрый вечер! Ищу разработчика или команду для создания Telegram Mini App под ключ. Нужно разработат...",
+      "summary": "Добрый вечер! Ищу разработчика или команду для создания Telegram Mini App под ключ. Нужно разработать мини-приложение внутри Telegram, начиная с проектирования и дизайна и заканчивая запуском. Подробности идеи и функционала расск…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7403",
+      "published_label": "2026-12-22 05:40",
+      "sort_ts": "2026-12-22 05:40",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7402",
       "source_group": "tg",
@@ -1792,23 +1809,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-15 00:41",
       "sort_ts": "2026-12-15 00:41",
       "category": "FL.ru",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:freelancce:17105",
-      "source_group": "tg",
-      "source_label": "TG @freelancce",
-      "title": "Дизайнер карточек товаров в «АгроСевер» 🎯 Задачи: — Создавать и оформлять карточки товаров. — Обра...",
-      "summary": "Дизайнер карточек товаров в «АгроСевер» 🎯 Задачи: — Создавать и оформлять карточки товаров. — Обрабатывать фотографии с помощью ИИ и готовить визуалы для маркетплейсов. ✅ Требования: — Навыки работы с нейросетями, чувство стиля и…",
-      "budget_num": 0,
-      "budget_label": "за готовые карточки",
-      "url": "https://t.me/freelancce/17105",
-      "published_label": "2026-12-14 14:00",
-      "sort_ts": "2026-12-14 14:00",
-      "category": "TG @freelancce",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
