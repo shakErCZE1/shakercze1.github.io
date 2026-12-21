@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-22 01:00",
+    "exported_at": "2026-12-22 01:31",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
     "total_external_leads": 132,
-    "total_hh_vacancies": 213,
-    "total_processed": 560,
+    "total_hh_vacancies": 216,
+    "total_processed": 563,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,7 +15,7 @@ window.LIVE_FEED_FALLBACK = {
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 213,
+      "hh": 216,
       "fl": 23,
       "work24": 16,
       "workspace": 5,
