@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-21 22:30",
+    "exported_at": "2026-12-21 23:00",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 131,
+    "total_external_leads": 132,
     "total_hh_vacancies": 209,
-    "total_processed": 555,
+    "total_processed": 556,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 16,
       "workspace": 5,
       "freelancejob": 2,
-      "tg": 84,
+      "tg": 85,
       "other": 1
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 0,
       "tg": 53
     },
-    "latest_event_at": "2026-12-21 22:10",
+    "latest_event_at": "2026-12-21 22:31",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7398",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "!!!Hiring!!!: Web3 Full-Stack Developer -Experience: 3+ Years -Work Type: 100% Remote -Contract: Pro...",
+      "summary": "!!!Hiring!!!: Web3 Full-Stack Developer -Experience: 3+ Years -Work Type: 100% Remote -Contract: Project-Based -Required Skills: React, Next.js, Node.js, TypeScript, Solidity, Smart Contracts, Web3.js, Ethers.js, Viem & Blockchai…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7398",
+      "published_label": "2026-12-21 22:31",
+      "sort_ts": "2026-12-21 22:31",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:rueventjob:20073",
       "source_group": "tg",
@@ -1789,23 +1806,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-13 19:05",
       "sort_ts": "2026-12-13 19:05",
       "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:udafrii:16597",
-      "source_group": "tg",
-      "source_label": "TG @udafrii",
-      "title": "Дизайнер дизайн-системы в Альфа-Банк Ищут дизайнера, который возьмёт на себя одно из направлений р...",
-      "summary": "Дизайнер дизайн-системы в Альфа-Банк Ищут дизайнера, который возьмёт на себя одно из направлений развития дизайн-системы. 🎯 Задачи: — Проектировать компоненты и токены, определять интерфейсные паттерны и стандарты работы с библио…",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/udafrii/16597",
-      "published_label": "2026-12-13 17:01",
-      "sort_ts": "2026-12-13 17:01",
-      "category": "TG @udafrii",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
