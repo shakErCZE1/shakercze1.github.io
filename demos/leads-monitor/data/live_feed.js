@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-22 16:31",
+    "exported_at": "2026-12-22 17:01",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 139,
-    "total_hh_vacancies": 220,
-    "total_processed": 574,
+    "total_external_leads": 140,
+    "total_hh_vacancies": 222,
+    "total_processed": 577,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,12 +15,12 @@ window.LIVE_FEED_FALLBACK = {
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 220,
+      "hh": 222,
       "fl": 24,
       "work24": 16,
       "workspace": 5,
       "freelancejob": 3,
-      "tg": 89,
+      "tg": 90,
       "other": 2
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 0,
       "tg": 52
     },
-    "latest_event_at": "2026-12-22 14:05",
+    "latest_event_at": "2026-12-22 16:35",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7407",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "⁠ #ищу Привет! Ищу разработчика для создания сайта. Нужно сделать сайт с нуля. Бюджет 145000 рубле...",
+      "summary": "⁠ #ищу Привет! Ищу разработчика для создания сайта. Нужно сделать сайт с нуля. Бюджет 145000 рублей. Если есть опыт и интерес, пишите! ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @liliya_naumova_xena",
+      "budget_num": 145000,
+      "budget_label": "145 000 ₽",
+      "url": "https://t.me/program_job/7407",
+      "published_label": "2026-12-22 16:35",
+      "sort_ts": "2026-12-22 16:35",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:kadrof:112602",
       "source_group": "other",
@@ -1792,23 +1809,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-15 13:20",
       "sort_ts": "2026-12-15 13:20",
       "category": "Work24",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7291",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "⁠ #ищу Ищу разработчика для создания сайта SaaS-агрегатора нейросетей с доступом к популярным ИИ-м...",
-      "summary": "⁠ #ищу Ищу разработчика для создания сайта SaaS-агрегатора нейросетей с доступом к популярным ИИ-моделям и подключением платёжного провайдера. Нужно связать стек через собственное ядро, доработать UI LibreChat в едином стиле и вс…",
-      "budget_num": 90000,
-      "budget_label": "90 000 ₽",
-      "url": "https://t.me/program_job/7291",
-      "published_label": "2026-12-15 12:02",
-      "sort_ts": "2026-12-15 12:02",
-      "category": "TG @program_job",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
