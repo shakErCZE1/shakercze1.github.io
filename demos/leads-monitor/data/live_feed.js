@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-22 19:32",
+    "exported_at": "2026-12-22 20:02",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 141,
-    "total_hh_vacancies": 234,
-    "total_processed": 590,
+    "total_external_leads": 142,
+    "total_hh_vacancies": 235,
+    "total_processed": 592,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,12 +15,12 @@ window.LIVE_FEED_FALLBACK = {
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 234,
+      "hh": 235,
       "fl": 24,
       "work24": 16,
       "workspace": 5,
       "freelancejob": 3,
-      "tg": 91,
+      "tg": 92,
       "other": 2
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 0,
       "tg": 53
     },
-    "latest_event_at": "2026-12-22 18:35",
+    "latest_event_at": "2026-12-22 19:43",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7413",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "⁠ #ищу Ищу топ, душного IT специалиста. Сделать сайт. Цену у ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @polina...",
+      "summary": "⁠ #ищу Ищу топ, душного IT специалиста. Сделать сайт. Цену у ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @polina_titova_brmi",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7413",
+      "published_label": "2026-12-22 19:43",
+      "sort_ts": "2026-12-22 19:43",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7412",
       "source_group": "tg",
@@ -1792,23 +1809,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-15 16:17",
       "sort_ts": "2026-12-15 16:17",
       "category": "FL.ru",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:rueventjob:19972",
-      "source_group": "tg",
-      "source_label": "TG @rueventjob",
-      "title": "( #Удалёнка ) Требуется #специалист по карточкам товаров 🛍 💯 Оплата: 3 000–4 000 ₽ за рабочий день +...",
-      "summary": "( #Удалёнка ) Требуется #специалист по карточкам товаров 🛍 💯 Оплата: 3 000–4 000 ₽ за рабочий день + бонусы 🕐 Работай от 2 часов в день или по выходным 💻 Спокойная работа онлайн без звонков Что нужно делать: • загружать фото и ма…",
-      "budget_num": 3000,
-      "budget_label": "3 000 ₽",
-      "url": "https://t.me/rueventjob/19972",
-      "published_label": "2026-12-15 15:32",
-      "sort_ts": "2026-12-15 15:32",
-      "category": "TG @rueventjob",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
