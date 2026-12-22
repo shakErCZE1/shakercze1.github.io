@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-22 18:31",
+    "exported_at": "2026-12-22 19:01",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 140,
-    "total_hh_vacancies": 230,
-    "total_processed": 585,
+    "total_external_leads": 141,
+    "total_hh_vacancies": 231,
+    "total_processed": 587,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,12 +15,12 @@
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 230,
+      "hh": 231,
       "fl": 24,
       "work24": 16,
       "workspace": 5,
       "freelancejob": 3,
-      "tg": 90,
+      "tg": 91,
       "other": 2
     },
     "feed_breakdown": {
@@ -28,17 +28,34 @@
       "kwork": 4,
       "hh": 25,
       "fl": 8,
-      "work24": 9,
+      "work24": 8,
       "workspace": 0,
       "freelancejob": 0,
-      "tg": 52
+      "tg": 53
     },
-    "latest_event_at": "2026-12-22 17:23",
+    "latest_event_at": "2026-12-22 18:35",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7412",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "💻 #Ищу #Вайбкодера Всем привет! 👋 Ищу специалиста по вайб-кодингу для разработки собственного интерн...",
+      "summary": "💻 #Ищу #Вайбкодера Всем привет! 👋 Ищу специалиста по вайб-кодингу для разработки собственного интернет-магазина автомобильных запчастей 🚗 Что планируется реализовать: 🛒 Удобный каталог автозапчастей. 🔎 Поиск деталей по артикулам…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7412",
+      "published_label": "2026-12-22 18:35",
+      "sort_ts": "2026-12-22 18:35",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "hh:140973496",
       "source_group": "hh",
@@ -1792,23 +1809,6 @@
       "published_label": "2026-12-15 15:32",
       "sort_ts": "2026-12-15 15:32",
       "category": "TG @rueventjob",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:w24:40157",
-      "source_group": "work24",
-      "source_label": "Work24",
-      "title": "Дизайн карточек травяного чая для Wildberries и Ozon",
-      "summary": "Открыт 15 Дек в 09:20 Открыт Дизайн карточек травяного чая для Wildberries и Ozon Дизайн в маркетплейсах 15 000 ₽",
-      "budget_num": 15000,
-      "budget_label": "15 000 ₽",
-      "url": "https://work24.ru/order/40157-dizayn-kartochek-travyanogo-chaya-dlya-wildberries-i-ozon",
-      "published_label": "2026-12-15 13:20",
-      "sort_ts": "2026-12-15 13:20",
-      "category": "Work24",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
