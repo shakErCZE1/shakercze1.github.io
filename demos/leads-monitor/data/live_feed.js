@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-22 14:01",
+    "exported_at": "2026-12-22 14:31",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 137,
+    "total_external_leads": 138,
     "total_hh_vacancies": 219,
-    "total_processed": 571,
+    "total_processed": 572,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -21,7 +21,7 @@ window.LIVE_FEED_FALLBACK = {
       "workspace": 5,
       "freelancejob": 2,
       "tg": 89,
-      "other": 1
+      "other": 2
     },
     "feed_breakdown": {
       "all": 100,
@@ -31,14 +31,31 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 9,
       "workspace": 0,
       "freelancejob": 0,
-      "tg": 53
+      "tg": 52
     },
-    "latest_event_at": "2026-12-22 13:43",
+    "latest_event_at": "2026-12-22 14:05",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:kadrof:112602",
+      "source_group": "other",
+      "source_label": "Kadrof.ru",
+      "title": "Легкая удаленная работа",
+      "summary": "Дог. Удаленная подработка для всех желающих В чем суть работы: Вы получаете вознаграждение за выполнение заданий (загрузка и запуск приложений, тестирование мобильных игр, ... Просмотры: 0 Сергей Близняк (Kadro",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://www.kadrof.ru/work/112602",
+      "published_label": "2026-12-22 14:05",
+      "sort_ts": "2026-12-22 14:05",
+      "category": "Kadrof.ru",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:fl:5533157",
       "source_group": "fl",
@@ -1791,23 +1808,6 @@ window.LIVE_FEED_FALLBACK = {
       "url": "https://t.me/program_job/7291",
       "published_label": "2026-12-15 12:02",
       "sort_ts": "2026-12-15 12:02",
-      "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7290",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "Ищу программиста для автоматизации действий в Chrome на Windows. Нужно отслеживать новые посты на од...",
-      "summary": "Ищу программиста для автоматизации действий в Chrome на Windows. Нужно отслеживать новые посты на одном сайте, получать ссылку и автоматически выполнять определённые действия на двух других сайтах. Программа должна работать автон…",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/program_job/7290",
-      "published_label": "2026-12-15 08:42",
-      "sort_ts": "2026-12-15 08:42",
       "category": "TG @program_job",
       "offers_count": null,
       "hired_percent": null,
