@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-22 14:31",
+    "exported_at": "2026-12-22 15:01",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 138,
+    "total_external_leads": 139,
     "total_hh_vacancies": 219,
-    "total_processed": 572,
+    "total_processed": 573,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -19,7 +19,7 @@ window.LIVE_FEED_FALLBACK = {
       "fl": 24,
       "work24": 16,
       "workspace": 5,
-      "freelancejob": 2,
+      "freelancejob": 3,
       "tg": 89,
       "other": 2
     },
