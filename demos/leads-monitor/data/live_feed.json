@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-23 19:23",
+    "exported_at": "2026-12-23 21:23",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 149,
-    "total_hh_vacancies": 251,
-    "total_processed": 615,
+    "total_external_leads": 150,
+    "total_hh_vacancies": 253,
+    "total_processed": 618,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,12 +15,12 @@
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 251,
+      "hh": 253,
       "fl": 24,
       "work24": 17,
       "workspace": 5,
       "freelancejob": 3,
-      "tg": 98,
+      "tg": 99,
       "other": 2
     },
     "feed_breakdown": {
@@ -28,17 +28,34 @@
       "kwork": 4,
       "hh": 25,
       "fl": 6,
-      "work24": 7,
+      "work24": 6,
       "workspace": 0,
       "freelancejob": 0,
-      "tg": 56
+      "tg": 57
     },
-    "latest_event_at": "2026-12-23 19:10",
+    "latest_event_at": "2026-12-23 21:01",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7433",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "#ищу тех специалиста по настройке бота в тг работаю с ботом leadtechbot бот уже создан, надо передел...",
+      "summary": "#ищу тех специалиста по настройке бота в тг работаю с ботом leadtechbot бот уже создан, надо переделать цепочку сообщений, добавить кнопки, сегментацию контактов и тд #техспец #настройкабота пишите в лс @lizabustrem ➖ ➖ ➖ ➖ ➖ ➖ ➖…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7433",
+      "published_label": "2026-12-23 21:01",
+      "sort_ts": "2026-12-23 21:01",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:job_python:8220",
       "source_group": "tg",
@@ -1792,23 +1809,6 @@
       "published_label": "2026-12-16 12:17",
       "sort_ts": "2026-12-16 12:17",
       "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:w24:40229",
-      "source_group": "work24",
-      "source_label": "Work24",
-      "title": "Сделаю карточки товаров на маркетплейсы",
-      "summary": "Открыт 15 Дек в 20:05 Открыт Сделаю карточки товаров на маркетплейсы Инфографика 200 ₽ 17 Дек в 15:00",
-      "budget_num": 200,
-      "budget_label": "200 ₽",
-      "url": "https://work24.ru/order/40229-sdelayu-kartochki-tovarov-na-marketpleysy",
-      "published_label": "2026-12-16 07:45",
-      "sort_ts": "2026-12-16 07:45",
-      "category": "Work24",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
