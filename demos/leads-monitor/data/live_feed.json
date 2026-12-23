@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-23 10:02",
+    "exported_at": "2026-12-23 11:15",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 146,
+    "total_external_leads": 147,
     "total_hh_vacancies": 241,
-    "total_processed": 602,
+    "total_processed": 603,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@
       "work24": 17,
       "workspace": 5,
       "freelancejob": 3,
-      "tg": 95,
+      "tg": 96,
       "other": 2
     },
     "feed_breakdown": {
@@ -28,17 +28,34 @@
       "kwork": 4,
       "hh": 25,
       "fl": 6,
-      "work24": 8,
+      "work24": 7,
       "workspace": 0,
       "freelancejob": 0,
-      "tg": 55
+      "tg": 56
     },
-    "latest_event_at": "2026-12-23 09:35",
+    "latest_event_at": "2026-12-23 10:47",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7426",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "Looking to connect with experienced Full-Stack Developers! I'm interested in meeting developers who...",
+      "summary": "Looking to connect with experienced Full-Stack Developers! I'm interested in meeting developers who have solid technical skills AND can communicate confidently in English. I'm particularly interested in people who are comfortable…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7426",
+      "published_label": "2026-12-23 10:47",
+      "sort_ts": "2026-12-23 10:47",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7425",
       "source_group": "tg",
@@ -1792,23 +1809,6 @@
       "published_label": "2026-12-16 07:45",
       "sort_ts": "2026-12-16 07:45",
       "category": "TG @udafrii",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:w24:40221",
-      "source_group": "work24",
-      "source_label": "Work24",
-      "title": "Инфографика для маркетплейса",
-      "summary": "Открыт 15 Дек в 18:14 Открыт Инфографика для маркетплейса Инфографика 10 000 ₽ 24 Дек в 21:55",
-      "budget_num": 10000,
-      "budget_label": "10 000 ₽",
-      "url": "https://work24.ru/order/40221-infografika-dlya-marketpleysa",
-      "published_label": "2026-12-15 22:15",
-      "sort_ts": "2026-12-15 22:15",
-      "category": "Work24",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
