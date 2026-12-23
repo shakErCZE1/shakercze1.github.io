@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-23 04:02",
+    "exported_at": "2026-12-23 10:02",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 145,
+    "total_external_leads": 146,
     "total_hh_vacancies": 241,
-    "total_processed": 601,
+    "total_processed": 602,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@
       "work24": 17,
       "workspace": 5,
       "freelancejob": 3,
-      "tg": 94,
+      "tg": 95,
       "other": 2
     },
     "feed_breakdown": {
@@ -28,17 +28,34 @@
       "kwork": 4,
       "hh": 25,
       "fl": 6,
-      "work24": 9,
+      "work24": 8,
       "workspace": 0,
       "freelancejob": 0,
-      "tg": 54
+      "tg": 55
     },
-    "latest_event_at": "2026-12-23 03:35",
+    "latest_event_at": "2026-12-23 09:35",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7425",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "I'm currently looking for a Full-Stack Developer. If you're interested, feel free to reach out. I'd...",
+      "summary": "I'm currently looking for a Full-Stack Developer. If you're interested, feel free to reach out. I'd be happy to discuss the opportunity with you! Контакты: @ole1454",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7425",
+      "published_label": "2026-12-23 09:35",
+      "sort_ts": "2026-12-23 09:35",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:w24:40819",
       "source_group": "work24",
@@ -1791,23 +1808,6 @@
       "url": "https://work24.ru/order/40221-infografika-dlya-marketpleysa",
       "published_label": "2026-12-15 22:15",
       "sort_ts": "2026-12-15 22:15",
-      "category": "Work24",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:w24:40209",
-      "source_group": "work24",
-      "source_label": "Work24",
-      "title": "Дизайн карточек шиповника и боярышника для Wildberries и Ozon",
-      "summary": "Открыт 15 Дек в 16:12 Открыт Дизайн карточек шиповника и боярышника для Wildberries и Ozon Дизайн в маркетплейсах 4 400 ₽ 18 Дек в 19:55",
-      "budget_num": 4400,
-      "budget_label": "4 400 ₽",
-      "url": "https://work24.ru/order/40209-dizayn-kartochek-shipovnika-i-boyaryshnika-dlya-wildberries-i-ozon",
-      "published_label": "2026-12-15 20:12",
-      "sort_ts": "2026-12-15 20:12",
       "category": "Work24",
       "offers_count": null,
       "hired_percent": null,
