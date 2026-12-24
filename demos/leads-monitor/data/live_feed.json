@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-24 18:24",
+    "exported_at": "2026-12-24 21:54",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 168,
+    "total_external_leads": 169,
     "total_hh_vacancies": 259,
-    "total_processed": 642,
+    "total_processed": 643,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@
       "work24": 17,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 114,
+      "tg": 115,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@
       "freelancejob": 1,
       "tg": 63
     },
-    "latest_event_at": "2026-12-24 18:23",
+    "latest_event_at": "2026-12-24 21:27",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7449",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "🤖 Ищем Python-разработчика для создания Telegram-бота с AI-агентом Нужен разработчик для реализации...",
+      "summary": "🤖 Ищем Python-разработчика для создания Telegram-бота с AI-агентом Нужен разработчик для реализации TG-бота с AI-агентом. Задачи: - Разработка на Python (aiogram 3, LLM API). - Диалоги с клиентами по готовому промту. - Хранение с…",
+      "budget_num": 0,
+      "budget_label": "фиксированная",
+      "url": "https://t.me/program_job/7449",
+      "published_label": "2026-12-24 21:27",
+      "sort_ts": "2026-12-24 21:27",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7445",
       "source_group": "tg",
@@ -1560,23 +1577,6 @@
       "published_label": "2026-12-17 20:38",
       "sort_ts": "2026-12-17 20:38",
       "category": "TG @freelancce",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:rueventjob:20006",
-      "source_group": "tg",
-      "source_label": "TG @rueventjob",
-      "title": "🚨 Срочно требуется AI-ассистент для работы с нейросетями Ищем людей на удаленную работу с обучением...",
-      "summary": "🚨 Срочно требуется AI-ассистент для работы с нейросетями Ищем людей на удаленную работу с обучением с нуля. Что нужно делать: • выполнять задачи с помощью ChatGPT и AI; • работать из дома 2-4 часа в день; • помогать с текстами, к…",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/rueventjob/20006",
-      "published_label": "2026-12-17 20:38",
-      "sort_ts": "2026-12-17 20:38",
-      "category": "TG @rueventjob",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
