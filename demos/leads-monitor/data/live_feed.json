@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-24 09:24",
+    "exported_at": "2026-12-24 14:54",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 165,
+    "total_external_leads": 166,
     "total_hh_vacancies": 255,
-    "total_processed": 635,
+    "total_processed": 636,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -21,7 +21,7 @@
       "workspace": 5,
       "freelancejob": 4,
       "tg": 112,
-      "other": 2
+      "other": 3
     },
     "feed_breakdown": {
       "all": 100,
@@ -31,14 +31,31 @@
       "work24": 5,
       "workspace": 0,
       "freelancejob": 1,
-      "tg": 64
+      "tg": 63
     },
-    "latest_event_at": "2026-12-24 09:11",
+    "latest_event_at": "2026-12-24 14:43",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:kadrof:112622",
+      "source_group": "other",
+      "source_label": "Kadrof.ru",
+      "title": "SERM-специалист(управление репутацией и работа с отзывами)",
+      "summary": "Дог. Задача по ТЗ: • Вести площадки: Яндекс Бизнес, Яндекс Отзывы о магазине, 2ГИС, Отзовик, iRecommend, ВКонтакте, Zoon, Google Бизнес, Yell; маркетплейсы, на которых продаём: ... Просмотры: 1 Ирина (KadrofID:",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://www.kadrof.ru/work/112622",
+      "published_label": "2026-12-24 14:43",
+      "sort_ts": "2026-12-24 14:43",
+      "category": "Kadrof.ru",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:fj:77241",
       "source_group": "freelancejob",
@@ -1540,23 +1557,6 @@
       "published_label": "2026-12-17 20:38",
       "sort_ts": "2026-12-17 20:38",
       "category": "TG @workayte",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:vakansii_it:5404",
-      "source_group": "tg",
-      "source_label": "TG @vakansii_it",
-      "title": "Тестировщик ПО (Manual QA) Компания: ООО \"СТЦ\" Зарплата: 100 000 ₽ Требования • Высшее техническое о...",
-      "summary": "Тестировщик ПО (Manual QA) Компания: ООО \"СТЦ\" Зарплата: 100 000 ₽ Требования • Высшее техническое образование в области телекоммуникаций или ИТ • Опыт тестирования десктопных и серверных приложений • Навыки исследования и анализ…",
-      "budget_num": 100000,
-      "budget_label": "100 000 ₽",
-      "url": "https://t.me/vakansii_it/5404",
-      "published_label": "2026-12-17 20:38",
-      "sort_ts": "2026-12-17 20:38",
-      "category": "TG @vakansii_it",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
