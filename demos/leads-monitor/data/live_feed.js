@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-25 12:55",
+    "exported_at": "2026-12-25 13:25",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 174,
+    "total_external_leads": 175,
     "total_hh_vacancies": 265,
-    "total_processed": 654,
+    "total_processed": 655,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 20,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 117,
+      "tg": 118,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 1,
       "tg": 60
     },
-    "latest_event_at": "2026-12-25 10:48",
+    "latest_event_at": "2026-12-25 13:00",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7454",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "🎄 Планируете запустить свой проект в новом году? Я Артём, fullstack-разработчик. Реализовал более 20...",
+      "summary": "🎄 Планируете запустить свой проект в новом году? Я Артём, fullstack-разработчик. Реализовал более 20 проектов, в том числе для заказчиков из США и Австралии Разрабатываю сайты, веб-приложения, Telegram-ботов и Mini Apps. Также бе…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7454",
+      "published_label": "2026-12-25 13:00",
+      "sort_ts": "2026-12-25 13:00",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7453",
       "source_group": "tg",
@@ -1557,23 +1574,6 @@ window.LIVE_FEED_FALLBACK = {
       "budget_num": 1454,
       "budget_label": "1 454 ₽",
       "url": "https://t.me/program_job/7325",
-      "published_label": "2026-12-17 20:38",
-      "sort_ts": "2026-12-17 20:38",
-      "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7331",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "#ищу #сайт Нужно создать лендинг, прототип/пример есть. Нужно переделать под нашу нишу, и поменять д...",
-      "summary": "#ищу #сайт Нужно создать лендинг, прототип/пример есть. Нужно переделать под нашу нишу, и поменять дизайн. Прошу откликаться только с опытом тех кто делал сайты под след ниши (ремонт, мебель, окна, кухни, дизайн) ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖…",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/program_job/7331",
       "published_label": "2026-12-17 20:38",
       "sort_ts": "2026-12-17 20:38",
       "category": "TG @program_job",
