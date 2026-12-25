@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-25 18:56",
+    "exported_at": "2026-12-25 19:26",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 177,
+    "total_external_leads": 178,
     "total_hh_vacancies": 270,
-    "total_processed": 662,
+    "total_processed": 663,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 20,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 120,
+      "tg": 121,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 1,
       "tg": 60
     },
-    "latest_event_at": "2026-12-25 15:38",
+    "latest_event_at": "2026-12-25 19:25",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7457",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "Добрый день! Ищем начинающего AI-разработчика для постоянного развития проекта. Важно уверенно работ...",
+      "summary": "Добрый день! Ищем начинающего AI-разработчика для постоянного развития проекта. Важно уверенно работать с Codex, Claude Code, Cursor или аналогичными инструментами, разбираться в API и веб-разработке. Удалённая работа, частичная…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7457",
+      "published_label": "2026-12-25 19:25",
+      "sort_ts": "2026-12-25 19:25",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:proffreelancee:8140",
       "source_group": "tg",
@@ -1540,23 +1557,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-18 02:01",
       "sort_ts": "2026-12-18 02:01",
       "category": "TG @makingmoney",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:rabota_onlain:8671",
-      "source_group": "tg",
-      "source_label": "TG @rabota_onlain",
-      "title": "Fullstack-разработчик ГИС (React, TypeScript, PostgreSQL/PostGIS) Заработная плата по договоренности...",
-      "summary": "Fullstack-разработчик ГИС (React, TypeScript, PostgreSQL/PostGIS) Заработная плата по договоренности Обязанности: • Разработка интерфейса диспетчерской системы на React и TypeScript • Разработка геосервисов, работа с картами и ве…",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/rabota_onlain/8671",
-      "published_label": "2026-12-17 22:11",
-      "sort_ts": "2026-12-17 22:11",
-      "category": "TG @rabota_onlain",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
