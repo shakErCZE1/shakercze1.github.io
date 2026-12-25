@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-25 07:25",
+    "exported_at": "2026-12-25 10:55",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 173,
+    "total_external_leads": 174,
     "total_hh_vacancies": 264,
-    "total_processed": 652,
+    "total_processed": 653,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@
       "work24": 20,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 116,
+      "tg": 117,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@
       "freelancejob": 1,
       "tg": 60
     },
-    "latest_event_at": "2026-12-25 05:03",
+    "latest_event_at": "2026-12-25 10:48",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7453",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "НУЖЕН САЙТ И ТГ БОТ ПЛАЧУ ДО 10.000₽ писать @ssamikk ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @ssammikk_web",
+      "summary": "НУЖЕН САЙТ И ТГ БОТ ПЛАЧУ ДО 10.000₽ писать @ssamikk ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @ssammikk_web",
+      "budget_num": 10,
+      "budget_label": "10 ₽",
+      "url": "https://t.me/program_job/7453",
+      "published_label": "2026-12-25 10:48",
+      "sort_ts": "2026-12-25 10:48",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:w24:41017",
       "source_group": "work24",
@@ -1557,23 +1574,6 @@
       "budget_num": 0,
       "budget_label": "По договорённости",
       "url": "https://t.me/program_job/7331",
-      "published_label": "2026-12-17 20:38",
-      "sort_ts": "2026-12-17 20:38",
-      "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7333",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "#ищу #техспец #разработчик Ищем людей в подрядку на технические задачи. Поток примерно такой: сегодн...",
-      "summary": "#ищу #техспец #разработчик Ищем людей в подрядку на технические задачи. Поток примерно такой: сегодня правка блока на Тильде, завтра связка бота с GetCourse, послезавтра перенос магазина с конструктора на код. Часть заказов горящ…",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/program_job/7333",
       "published_label": "2026-12-17 20:38",
       "sort_ts": "2026-12-17 20:38",
       "category": "TG @program_job",
