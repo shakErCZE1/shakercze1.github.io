@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-25 15:26",
+    "exported_at": "2026-12-25 15:56",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 176,
+    "total_external_leads": 177,
     "total_hh_vacancies": 266,
-    "total_processed": 657,
+    "total_processed": 658,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 20,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 119,
+      "tg": 120,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 1,
       "tg": 60
     },
-    "latest_event_at": "2026-12-25 14:16",
+    "latest_event_at": "2026-12-25 15:38",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:proffreelancee:8140",
+      "source_group": "tg",
+      "source_label": "TG @proffreelancee",
+      "title": "Тестировщик сайтов Полностью удалённо Хотите разбираться, почему кнопка не работает, форма не отправ...",
+      "summary": "Тестировщик сайтов Полностью удалённо Хотите разбираться, почему кнопка не работает, форма не отправляется или страница отображается некорректно? Открыта позиция тестировщика сайтов для проверки функциональности веб-ресурсов. Это…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/proffreelancee/8140",
+      "published_label": "2026-12-25 15:38",
+      "sort_ts": "2026-12-25 15:38",
+      "category": "TG @proffreelancee",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:freelance7:3053",
       "source_group": "tg",
@@ -1540,23 +1557,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-17 22:11",
       "sort_ts": "2026-12-17 22:11",
       "category": "TG @rabota_onlain",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:rabotafrontend:627",
-      "source_group": "tg",
-      "source_label": "TG @rabotafrontend",
-      "title": "5 офферов получили наши ребята в начале декабря $5 500 gross — Frontend + AI Engineer, удалёнка $4 0...",
-      "summary": "5 офферов получили наши ребята в начале декабря $5 500 gross — Frontend + AI Engineer, удалёнка $4 000 gross — React, страны СНГ, удалёнка 255 000 ₽ net — React, бигтех вне банковского сектора, удалёнка 250 000 ₽ net — Angular 22…",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/rabotafrontend/627",
-      "published_label": "2026-12-17 22:01",
-      "sort_ts": "2026-12-17 22:01",
-      "category": "TG @rabotafrontend",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
