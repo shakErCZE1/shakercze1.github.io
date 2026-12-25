@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-25 10:55",
+    "exported_at": "2026-12-25 12:55",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
     "total_external_leads": 174,
-    "total_hh_vacancies": 264,
-    "total_processed": 653,
+    "total_hh_vacancies": 265,
+    "total_processed": 654,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,7 +15,7 @@
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 264,
+      "hh": 265,
       "fl": 25,
       "work24": 20,
       "workspace": 5,
