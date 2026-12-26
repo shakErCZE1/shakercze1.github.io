@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-26 21:27",
+    "exported_at": "2026-12-26 22:57",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 186,
+    "total_external_leads": 187,
     "total_hh_vacancies": 278,
-    "total_processed": 679,
+    "total_processed": 680,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@
       "work24": 20,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 129,
+      "tg": 130,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@
       "freelancejob": 1,
       "tg": 60
     },
-    "latest_event_at": "2026-12-26 21:00",
+    "latest_event_at": "2026-12-26 22:53",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7466",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "#ищу #разработчик #боты #интеграции #api Нужны руки на технические задачи 🛠 Что прилетает чаще всего...",
+      "summary": "#ищу #разработчик #боты #интеграции #api Нужны руки на технические задачи 🛠 Что прилетает чаще всего: - Telegram-боты: от простой воронки на конструкторе до самописного с базой - интеграции: GetCourse, amoCRM, платёжки, API, n8n…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7466",
+      "published_label": "2026-12-26 22:53",
+      "sort_ts": "2026-12-26 22:53",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:freelancce:17254",
       "source_group": "tg",
@@ -1517,23 +1534,6 @@
       "budget_num": 0,
       "budget_label": "По договорённости",
       "url": "https://t.me/program_job/7352",
-      "published_label": "2026-12-19 09:26",
-      "sort_ts": "2026-12-19 09:26",
-      "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7353",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "#ищу #разработчик #AI AI-разработчик / архитектор инженерной AI-платформы (LLM, CAD) Ищем разработчи...",
-      "summary": "#ищу #разработчик #AI AI-разработчик / архитектор инженерной AI-платформы (LLM, CAD) Ищем разработчика или технического архитектора для создания собственной AI-платформы автоматизации инженерного проектирования. Задача проекта: Р…",
-      "budget_num": 0,
-      "budget_label": "а и ресурсов",
-      "url": "https://t.me/program_job/7353",
       "published_label": "2026-12-19 09:26",
       "sort_ts": "2026-12-19 09:26",
       "category": "TG @program_job",
