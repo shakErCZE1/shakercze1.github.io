@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-26 02:26",
+    "exported_at": "2026-12-26 07:26",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 179,
+    "total_external_leads": 180,
     "total_hh_vacancies": 276,
-    "total_processed": 670,
+    "total_processed": 671,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 20,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 122,
+      "tg": 123,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 1,
       "tg": 60
     },
-    "latest_event_at": "2026-12-25 23:12",
+    "latest_event_at": "2026-12-26 07:07",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:freelance7:3061",
+      "source_group": "tg",
+      "source_label": "TG @freelance7",
+      "title": "Ищу небольшой разовый заказ на субподряд. Интересуют задачи, где нужно свести несколько прайсов в Ex...",
+      "summary": "Ищу небольшой разовый заказ на субподряд. Интересуют задачи, где нужно свести несколько прайсов в Excel или CSV, перенести таблицу из PDF либо автоматизировать регулярный отчёт в Excel или Google Таблицах. Рассматриваю задачи от…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/freelance7/3061",
+      "published_label": "2026-12-26 07:07",
+      "sort_ts": "2026-12-26 07:07",
+      "category": "TG @freelance7",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7461",
       "source_group": "tg",
@@ -1500,23 +1517,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-19 09:26",
       "sort_ts": "2026-12-19 09:26",
       "category": "TG @udafrii",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:job_python:8199",
-      "source_group": "tg",
-      "source_label": "TG @job_python",
-      "title": "Первый ИИ-агент в n8n за 60 минут Открытый урок 12.01 в 20:00 построен вокруг одного результата: к е...",
-      "summary": "Первый ИИ-агент в n8n за 60 минут Открытый урок 12.01 в 20:00 построен вокруг одного результата: к его концу на экране будет собранный рабочий процесс с ИИ-агентом. Без долгой подготовки и без сложной инфраструктуры. Пройдем путь…",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/job_python/8199",
-      "published_label": "2026-12-19 09:26",
-      "sort_ts": "2026-12-19 09:26",
-      "category": "TG @job_python",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
