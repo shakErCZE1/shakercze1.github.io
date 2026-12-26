@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-26 07:26",
+    "exported_at": "2026-12-26 15:27",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 180,
-    "total_hh_vacancies": 276,
-    "total_processed": 671,
+    "total_external_leads": 181,
+    "total_hh_vacancies": 277,
+    "total_processed": 673,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -15,12 +15,12 @@ window.LIVE_FEED_FALLBACK = {
     "sources_sub": "6 площадок + 25 TG-каналов",
     "db_breakdown": {
       "kwork": 215,
-      "hh": 276,
+      "hh": 277,
       "fl": 25,
       "work24": 20,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 123,
+      "tg": 124,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 1,
       "tg": 60
     },
-    "latest_event_at": "2026-12-26 07:07",
+    "latest_event_at": "2026-12-26 15:00",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:udafrii:16744",
+      "source_group": "tg",
+      "source_label": "TG @udafrii",
+      "title": "3D Motion Designer для образовательной платформы — от $700 Команда ищет моушн-дизайнера для серии...",
+      "summary": "3D Motion Designer для образовательной платформы — от $700 Команда ищет моушн-дизайнера для серии видеоуроков о работе с ИИ-сервисами. Зритель должен видеть каждый шаг и суметь самостоятельно повторить его. 🎯 Задачи: — Воссоздава…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/udafrii/16744",
+      "published_label": "2026-12-26 15:00",
+      "sort_ts": "2026-12-26 15:00",
+      "category": "TG @udafrii",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:freelance7:3061",
       "source_group": "tg",
@@ -1500,23 +1517,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-19 09:26",
       "sort_ts": "2026-12-19 09:26",
       "category": "TG @freelancechoice",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:udafrii:16654",
-      "source_group": "tg",
-      "source_label": "TG @udafrii",
-      "title": "Монтажёр Reels с Claude / ChatGPT в продюсерское агентство Продюсерское агентство развивает личные...",
-      "summary": "Монтажёр Reels с Claude / ChatGPT в продюсерское агентство Продюсерское агентство развивает личные бренды и расширяет направление ИИ-монтажа. ✅ Требования: — Опыт профессионального ручного монтажа, понимание ритма, композиции, ди…",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/udafrii/16654",
-      "published_label": "2026-12-19 09:26",
-      "sort_ts": "2026-12-19 09:26",
-      "category": "TG @udafrii",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
