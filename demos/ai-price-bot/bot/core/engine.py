@@ -410,8 +410,12 @@ class BotEngine:
         niche = self.registry.get(session.niche_id)
 
         if data == "menu:home":
+            prev_mode = session.mode
             self.sessions.reset_flow(event.channel, event.user_id, self.settings.default_niche)
-            return EngineResponse(messages=[self._welcome_message(niche)])
+            msg = self._welcome_message(niche)
+            if prev_mode in {"lead_contact", "review_contact"}:
+                msg.remove_reply_keyboard = True
+            return EngineResponse(messages=[msg])
 
         if data == "niche:menu":
             return EngineResponse(messages=[self._niche_picker_message()])
@@ -462,6 +466,20 @@ class BotEngine:
             return self._estimate_response(niche, est)
 
         if data == "calc:pdf":
+            allowed_pdf, _ = await self.db.check_and_record_rate_limit(
+                key=f"pdf:{event.channel}:{event.user_id}",
+                max_per_30s=2,
+                max_per_hour=15,
+            )
+            if not allowed_pdf:
+                return EngineResponse(
+                    messages=[
+                        OutgoingMessage(
+                            text="Слишком частые запросы на PDF-смету. Подождите 20–30 секунд и попробуйте снова."
+                        )
+                    ],
+                    callback_toast="Лимит PDF",
+                )
             est = session.last_estimate or self.calc.calculate(niche, {})
             session.last_estimate = est
             pdf_bytes = generate_estimate_pdf(niche, est, fonts_dir=self.settings.fonts_dir)
@@ -531,6 +549,11 @@ class BotEngine:
                 ]
             )
 
+        if data == "rev:skip_contact":
+            if session.mode == "review_contact" or session.draft_rating > 0:
+                return await self._finish_review(event, session, contact="")
+            return EngineResponse(messages=[self._welcome_message(niche)])
+
         if data.startswith("rev:"):
             parts = data.split(":")
             if len(parts) == 3:
@@ -583,11 +606,30 @@ class BotEngine:
                 lead_id = int(parts[1])
                 new_status = parts[2]
                 is_admin = event.is_admin_override or self.settings.is_admin(event.channel, event.user_id)
-                if not is_admin and not self.settings.demo_mode:
+                existing = await self.db.get_lead(lead_id)
+                if not existing:
                     return EngineResponse(
-                        messages=[OutgoingMessage(text="Менять статусы может только владелец.")],
-                        callback_toast="Нет доступа",
+                        messages=[OutgoingMessage(text="Заявка не найдена.")],
+                        callback_toast="Не найдено",
                     )
+                if not is_admin:
+                    if not self.settings.demo_mode:
+                        return EngineResponse(
+                            messages=[OutgoingMessage(text="Менять статусы может только владелец.")],
+                            callback_toast="Нет доступа",
+                        )
+                    if (
+                        int(existing["external_user_id"]) != int(event.user_id)
+                        or existing["channel"] != event.channel
+                    ):
+                        return EngineResponse(
+                            messages=[
+                                OutgoingMessage(
+                                    text="В демо-режиме можно менять статус только своих тестовых заявок."
+                                )
+                            ],
+                            callback_toast="Нет доступа",
+                        )
                 updated = await self.db.update_lead_status(lead_id, new_status)
                 if not updated:
                     return EngineResponse(
@@ -669,18 +711,26 @@ class BotEngine:
                             "(можно нажать кнопку отправки контакта ниже)."
                         ),
                         ask_contact=True,
+                        contact_cancel_label="Отмена",
                         buttons=[[InlineButton(text="Отмена", callback_data="menu:home")]],
                     )
                 ]
             )
 
         if session.mode == "lead_contact":
+            if text.strip().lower() in {"отмена", "назад", "в меню"}:
+                self.sessions.reset_flow(event.channel, event.user_id, self.settings.default_niche)
+                msg = self._welcome_message(niche)
+                msg.remove_reply_keyboard = True
+                return EngineResponse(messages=[msg])
             if not _is_valid_contact(text):
                 return EngineResponse(
                     messages=[
                         OutgoingMessage(
                             text="Пожалуйста, укажите номер телефона (от 10 цифр), @username или почту.",
                             ask_contact=True,
+                            contact_cancel_label="Отмена",
+                            buttons=[[InlineButton(text="Отмена", callback_data="menu:home")]],
                         )
                     ]
                 )
@@ -692,15 +742,22 @@ class BotEngine:
             return EngineResponse(
                 messages=[
                     OutgoingMessage(
-                        text="Оставьте телефон или @username, чтобы руководитель мог связаться и решить вопрос (или напишите «пропустить»).",
+                        text="Оставьте телефон или @username, чтобы руководитель мог связаться и решить вопрос (или нажмите «Без контакта»).",
                         ask_contact=True,
-                        buttons=[[InlineButton(text="Без контакта", callback_data="menu:home")]],
+                        contact_cancel_label="Без контакта",
+                        buttons=[[InlineButton(text="Без контакта", callback_data="rev:skip_contact")]],
                     )
                 ]
             )
 
         if session.mode == "review_contact":
-            contact = "" if text.lower() in {"пропустить", "нет", "-"} else _clean_contact(text)
+            low_t = text.strip().lower()
+            if low_t == "отмена":
+                self.sessions.reset_flow(event.channel, event.user_id, self.settings.default_niche)
+                msg = self._welcome_message(niche)
+                msg.remove_reply_keyboard = True
+                return EngineResponse(messages=[msg])
+            contact = "" if low_t in {"пропустить", "без контакта", "нет", "-"} else _clean_contact(text)
             return await self._finish_review(event, session, contact)
 
         # Обычный вопрос клиента в свободном виде
@@ -786,6 +843,7 @@ class BotEngine:
                 "Ответим в ближайшее рабочее время."
             ),
             buttons=self._main_menu_buttons(niche),
+            remove_reply_keyboard=True,
         )
         messages = [client_msg]
         admin_alerts: list[OutgoingMessage] = []
@@ -818,6 +876,7 @@ class BotEngine:
                     f"«{niche.company_name}» — разберёмся и свяжемся с вами."
                 ),
                 buttons=self._main_menu_buttons(niche),
+                remove_reply_keyboard=True,
             )
         ]
         alert_text = format_review_alert(niche, review)

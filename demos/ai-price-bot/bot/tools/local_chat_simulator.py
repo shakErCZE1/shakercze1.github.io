@@ -54,7 +54,11 @@ async def run_cli() -> None:
                         elif b.url:
                             print(f"  [ССЫЛКА] {b.text} -> {b.url}")
 
-            raw = input("\nВЫ > ").strip()
+            try:
+                raw = input("\nВЫ > ").strip()
+            except (EOFError, KeyboardInterrupt):
+                print("\nЗавершение симулятора.")
+                break
             if not raw or raw.lower() in {"exit", "quit", "выход"}:
                 break
 
@@ -89,4 +93,7 @@ async def run_cli() -> None:
 
 
 if __name__ == "__main__":
-    asyncio.run(run_cli())
+    try:
+        asyncio.run(run_cli())
+    except KeyboardInterrupt:
+        pass

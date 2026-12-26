@@ -48,6 +48,8 @@ class OutgoingMessage:
     buttons: list[list[InlineButton]] = field(default_factory=list)
     document: DocumentPayload | None = None
     ask_contact: bool = False
+    contact_cancel_label: str = "Отмена"
+    remove_reply_keyboard: bool = False
     target_chat_id: int | None = None
     target_channel: str | None = None
     is_admin_alert: bool = False

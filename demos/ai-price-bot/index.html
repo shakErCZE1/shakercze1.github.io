@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ИИ-бот заявок и ответов по прайсу 24/7 — Telegram и MAX</title>
-  <meta name="description" content="Интерактивный веб-симулятор 24/7: ИИ-бот по одной таблице прайса для Telegram и MAX с детерминированным калькулятором, PDF-сметой, защитой от фантазий и перехватом плохих отзывов.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Crect width='24' height='24' rx='5' fill='%231B4D3E'/%3E%3Cpath d='M6 8h12M6 12h8M6 16h5' stroke='%23F6F6F4' stroke-width='1.8' stroke-linecap='round'/%3E%3Ccircle cx='16.5' cy='15.5' r='2.2' fill='%237CC4A8'/%3E%3C/svg%3E">
+  <meta name="description" content="Интерактивный веб-симулятор 24/7: ИИ-бот по одной таблице прайса для Telegram и MAX с расчётом вилки цены, PDF-сметой, защитой от фантазий и перехватом плохих отзывов.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Crect width='24' height='24' rx='5' fill='%23121E1A'/%3E%3Cpath d='M6 8h12M6 12h8M6 16h5' stroke='%23F5F7F6' stroke-width='1.8' stroke-linecap='round'/%3E%3Ccircle cx='16.5' cy='15.5' r='2.3' fill='%233BB28A'/%3E%3C/svg%3E">
   <script>
     (function () {
       try {
@@ -18,24 +18,27 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="app-shell">
-    <!-- Верхняя студийная панель -->
+    <!-- Контрастная тёмная студийная шапка (в духе Tender Radar) -->
     <header class="topbar">
       <div class="topbar-left">
         <a href="../../" class="back-link" aria-label="Вернуться в портфолио">
-          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M10 3.5L5.5 8L10 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M10 3.5L5.5 8L10 12.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
           <span>Портфолио</span>
         </a>
         <div class="brand-divider" aria-hidden="true"></div>
         <div class="brand-meta">
-          <h1 class="brand-title">ИИ-бот по прайсу 24/7</h1>
-          <span class="brand-sub">Telegram + MAX · одна таблица цен</span>
+          <div class="brand-title-row">
+            <h1 class="brand-title">ИИ-бот по прайсу 24/7</h1>
+            <span class="demo-live-badge" title="Этот веб-симулятор доступен круглосуточно без сервера">24/7 веб-демо</span>
+          </div>
+          <span class="brand-sub">Telegram + MAX · единая таблица цен</span>
         </div>
       </div>
 
@@ -61,45 +64,53 @@
         </div>
 
         <button type="button" id="btn-copy-link" class="icon-btn" title="Скопировать персональную ссылку на эту нишу" aria-label="Скопировать ссылку ниши">
-          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
             <path d="M6.8 9.2L9.2 6.8M5.8 7.1L4.4 8.5a2.4 2.4 0 0 0 3.4 3.4l1.4-1.4M10.2 8.9l1.4-1.4a2.4 2.4 0 0 0-3.4-3.4L6.8 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
           </svg>
         </button>
 
-        <button type="button" id="btn-theme" class="icon-btn" title="Переключить тему" aria-label="Переключить цветовую тему" aria-pressed="false">
-          <svg class="icon-moon" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <button type="button" id="btn-theme" class="icon-btn" title="Переключить цветовую тему" aria-label="Переключить цветовую тему" aria-pressed="false">
+          <svg class="icon-moon" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
             <path d="M13.2 9.7A5.6 5.6 0 0 1 6.3 2.8a5.6 5.6 0 1 0 6.9 6.9Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
           </svg>
-          <svg class="icon-sun" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <svg class="icon-sun" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
             <circle cx="8" cy="8" r="2.8" stroke="currentColor" stroke-width="1.5"/>
             <path d="M8 1.8V3.2M8 12.8v1.4M1.8 8h1.4M12.8 8h1.4M3.6 3.6l1 1M11.4 11.4l1 1M12.4 3.6l-1 1M4.6 11.4l-1 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
           </svg>
         </button>
 
         <button type="button" id="btn-reset" class="icon-btn" title="Сбросить диалог" aria-label="Сбросить диалог">
-          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
             <path d="M3.2 7.8A4.8 4.8 0 0 1 11.7 4.9M12.8 2.8v2.6h-2.6M12.8 8.2A4.8 4.8 0 0 1 4.3 11.1M3.2 13.2v-2.6h2.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </button>
 
-        <a id="live-bot-link" href="https://t.me/SibPriceDemoBot?start=kitchen" target="_blank" rel="noopener noreferrer" class="btn-accent" title="Открыть живого Telegram-бота @SibPriceDemoBot">
-          <span class="btn-accent-dot" aria-hidden="true"></span>
-          <span id="live-bot-label">Открыть бота</span>
+        <a
+          id="live-bot-link"
+          href="https://t.me/SibPriceDemoBot?start=kitchen"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-live"
+          title="Веб-симулятор работает 24/7. Живой Telegram-бот @SibPriceDemoBot отвечает при включённом сервере — напишите @snak_kozinak, если хотите проверить в реальном Telegram."
+        >
+          <span class="btn-live-dot" aria-hidden="true"></span>
+          <span id="live-bot-label">Открыть в Telegram</span>
         </a>
       </div>
     </header>
 
-    <!-- Мобильный переключатель разделов -->
+    <!-- Мобильный переключатель (все 4 раздела доступны со смартфона) -->
     <nav class="mobile-nav" aria-label="Разделы симулятора">
-      <button type="button" class="m-nav-btn is-active" data-mview="chat">Чат клиента</button>
-      <button type="button" class="m-nav-btn" data-mview="owner">Вид владельца</button>
+      <button type="button" class="m-nav-btn is-active" data-mview="chat">Чат</button>
+      <button type="button" class="m-nav-btn" data-mview="owner">Владелец</button>
       <button type="button" class="m-nav-btn" data-mview="price">Прайс</button>
+      <button type="button" class="m-nav-btn" data-mview="protocol">Протокол</button>
     </nav>
 
-    <!-- Основное рабочее пространство: два окна -->
+    <!-- Двухколоночная рабочая область -->
     <main class="workspace" data-mobile-view="chat">
-      <!-- Левая колонка: Чат клиента (Telegram / MAX) -->
-      <section class="pane chat-pane" aria-label="Окно диалога клиента">
+      <!-- Левая колонка: Чат клиента (с фирменной темой Telegram / MAX) -->
+      <section class="pane chat-pane" data-channel="telegram" aria-label="Окно диалога клиента">
         <div class="chat-header">
           <div class="chat-peer">
             <div id="peer-avatar" class="peer-avatar" aria-hidden="true">СК</div>
@@ -108,15 +119,15 @@
                 <h2 id="peer-name">Сибирь Кухни</h2>
                 <span id="peer-channel-badge" class="channel-badge is-tg">Telegram</span>
               </div>
-              <p id="peer-sub" class="peer-sub">Ответ за ~2 сек · Прайс и калькулятор 24/7</p>
+              <p id="peer-sub" class="peer-sub">Отвечает за ~2 сек · единая таблица прайса 24/7</p>
             </div>
           </div>
-          <div class="guard-pill" title="Защита от выдуманных цен, скидок и промпт-инъекций">
+          <div class="guard-pill" title="Бот не придумывает цены и не раздаёт скидки сверх таблицы">
             <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
               <path d="M8 1.8L3 3.9v3.9c0 3.2 2.1 5.5 5 6.4 2.9-.9 5-3.2 5-6.4V3.9L8 1.8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
               <path d="M5.7 8.1l1.5 1.5 3.1-3.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-            <span>Без фантазий</span>
+            <span>Защита прайса</span>
           </div>
         </div>
 
@@ -141,7 +152,7 @@
             type="text"
             id="chat-input"
             class="chat-input"
-            placeholder="Спросите про цену, сроки, рассрочку или напишите параметры расчёта..."
+            placeholder="Напишите вопрос по цене, срокам или рассрочке..."
             aria-label="Сообщение боту"
           >
           <button type="submit" id="chat-send" class="send-btn" aria-label="Отправить сообщение">
@@ -160,30 +171,79 @@
           <button type="button" class="o-tab" role="tab" aria-selected="false" data-otab="protocol">Протокол и экономика</button>
         </div>
 
-        <!-- Вкладка 1: Админ-чат и журнал заявок -->
+        <!-- Вкладка 1: Вид владельца (живой пайплайн + KPI + шкала экономии + 2 карточки) -->
         <div id="panel-owner" class="o-panel is-active" role="tabpanel">
+          <!-- Живая 4-шаговая схема пайплайна -->
+          <div class="pipeline-strip" aria-label="Этапы обработки обращения">
+            <div class="pipe-node is-done" data-pipe="table">
+              <span class="pipe-num">01</span>
+              <div class="pipe-meta">
+                <strong>Таблица прайса</strong>
+                <span id="pipe-table-sub">Загружена (7 поз.)</span>
+              </div>
+            </div>
+            <div class="pipe-node" data-pipe="guard">
+              <span class="pipe-num">02</span>
+              <div class="pipe-meta">
+                <strong>Анти-галлюцинации</strong>
+                <span id="pipe-guard-sub">Ожидает проверки</span>
+              </div>
+            </div>
+            <div class="pipe-node is-active" data-pipe="calc">
+              <span class="pipe-num">03</span>
+              <div class="pipe-meta">
+                <strong>Калькулятор + PDF</strong>
+                <span id="pipe-calc-sub">Вилка готова</span>
+              </div>
+            </div>
+            <div class="pipe-node is-alert" data-pipe="owner">
+              <span class="pipe-num">04</span>
+              <div class="pipe-meta">
+                <strong>Админ-чат / QR</strong>
+                <span id="pipe-owner-sub">1 заявка · 1 перехват</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- KPI -->
           <div class="kpi-row">
-            <div class="kpi-cell">
+            <div class="kpi-cell is-kpi-green">
               <span class="kpi-label">Заявок</span>
-              <strong id="kpi-leads" class="kpi-value">0</strong>
+              <strong id="kpi-leads" class="kpi-value">1</strong>
             </div>
-            <div class="kpi-cell">
+            <div class="kpi-cell is-kpi-red">
               <span class="kpi-label">Перехвачено</span>
-              <strong id="kpi-intercepted" class="kpi-value">0</strong>
+              <strong id="kpi-intercepted" class="kpi-value">1</strong>
             </div>
-            <div class="kpi-cell">
+            <div class="kpi-cell is-kpi-amber">
               <span class="kpi-label">Эскалаций</span>
               <strong id="kpi-escalations" class="kpi-value">0</strong>
             </div>
             <div class="kpi-cell">
               <span class="kpi-label">Расход ИИ / 20 ₽</span>
-              <strong id="kpi-cost" class="kpi-value">0,00 ₽</strong>
+              <strong id="kpi-cost" class="kpi-value">0,24 ₽</strong>
+            </div>
+          </div>
+
+          <!-- Компактная цветная шкала экономии (в духе Tender Radar) -->
+          <div class="savings-bar-card">
+            <div class="savings-head">
+              <span class="savings-title">Экономия против конструкторов</span>
+              <span class="savings-nums"><strong>~450 ₽/мес</strong> свой бот vs 3 000+ ₽/мес SaleBot (−85%)</span>
+            </div>
+            <div class="savings-track" aria-hidden="true">
+              <span class="savings-seg-bot" style="width: 15%"></span>
+              <span class="savings-seg-save" style="width: 85%"></span>
+            </div>
+            <div class="savings-legend">
+              <span><i class="lg-dot lg-bot"></i>Сервер + ИИ: ~450 ₽/мес</span>
+              <span><i class="lg-dot lg-save"></i>Экономия каждый месяц: ~2 550 ₽</span>
             </div>
           </div>
 
           <div class="owner-feed-head">
-            <span>Уведомления в админ-чат (SQLite)</span>
-            <span id="feed-count" class="mono-muted">0 записей</span>
+            <span>Уведомления владельцу (админ-чат)</span>
+            <span id="feed-count" class="mono-muted">2 записи</span>
           </div>
 
           <div id="owner-feed" class="owner-feed"></div>
@@ -191,11 +251,11 @@
           <div class="owner-footer">
             <button type="button" id="btn-export-csv" class="btn-outline">Экспорт CSV</button>
             <button type="button" id="btn-export-json" class="btn-outline">Экспорт JSON</button>
-            <button type="button" id="btn-open-pdf" class="btn-outline btn-outline-accent">Предварительный расчёт (PDF)</button>
+            <button type="button" id="btn-open-pdf" class="btn-outline btn-outline-accent">Открыть макет PDF</button>
           </div>
         </div>
 
-        <!-- Вкладка 2: Прайс текущей ниши (1 файл) -->
+        <!-- Вкладка 2: Прайс текущей ниши (1 таблица) -->
         <div id="panel-price" class="o-panel" role="tabpanel" hidden>
           <div class="price-meta-box">
             <div>
@@ -207,7 +267,7 @@
               <strong id="pm-hours">—</strong>
             </div>
             <div class="price-meta-wide">
-              <span class="price-meta-k">Адрес и условия</span>
+              <span class="price-meta-k">Адрес и гарантия</span>
               <strong id="pm-address">—</strong>
             </div>
           </div>
@@ -232,7 +292,7 @@
           </div>
         </div>
 
-        <!-- Вкладка 3: Технический протокол и экономика -->
+        <!-- Вкладка 3: Технический протокол и экономика (технические детали только здесь) -->
         <div id="panel-protocol" class="o-panel" role="tabpanel" hidden>
           <div class="econ-strip">
             <div class="econ-card">
@@ -241,9 +301,9 @@
               <span class="econ-note">Разовая настройка 12 000–25 000 ₽, код и база ваши</span>
             </div>
             <div class="econ-card is-muted">
-              <span class="econ-label">Конструкторы (SaleBot / аналоги)</span>
+              <span class="econ-label">Конструкторы (SaleBot / BotHelp)</span>
               <strong class="econ-val">от 3 000 ₽/мес</strong>
-              <span class="econ-note">Регулярная подписка и доплаты за рост базы</span>
+              <span class="econ-note">Постоянная подписка и доплаты за рост базы</span>
             </div>
           </div>
 
@@ -251,6 +311,7 @@
             <span class="mono-pill">Telegram · aiogram 3.x</span>
             <span class="mono-pill">MAX · platform-api2.max.ru</span>
             <span class="mono-pill">SQLite + ReportLab PDF</span>
+            <span class="mono-pill">Лимит ИИ: 20 ₽/сутки</span>
           </div>
 
           <div class="log-head">
@@ -263,13 +324,13 @@
     </main>
   </div>
 
-  <!-- Печатный модал PDF-сметы в швейцарской сетке -->
+  <!-- Печатный макет PDF-сметы в швейцарской сетке -->
   <dialog id="pdf-modal" class="pdf-modal" aria-labelledby="pdf-modal-title">
     <div class="pdf-modal-bar">
       <span id="pdf-modal-title" class="pdf-bar-title">Предварительный_расчёт.pdf — макет документа</span>
       <div class="pdf-bar-actions">
-        <button type="button" id="btn-print-pdf" class="btn-accent">Печать / Сохранить PDF</button>
-        <button type="button" id="btn-close-pdf" class="icon-btn" aria-label="Закрыть окно сметы">
+        <button type="button" id="btn-print-pdf" class="btn-live">Печать / Сохранить PDF</button>
+        <button type="button" id="btn-close-pdf" class="icon-btn icon-btn-light" aria-label="Закрыть окно сметы">
           <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
             <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
           </svg>

@@ -29,11 +29,12 @@ def to_tg_inline_markup(rows: list[list[InlineButton]]) -> InlineKeyboardMarkup 
     return InlineKeyboardMarkup(inline_keyboard=tg_rows) if tg_rows else None
 
 
-def build_contact_reply_keyboard() -> ReplyKeyboardMarkup:
-    """Одноразовая клавиатура с кнопкой отправки номера телефона."""
+def build_contact_reply_keyboard(cancel_label: str = "Отмена") -> ReplyKeyboardMarkup:
+    """Одноразовая клавиатура с кнопкой отправки номера и отменой/пропуском."""
     return ReplyKeyboardMarkup(
         keyboard=[
             [KeyboardButton(text="Поделиться номером телефона", request_contact=True)],
+            [KeyboardButton(text=cancel_label)],
         ],
         resize_keyboard=True,
         one_time_keyboard=True,

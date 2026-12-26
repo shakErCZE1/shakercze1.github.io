@@ -41,8 +41,28 @@ async def _deliver_response(
             await bot.send_message(
                 chat_id=chat_id,
                 text=msg.text,
-                reply_markup=build_contact_reply_keyboard(),
+                reply_markup=build_contact_reply_keyboard(msg.contact_cancel_label or "Отмена"),
             )
+            continue
+
+        if msg.remove_reply_keyboard:
+            if reply_markup is not None:
+                await bot.send_message(
+                    chat_id=chat_id,
+                    text=msg.text,
+                    reply_markup=ReplyKeyboardRemove(),
+                )
+                await bot.send_message(
+                    chat_id=chat_id,
+                    text="Выберите следующее действие:",
+                    reply_markup=reply_markup,
+                )
+            else:
+                await bot.send_message(
+                    chat_id=chat_id,
+                    text=msg.text,
+                    reply_markup=ReplyKeyboardRemove(),
+                )
             continue
 
         # Обновляем карточку статуса на месте при нажатии кнопок на карточке заявки

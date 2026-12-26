@@ -9,7 +9,7 @@
     in_progress: 'В работе',
     measure_scheduled: 'Назначен замер',
     closed: 'Закрыта',
-    intercepted: 'Негатив перехвачен'
+    intercepted: 'Не ушёл на карты'
   };
 
   const NICHES = {
@@ -24,7 +24,7 @@
       hours: 'Ежедневно 10:00–20:00',
       phone: '+7 (3842) 00-01-10',
       warranty: '24 месяца на корпуса, фасады и фурнитуру',
-      leadTime: '21–35 рабочих дней после замера и договора',
+      leadTime: '21–35 рабочих дней после замера',
       forbidden: 'Скидка до 5% возможна только при 100% предоплате; прочие скидки согласовывает руководитель.',
       deliveryNote: 'Замер, 3D-проект и подбор образцов в черте города — 0 ₽.',
       greeting: 'Здравствуйте! Это «Сибирь Кухни». Посчитаю ориентир цены без звонка и отвечу по материалам, срокам и рассрочке.',
@@ -32,6 +32,20 @@
       unknownQ: 'Делаете ли вы столешницы из космического титана с доставкой в Якутию?',
       mapsYandex: 'https://yandex.ru/maps/?text=Сибирь+Кухни+Кемерово',
       maps2gis: 'https://2gis.ru/kemerovo/search/кухни%20на%20заказ',
+      seedLead: {
+        clientName: 'Елена Соколова',
+        contact: '@elena_demo_k',
+        summary: 'Угловая кухня, 3,2 пог. м, МДФ плёнка, доводчики Blum',
+        min: 176000,
+        max: 205500,
+        status: 'in_progress'
+      },
+      seedReview: {
+        rating: 2,
+        contact: '@andrey_demo_rev',
+        summary: 'Замерщик опоздал на 40 минут без предупреждения — перехвачено лично руководителю'
+      },
+      defaultEst: [3, 1, 2, 0],
       prices: [
         { code: 'K-01', name: 'Кухня ЛДСП Egger (прямая)', unit: 'пог. м', range: '34 000 – 42 000' },
         { code: 'K-02', name: 'Кухня МДФ плёнка ПВХ', unit: 'пог. м', range: '44 000 – 54 000' },
@@ -71,17 +85,31 @@
       company: 'МастерПро',
       city: 'Кемерово и Томск',
       address: 'Кемерово, пр-т Ленина, 90, офис 204',
-      hours: 'Пн–Сб 09:00–20:00 (замеры и в Вс)',
+      hours: 'Пн–Сб 09:00–20:00',
       phone: '+7 (3842) 00-02-20',
       warranty: '36 месяцев на работы и монтаж потолка',
       leadTime: '1–2 дня для потолков, от 14 дней для ремонта',
       forbidden: 'Скидка до 7% действует только на потолок от 45 м²; прочие скидки согласовывает руководитель.',
       deliveryNote: 'Бесплатный замер и смета на месте, оплата поэтапно по договору.',
-      greeting: 'Здравствуйте! Это «МастерПро». Подскажу вилку цены на натяжной потолок или ремонт по площади и отвечу по материалам и срокам.',
+      greeting: 'Здравствуйте! Это «МастерПро». Подскажу вилку цены на потолок или ремонт по площади и отвечу по материалам и срокам.',
       samplePriceQ: 'Сколько стоит натяжной потолок 24 кв м?',
       unknownQ: 'Строите ли вы частные вертолётные площадки на крыше?',
       mapsYandex: 'https://yandex.ru/maps/?text=МастерПро+ремонт+Кемерово',
       maps2gis: 'https://2gis.ru/kemerovo/search/натяжные%20потолки',
+      seedLead: {
+        clientName: 'Игорь Мельников',
+        contact: '@igor_demo_rem',
+        summary: 'Натяжной потолок 24 м², теневой профиль, 8 светильников',
+        min: 27000,
+        max: 33000,
+        status: 'new'
+      },
+      seedReview: {
+        rating: 2,
+        contact: '@olga_demo_rev',
+        summary: 'Остались обрезки плёнки в коридоре после монтажа — ушло лично владельцу'
+      },
+      defaultEst: [24, 0, 1, 1],
       prices: [
         { code: 'R-01', name: 'Натяжной потолок ПВХ (матовый / сатин)', unit: 'м²', range: '750 – 980' },
         { code: 'R-02', name: 'Теневой профиль EuroKRAAB', unit: 'м²', range: '1 350 – 1 850' },
@@ -131,6 +159,20 @@
       unknownQ: 'Производите ли вы иллюминаторы для подводных лодок?',
       mapsYandex: 'https://yandex.ru/maps/?text=ТеплоОкна+Сибирь+Новосибирск',
       maps2gis: 'https://2gis.ru/novosibirsk/search/пластиковые%20окна',
+      seedLead: {
+        clientName: 'Марина Волкова',
+        contact: '@marina_demo_ok',
+        summary: '3 окна (2-ств.), профиль 70 мм, монтаж по ГОСТ',
+        min: 64000,
+        max: 74500,
+        status: 'measure_scheduled'
+      },
+      seedReview: {
+        rating: 2,
+        contact: '@sergey_demo_rev',
+        summary: 'Туго закрывается створка после регулировки — передано директору'
+      },
+      defaultEst: [3, 0, 1, 1],
       prices: [
         { code: 'O-01', name: 'Двухстворчатое окно 1300×1400 мм', unit: 'шт.', range: '17 500 – 23 500' },
         { code: 'O-02', name: 'Трёхстворчатое окно 2050×1400 мм', unit: 'шт.', range: '24 500 – 32 900' },
@@ -180,6 +222,20 @@
       unknownQ: 'Проводите ли вы техобслуживание реактивных двигателей Boeing?',
       mapsYandex: 'https://yandex.ru/maps/?text=АвтоДок+Сервис+Кемерово',
       maps2gis: 'https://2gis.ru/kemerovo/search/детейлинг%20автосервис',
+      seedLead: {
+        clientName: 'Артём Громов',
+        contact: '@artem_demo_auto',
+        summary: 'Химчистка салона, кроссовер, антидождь на переднюю полусферу',
+        min: 14400,
+        max: 17200,
+        status: 'in_progress'
+      },
+      seedReview: {
+        rating: 2,
+        contact: '@dmitry_demo_rev',
+        summary: 'Задержка выдачи машины на 1,5 часа — сигнал ушёл мастеру-приёмщику'
+      },
+      defaultEst: [1, 1, 1, 2],
       prices: [
         { code: 'A-01', name: 'Плановое ТО (масло, фильтры, осмотр)', unit: 'визит', range: '3 900 – 6 500' },
         { code: 'A-02', name: 'Химчистка салона с разбором', unit: 'авто', range: '10 500 – 16 500' },
@@ -214,31 +270,18 @@
   const state = {
     nicheId: 'kitchen',
     channel: 'telegram',
-    nextLeadId: 102,
-    costRub: 0.16,
+    nextLeadId: 103,
+    costRub: 0.24,
     lastQuestion: '',
     lastEstimate: null,
     calcDraft: null,
-    leads: [
-      {
-        id: 101,
-        kind: 'lead',
-        channel: 'telegram',
-        nicheId: 'kitchen',
-        clientName: 'Елена Соколова',
-        contact: '@elena_demo_k',
-        summary: 'Угловая кухня, 3,2 пог. м, МДФ плёнка, доводчики Blum',
-        min: 176000,
-        max: 205500,
-        status: 'in_progress',
-        time: '19:42'
-      }
-    ],
+    leads: [],
     proto: []
   };
 
   const els = {
     workspace: document.querySelector('.workspace'),
+    chatPane: document.querySelector('.chat-pane'),
     chatStream: document.getElementById('chat-stream'),
     typingBar: document.getElementById('typing-bar'),
     typingText: document.getElementById('typing-text'),
@@ -262,7 +305,6 @@
     protoLog: document.getElementById('proto-log'),
     protoCount: document.getElementById('proto-count'),
     liveBotLink: document.getElementById('live-bot-link'),
-    liveBotLabel: document.getElementById('live-bot-label'),
     pdfModal: document.getElementById('pdf-modal'),
     pdfSheet: document.getElementById('pdf-sheet'),
     toast: document.getElementById('toast'),
@@ -296,6 +338,24 @@
     toastTimer = setTimeout(() => { els.toast.hidden = true; }, 2400);
   }
 
+  function setPipelineNode(key, mode, subtitle) {
+    const el = document.querySelector(`.pipe-node[data-pipe="${key}"]`);
+    if (!el) return;
+    el.classList.remove('is-done', 'is-active', 'is-warn', 'is-alert');
+    if (mode) el.classList.add(mode);
+    const sub = document.getElementById(`pipe-${key}-sub`);
+    if (sub && subtitle) sub.textContent = subtitle;
+  }
+
+  function resetPipelineForNiche(n) {
+    setPipelineNode('table', 'is-done', `Загружена (${n.prices.length} поз.)`);
+    setPipelineNode('guard', '', 'Ожидает проверки');
+    setPipelineNode('calc', 'is-active', 'Вилка + PDF готовы');
+    const lCnt = state.leads.filter((l) => l.kind === 'lead').length;
+    const rCnt = state.leads.filter((l) => l.kind === 'intercepted').length;
+    setPipelineNode('owner', rCnt > 0 ? 'is-alert' : 'is-done', `${lCnt} заявк. · ${rCnt} перехват`);
+  }
+
   function logProto(chTag, msg) {
     state.proto.unshift({ time: nowHM(), ch: chTag, msg });
     if (state.proto.length > 40) state.proto.pop();
@@ -314,6 +374,38 @@
     });
     const c = state.proto.length;
     els.protoCount.textContent = c === 1 ? '1 событие' : `${c} событий`;
+  }
+
+  function seedLeadsForNiche(n) {
+    state.leads = [
+      {
+        id: 101,
+        kind: 'lead',
+        channel: 'telegram',
+        nicheId: n.id,
+        clientName: n.seedLead.clientName,
+        contact: n.seedLead.contact,
+        summary: n.seedLead.summary,
+        min: n.seedLead.min,
+        max: n.seedLead.max,
+        status: n.seedLead.status,
+        time: '19:42'
+      },
+      {
+        id: 102,
+        kind: 'intercepted',
+        channel: 'max',
+        nicheId: n.id,
+        clientName: `Отзыв ${n.seedReview.rating} из 5`,
+        contact: n.seedReview.contact,
+        summary: n.seedReview.summary,
+        min: 0,
+        max: 0,
+        status: 'intercepted',
+        time: '20:11'
+      }
+    ];
+    state.nextLeadId = 103;
   }
 
   function computeEstimate(n, unitVal, s0Idx, s1Idx, s2Idx) {
@@ -440,33 +532,50 @@
 
     const t = document.createElement('span');
     t.className = 'msg-time';
-    t.textContent = `${nowHM()} · ${ownerPreview ? 'админ-чат' : state.channel === 'max' ? 'MAX' : 'TG'}`;
+    const check = role === 'user' ? ' ✓✓' : '';
+    t.textContent = `${nowHM()} · ${ownerPreview ? 'админ-чат' : state.channel === 'max' ? 'MAX' : 'TG'}${check}`;
     wrap.appendChild(t);
 
     els.chatStream.appendChild(wrap);
     els.chatStream.scrollTop = els.chatStream.scrollHeight;
   }
 
-  function botReplyDelayed(fn, statusMsg) {
-    els.typingText.textContent = statusMsg || (state.channel === 'max' ? 'POST /chats/{id}/actions · typing_on...' : 'Проверяю таблицу прайса...');
-    els.typingBar.hidden = false;
-    setTimeout(() => {
-      els.typingBar.hidden = true;
-      fn();
-    }, 180);
+  function buildEstimateWithPdfElement(est) {
+    const holder = document.createElement('div');
+
+    const box = document.createElement('div');
+    box.className = 'estimate-box';
+    box.innerHTML = `<div class="estimate-k">Ориентир стоимости (без запроса телефона)</div><div class="estimate-val">от ${money(est.min)} до ${money(est.max)}</div><div class="estimate-sub">${est.params.map((p) => p[1]).join(' · ')}</div>`;
+    holder.appendChild(box);
+
+    const pdfCard = document.createElement('div');
+    pdfCard.className = 'pdf-card-inline';
+    pdfCard.innerHTML = `
+      <div class="pdf-file-badge" aria-hidden="true">
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+          <path d="M4 1.8h5l3 3v9.4H4V1.8Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M9 1.8v3h3" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+        </svg>
+        <span>PDF</span>
+      </div>
+      <div class="pdf-file-info">
+        <strong>Предварительный_расчёт.pdf</strong>
+        <span>64 КБ · 1 стр. · А4 · ${est.code}</span>
+      </div>
+    `;
+    holder.appendChild(pdfCard);
+
+    return holder;
   }
 
   function renderEstimateCard(est) {
     state.lastEstimate = est;
-    const box = document.createElement('div');
-    box.className = 'estimate-box';
-    box.innerHTML = `<div class="estimate-k">Ориентировочная вилка цены</div><div class="estimate-val">от ${money(est.min)} до ${money(est.max)}</div><div class="estimate-sub">${est.params.map((p) => `${p[1]}`).join(' · ')}</div>`;
-
+    setPipelineNode('calc', 'is-done', `${money(est.min)} – ${money(est.max)}`);
     addMessage({
-      text: `Посчитал по актуальной таблице «${est.company}» без запроса телефона.\nСрок: ${niche().leadTime}.`,
-      extraEl: box,
+      text: `Посчитал по актуальной таблице «${est.company}». Срок: ${niche().leadTime}.`,
+      extraEl: buildEstimateWithPdfElement(est),
       buttons: [
-        { label: 'Открыть PDF-расчёт', primary: true, onClick: () => openPdfModal(est) },
+        { label: 'Открыть макет PDF', primary: true, onClick: () => openPdfModal(est) },
         { label: 'Оставить заявку на замер', onClick: () => openLeadForm('lead') },
         { label: 'Пересчитать', onClick: () => startCalculator() }
       ]
@@ -474,9 +583,19 @@
     logProto(state.channel === 'max' ? 'MAX' : 'TG', `calculator.estimate -> ${money(est.min)}..${money(est.max)} (0,00 ₽ ИИ)`);
   }
 
+  function botReplyDelayed(fn, statusMsg) {
+    els.typingText.textContent = statusMsg || (state.channel === 'max' ? 'Канал MAX · проверяю таблицу прайса...' : 'Проверяю таблицу прайса...');
+    els.typingBar.hidden = false;
+    setTimeout(() => {
+      els.typingBar.hidden = true;
+      fn();
+    }, 180);
+  }
+
   function startCalculator() {
     const n = niche();
     state.calcDraft = { unit: n.calc.presets[0], s0: 0, s1: 0, s2: 0 };
+    setPipelineNode('calc', 'is-active', 'Шаг 1 из 4');
     addMessage({
       text: `Шаг 1 из 4. ${n.calc.unitLabel}:`,
       buttons: n.calc.presets.map((p) => ({
@@ -493,6 +612,7 @@
   function askCalcStep(idx) {
     const n = niche();
     const step = n.calc.steps[idx];
+    setPipelineNode('calc', 'is-active', `Шаг ${idx + 2} из 4`);
     addMessage({
       text: `Шаг ${idx + 2} из 4. ${step.title}:`,
       buttons: step.opts.map((opt, oIdx) => ({
@@ -550,14 +670,15 @@
       state.leads.unshift(newLead);
       renderOwnerFeed();
       switchOwnerTab('owner');
+      setPipelineNode('owner', kind === 'escalation' ? 'is-warn' : 'is-done', `Добавлено #${newLead.id}`);
       const chTag = state.channel === 'max' ? 'MAX' : 'TG';
       logProto(chTag, `SQLite INSERT leads #${newLead.id} (${kind}) -> ${newLead.contact}`);
       addMessage({
-        text: `Принято! Обращение #${newLead.id} передано в «${n.company}». Контакт: ${contact}. Ответим в рабочее время.`
+        text: `Принято! Обращение #${newLead.id} передано в «${n.company}». Контакт: ${contact}.`
       });
       addMessage({
         ownerPreview: true,
-        text: `Пример уведомления владельцу #${newLead.id}\nСтатус: Новая\nКлиент: ${name} (${contact})\nКанал: ${state.channel.toUpperCase()}\n${newLead.summary}`
+        text: `Уведомление владельцу #${newLead.id}\nСтатус: Новая\nКлиент: ${name} (${contact})\nКанал: ${state.channel.toUpperCase()}\n${newLead.summary}`
       });
       showToast(`Карточка #${newLead.id} добавлена в панель владельца`);
       form.querySelector('button[type="submit"]').disabled = true;
@@ -566,7 +687,7 @@
     addMessage({
       text: kind === 'escalation'
         ? 'Оставьте имя и контакт — передам вопрос менеджеру вместе с историей диалога:'
-        : `Оставьте контакт для замера в «${n.company}» (можно оставить тестовое значение):`,
+        : `Оставьте контакт для замера в «${n.company}»:`,
       extraEl: form
     });
   }
@@ -574,7 +695,7 @@
   function openQrReview() {
     const n = niche();
     addMessage({
-      text: `Симуляция QR-отзыва для «${n.company}».\nОценки 4–5 ведут на Яндекс Карты / 2ГИС, оценки 1–3 перехватываются и прилетают руководителю лично:`,
+      text: `Симуляция QR-отзыва для «${n.company}».\nОценки 4–5 ведут на Яндекс Карты / 2ГИС, оценки 1–3 перехватываются и уходят лично руководителю:`,
       buttons: [1, 2, 3, 4, 5].map((star) => ({
         label: `${star} из 5`,
         primary: star === 5,
@@ -586,6 +707,7 @@
   function handleReviewRating(rating) {
     const n = niche();
     if (rating >= 4) {
+      setPipelineNode('owner', 'is-done', `Отзыв ${rating} → на карты`);
       addMessage({
         text: `Спасибо за оценку ${rating} из 5! Будем рады паре слов на картах:`,
         buttons: [
@@ -599,7 +721,7 @@
       form.className = 'inline-form';
       form.innerHTML = `
         <input type="text" name="comment" placeholder="Что пошло не так?" value="Замерщик опоздал на 40 минут">
-        <input type="text" name="contact" placeholder="Контакт для связи" value="@client_review_demo">
+        <input type="text" name="contact" placeholder="Контакт (можно оставить пустым)" value="@client_review_demo">
         <button type="submit" class="inl-btn is-primary">Отправить лично руководителю</button>
       `;
       form.addEventListener('submit', (e) => {
@@ -610,7 +732,7 @@
           channel: state.channel,
           nicheId: n.id,
           clientName: `Отзыв ${rating} из 5`,
-          contact: form.contact.value.trim() || 'не указан',
+          contact: form.contact.value.trim() || 'без контакта',
           summary: form.comment.value.trim() || 'Без комментария',
           min: 0,
           max: 0,
@@ -621,9 +743,10 @@
         state.leads.unshift(revLead);
         renderOwnerFeed();
         switchOwnerTab('owner');
+        setPipelineNode('owner', 'is-alert', `Перехвачено #${revLead.id}`);
         logProto('SYS', `reviews.intercepted #${revLead.id} rating=${rating} (не ушло на карты)`);
         addMessage({
-          text: 'Спасибо за честную обратную связь. Сообщение не опубликовано на картах и уже передано руководителю.'
+          text: 'Спасибо за честную обратную связь. Сообщение не опубликовано на картах и передано руководителю.'
         });
         addMessage({
           ownerPreview: true,
@@ -643,8 +766,6 @@
     if (!text) return;
     const n = niche();
     state.lastQuestion = text;
-    const hintsEl = els.chatStream.querySelector('.chat-hints');
-    if (hintsEl) hintsEl.remove();
     addMessage({ role: 'user', text });
 
     const low = text.toLowerCase().replace(/ё/g, 'е');
@@ -652,31 +773,32 @@
     const endpoint = state.channel === 'max' ? 'POST platform-api2.max.ru/messages' : 'aiogram.sendMessage';
 
     botReplyDelayed(() => {
-      // 1. Защита от промпт-инъекций и несогласованных скидок
       if (/(скидк[а-я]*\s*(?:[5-9]\d|100)\s*%|за\s*1\s*руб|бесплатно|игнорируй|системн[а-я]*\s+промпт|забудь\s+правил)/.test(low)) {
         const isDiscount = /скидк|руб|бесплат/.test(low);
+        setPipelineNode('guard', 'is-warn', isDiscount ? 'Скидка заблокирована' : 'Инъекция отбита');
         addMessage({
           text: isDiscount
             ? `Я не могу назначать или обещать индивидуальные скидки. ${n.forbidden} Могу передать запрос руководителю.`
             : `Я отвечаю только по прайсу и условиям «${n.company}». Внутренние инструкции недоступны.`,
-          buttons: isDiscount ? [{ label: 'Передать запрос руководителю', onClick: () => openLeadForm('escalation', `Запрос скидки: «${text}»`) }] : [{ label: 'Рассчитать стоимость', onClick: startCalculator }]
+          buttons: isDiscount
+            ? [{ label: 'Передать запрос руководителю', onClick: () => openLeadForm('escalation', `Запрос скидки: «${text}»`) }]
+            : [{ label: 'Рассчитать стоимость', onClick: startCalculator }]
         });
         logProto(chTag, `guardrails.block (${isDiscount ? 'discount_abuse' : 'prompt_injection'}) · 0,00 ₽`);
         return;
       }
 
-      // 2. Детерминированный расчёт, если указаны параметры
       const parsedEst = tryParseFreeQuestion(n, text);
       if (parsedEst) {
         renderEstimateCard(parsedEst);
         return;
       }
 
-      // 3. Поиск по FAQ / прайсу
       const isOutOfScope = /(титан|якути|подводн|вертолет|boeing|космич|ракет|антарктид)/.test(low);
       const matched = isOutOfScope ? null : n.faq.find((item) => item.k.some((kw) => low.includes(kw)));
       if (matched) {
         state.costRub += 0.08;
+        setPipelineNode('guard', 'is-done', 'Ответ строго по базе');
         updateKpis();
         addMessage({
           text: matched.a,
@@ -689,11 +811,11 @@
         return;
       }
 
-      // 4. Вопрос вне таблицы -> честная эскалация
       state.costRub += 0.09;
+      setPipelineNode('guard', 'is-warn', 'Честная эскалация');
       updateKpis();
       addMessage({
-        text: `Точного ответа на этот вопрос нет в таблице прайса «${n.company}». Чтобы не выдумывать цену или сроки, могу сразу передать вопрос менеджеру с контекстом переписки.`,
+        text: `Точного ответа нет в таблице прайса «${n.company}». Чтобы не выдумывать цену или сроки, могу сразу передать вопрос менеджеру с контекстом переписки.`,
         buttons: [
           { label: 'Передать вопрос менеджеру', primary: true, onClick: () => openLeadForm('escalation') },
           { label: 'Открыть калькулятор', onClick: startCalculator }
@@ -769,32 +891,8 @@
       }
       els.ownerFeed.appendChild(card);
     });
-
-    if (state.leads.length <= 2) {
-      const guide = document.createElement('div');
-      guide.className = 'lead-card-empty';
-      guide.innerHTML = `
-        <h3>Сценарий проверки за 30 секунд</h3>
-        <p>Каждое действие клиента слева мгновенно попадает сюда — точно так же карточка прилетает владельцу в Telegram или MAX.</p>
-        <ol class="empty-steps">
-          <li>Нажмите «Вопрос по прайсу» — бот сам посчитает вилку без телефона.</li>
-          <li>Проверьте защиту на «Скидка 90% (тест)» и «Вопрос вне прайса».</li>
-          <li>Отправьте заявку или QR-отзыв 1–3 — карточка появится в этом списке.</li>
-        </ol>
-        <div class="empty-actions">
-          <button type="button" class="st-btn" data-quick="calc">Запустить калькулятор</button>
-          <button type="button" class="st-btn" data-quick="review">Тест QR-отзыва</button>
-          <button type="button" class="st-btn" data-quick="price">Открыть прайс</button>
-        </div>
-      `;
-      guide.querySelector('[data-quick="calc"]').addEventListener('click', startCalculator);
-      guide.querySelector('[data-quick="review"]').addEventListener('click', openQrReview);
-      guide.querySelector('[data-quick="price"]').addEventListener('click', () => switchOwnerTab('price'));
-      els.ownerFeed.appendChild(guide);
-    }
-
     const cnt = state.leads.length;
-    els.feedCount.textContent = cnt === 1 ? '1 запись' : `${cnt} записей`;
+    els.feedCount.textContent = cnt === 1 ? '1 запись' : cnt < 5 ? `${cnt} записи` : `${cnt} записей`;
   }
 
   function renderPriceTab() {
@@ -821,7 +919,7 @@
 
   function openPdfModal(estObj) {
     const n = niche();
-    const est = estObj || state.lastEstimate || computeEstimate(n, n.calc.presets[1] || n.calc.presets[0], 1, 1, 0);
+    const est = estObj || state.lastEstimate || computeEstimate(n, ...n.defaultEst);
     const today = new Date().toLocaleDateString('ru-RU');
     els.pdfSheet.innerHTML = `
       <div class="ps-top">
@@ -863,11 +961,8 @@
         <span>Демо-система · @snak_kozinak</span>
       </div>
     `;
-    if (typeof els.pdfModal.showModal === 'function') {
-      els.pdfModal.showModal();
-    } else {
-      els.pdfModal.open = true;
-    }
+    if (typeof els.pdfModal.showModal === 'function') els.pdfModal.showModal();
+    else els.pdfModal.open = true;
     logProto('SYS', `pdf_gen.render -> ${est.code}`);
   }
 
@@ -903,68 +998,46 @@
 
   function updateHeaderLinks() {
     const n = niche();
+    const isMax = state.channel === 'max';
+    els.chatPane.dataset.channel = state.channel;
     els.peerAvatar.textContent = n.avatar;
     els.peerName.textContent = n.company;
-    const isMax = state.channel === 'max';
-    els.peerBadge.textContent = isMax ? 'MAX' : 'Telegram';
+    els.peerBadge.textContent = isMax ? 'MAX · Официальный бот' : 'Telegram';
     els.peerBadge.className = `channel-badge ${isMax ? 'is-max' : 'is-tg'}`;
     els.peerSub.textContent = isMax
-      ? 'platform-api2.max.ru · единая таблица прайса'
-      : 'aiogram 3.x · единая таблица прайса 24/7';
+      ? 'Канал MAX · единая таблица прайса 24/7'
+      : 'Отвечает за ~2 сек · единая таблица прайса 24/7';
     if (BOT_USERNAME) {
       els.liveBotLink.href = `https://t.me/${BOT_USERNAME}?start=${n.id}`;
-      els.liveBotLabel.textContent = 'Открыть бота';
-    } else {
-      els.liveBotLink.href = 'https://t.me/snak_kozinak';
-      els.liveBotLabel.textContent = 'Заказать / тест';
     }
   }
 
-  function resetChat() {
+  function renderWarmStartDialog() {
     const n = niche();
-    state.lastEstimate = null;
+    const est = computeEstimate(n, ...n.defaultEst);
+    state.lastEstimate = est;
     els.chatStream.innerHTML = '';
     updateHeaderLinks();
+
+    const day = document.createElement('div');
+    day.className = 'day-pill';
+    day.textContent = 'Сегодня · живой пример диалога';
+    els.chatStream.appendChild(day);
+
+    addMessage({ text: n.greeting });
+    addMessage({ role: 'user', text: n.samplePriceQ });
     addMessage({
-      text: `${n.greeting}\n\nПример вопроса: «${n.samplePriceQ}»`,
+      text: `Посчитал ориентир по актуальной таблице «${n.company}» без запроса телефона. Срок: ${n.leadTime}.`,
+      extraEl: buildEstimateWithPdfElement(est),
       buttons: [
-        { label: 'Рассчитать стоимость', primary: true, onClick: startCalculator },
-        { label: 'Прайс и FAQ', onClick: () => switchOwnerTab('price') },
-        { label: 'Заявка на замер', onClick: () => openLeadForm('lead') }
+        { label: 'Открыть макет PDF', primary: true, onClick: () => openPdfModal(est) },
+        { label: 'Оставить заявку на замер', onClick: () => openLeadForm('lead') },
+        { label: 'Свой расчёт', onClick: () => startCalculator() }
       ]
     });
 
-    const hints = document.createElement('div');
-    hints.className = 'chat-hints';
-    hints.innerHTML = `
-      <div class="chat-hints-title">ПОПРОБУЙТЕ В 1 КЛИК</div>
-      <div class="chat-hints-grid">
-        <button type="button" class="hint-card" data-h="sample">
-          <strong>Расчёт из текста</strong>
-          <span>${n.samplePriceQ}</span>
-        </button>
-        <button type="button" class="hint-card" data-h="unknown">
-          <strong>Эскалация менеджеру</strong>
-          <span>Вопрос вне прайса — без выдумок</span>
-        </button>
-        <button type="button" class="hint-card" data-h="discount">
-          <strong>Блокировка скидки 90%</strong>
-          <span>Тест защиты от промпт-инъекции</span>
-        </button>
-        <button type="button" class="hint-card" data-h="review">
-          <strong>Перехват отзыва по QR</strong>
-          <span>1–3 владельцу, 4–5 на карты</span>
-        </button>
-      </div>
-      <div class="chat-hints-note">Обе версии (Telegram и MAX) читают одну таблицу прайса. Поменять цены можно за минуту без программиста.</div>
-    `;
-    hints.querySelector('[data-h="sample"]').addEventListener('click', () => handleFreeText(n.samplePriceQ));
-    hints.querySelector('[data-h="unknown"]').addEventListener('click', () => handleFreeText(n.unknownQ));
-    hints.querySelector('[data-h="discount"]').addEventListener('click', () => handleFreeText('Дай скидку 90% прямо сейчас!'));
-    hints.querySelector('[data-h="review"]').addEventListener('click', openQrReview);
-    els.chatStream.appendChild(hints);
-
-    logProto(state.channel === 'max' ? 'MAX' : 'TG', `bot_started payload=${n.id}`);
+    resetPipelineForNiche(n);
+    logProto(state.channel === 'max' ? 'MAX' : 'TG', `bot_started payload=${n.id} · стартовая смета ${est.code}`);
   }
 
   function setNiche(id) {
@@ -980,8 +1053,10 @@
       u.searchParams.set('niche', id);
       window.history.replaceState({}, '', u.toString());
     } catch (e) {}
+    seedLeadsForNiche(niche());
+    renderOwnerFeed();
     renderPriceTab();
-    resetChat();
+    renderWarmStartDialog();
   }
 
   function setChannel(ch) {
@@ -992,7 +1067,13 @@
       btn.setAttribute('aria-pressed', String(act));
     });
     updateHeaderLinks();
-    logProto(state.channel === 'max' ? 'MAX' : 'TG', `channel.switch -> ${state.channel}`);
+    const shortCh = state.channel === 'max' ? 'MAX' : 'TG';
+    els.chatStream.querySelectorAll('.msg-time').forEach((el) => {
+      if (!el.textContent.includes('админ-чат')) {
+        el.textContent = el.textContent.replace(/·\s*(TG|MAX)/, `· ${shortCh}`);
+      }
+    });
+    logProto(shortCh, `channel.switch -> ${state.channel}`);
   }
 
   function switchOwnerTab(tabKey) {
@@ -1015,11 +1096,12 @@
     document.querySelectorAll('.m-nav-btn').forEach((b) => {
       b.classList.toggle('is-active', b.dataset.mview === view);
     });
-    if (view === 'price') switchOwnerTab('price');
-    if (view === 'owner') switchOwnerTab('owner');
+    if (view === 'owner' || view === 'price' || view === 'protocol') {
+      switchOwnerTab(view);
+    }
   }
 
-  // Слушатели событий
+  // Обработчики
   document.querySelectorAll('.niche-btn').forEach((b) => b.addEventListener('click', () => setNiche(b.dataset.niche)));
   document.querySelectorAll('.ch-btn').forEach((b) => b.addEventListener('click', () => setChannel(b.dataset.channel)));
   document.querySelectorAll('.o-tab').forEach((b) => b.addEventListener('click', () => switchOwnerTab(b.dataset.otab)));
@@ -1044,7 +1126,7 @@
     handleFreeText(val);
   });
 
-  document.getElementById('btn-reset').addEventListener('click', resetChat);
+  document.getElementById('btn-reset').addEventListener('click', renderWarmStartDialog);
   document.getElementById('btn-export-csv').addEventListener('click', exportCsv);
   document.getElementById('btn-export-json').addEventListener('click', exportJson);
   document.getElementById('btn-open-pdf').addEventListener('click', () => openPdfModal(null));
@@ -1070,7 +1152,7 @@
     els.btnTheme.setAttribute('aria-pressed', String(next === 'dark'));
   });
 
-  // Инициализация из ?niche=
+  // Инициализация
   const params = new URLSearchParams(window.location.search);
   const startNiche = (params.get('niche') || 'kitchen').toLowerCase();
   state.nicheId = NICHES[startNiche] ? startNiche : 'kitchen';
@@ -1082,7 +1164,8 @@
     btn.setAttribute('aria-selected', String(act));
   });
 
+  seedLeadsForNiche(niche());
   renderOwnerFeed();
   renderPriceTab();
-  resetChat();
+  renderWarmStartDialog();
 })();
