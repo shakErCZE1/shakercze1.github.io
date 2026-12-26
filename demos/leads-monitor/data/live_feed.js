@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-26 18:27",
+    "exported_at": "2026-12-26 20:57",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 184,
+    "total_external_leads": 185,
     "total_hh_vacancies": 278,
-    "total_processed": 677,
+    "total_processed": 678,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 20,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 127,
+      "tg": 128,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 1,
       "tg": 60
     },
-    "latest_event_at": "2026-12-26 18:17",
+    "latest_event_at": "2026-12-26 20:40",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7465",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "#ищу #техспец #разработчик #тильда #геткурс Ищем технических специалистов и разработчиков на постоян...",
+      "summary": "#ищу #техспец #разработчик #тильда #геткурс Ищем технических специалистов и разработчиков на постоянные проектные задачи Работаем с онлайн-школами, агентствами и продюсерами. Есть постоянный поток заказов по разным техническим на…",
+      "budget_num": 0,
+      "budget_label": "за отдельные задачи или проекты • С",
+      "url": "https://t.me/program_job/7465",
+      "published_label": "2026-12-26 20:40",
+      "sort_ts": "2026-12-26 20:40",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "hh:141109371",
       "source_group": "hh",
@@ -1517,23 +1534,6 @@ window.LIVE_FEED_FALLBACK = {
       "budget_num": 0,
       "budget_label": "По договорённости",
       "url": "https://t.me/program_job/7356",
-      "published_label": "2026-12-19 09:26",
-      "sort_ts": "2026-12-19 09:26",
-      "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7358",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "#ищу #разработка #сайт #вебразработка #фриланс 🔥 Ищем веб-разработчика для создания сайта кофейни. 💰...",
-      "summary": "#ищу #разработка #сайт #вебразработка #фриланс 🔥 Ищем веб-разработчика для создания сайта кофейни. 💰 Бюджет: 400 000 ₽. 💸 Оплата: в криптовалюте или рублями на банковскую карту. Необходимо разработать современный, стильный и функ…",
-      "budget_num": 400000,
-      "budget_label": "400 000 ₽",
-      "url": "https://t.me/program_job/7358",
       "published_label": "2026-12-19 09:26",
       "sort_ts": "2026-12-19 09:26",
       "category": "TG @program_job",
