@@ -52,13 +52,15 @@ class Settings:
 
     # MAX Bot API
     max_bot_token: str = ""
-    max_api_base_url: str = "https://platform-api2.max.ru"
+    max_bot_username: str = ""
+    max_api_base_url: str = "https://platform-api.max.ru"
     max_webhook_url: str = ""
     max_webhook_secret: str = ""
     max_ca_bundle: str = ""
 
     # Администраторы
     admin_telegram_id: int = 0
+    admin_max_user_id: int = 0
     admin_max_chat_id: int = 0
 
     # Провайдер нейросети
@@ -89,8 +91,10 @@ class Settings:
         """Проверяет, является ли пользователь администратором канала."""
         if channel == "telegram" and self.admin_telegram_id:
             return int(external_user_id) == int(self.admin_telegram_id)
-        if channel == "max" and self.admin_max_chat_id:
-            return int(external_user_id) == int(self.admin_max_chat_id)
+        if channel == "max":
+            expected = self.admin_max_user_id or self.admin_max_chat_id
+            if expected:
+                return int(external_user_id) == int(expected)
         return False
 
 
@@ -105,7 +109,7 @@ def load_settings(env_path: Path | None = None) -> Settings:
     if not db_path.is_absolute():
         db_path = BOT_ROOT / db_path
 
-    max_base = (os.getenv("MAX_API_BASE_URL") or "https://platform-api2.max.ru").strip().rstrip("/")
+    max_base = (os.getenv("MAX_API_BASE_URL") or "https://platform-api.max.ru").strip().rstrip("/")
     proxy_base = (os.getenv("PROXYAPI_BASE_URL") or "https://api.proxyapi.ru").strip().rstrip("/")
 
     return Settings(
@@ -114,11 +118,13 @@ def load_settings(env_path: Path | None = None) -> Settings:
         tg_webhook_secret=(os.getenv("TG_WEBHOOK_SECRET") or "").strip(),
         bot_username=(os.getenv("BOT_USERNAME") or "").strip().lstrip("@"),
         max_bot_token=(os.getenv("MAX_BOT_TOKEN") or "").strip(),
+        max_bot_username=(os.getenv("MAX_BOT_USERNAME") or "").strip().lstrip("@"),
         max_api_base_url=max_base,
         max_webhook_url=(os.getenv("MAX_WEBHOOK_URL") or "").strip(),
         max_webhook_secret=(os.getenv("MAX_WEBHOOK_SECRET") or "").strip(),
         max_ca_bundle=(os.getenv("MAX_CA_BUNDLE") or "").strip(),
         admin_telegram_id=_parse_int(os.getenv("ADMIN_TELEGRAM_ID"), 0),
+        admin_max_user_id=_parse_int(os.getenv("ADMIN_MAX_USER_ID"), 0),
         admin_max_chat_id=_parse_int(os.getenv("ADMIN_MAX_CHAT_ID"), 0),
         llm_provider=(os.getenv("LLM_PROVIDER") or "proxyapi").strip().lower(),
         proxyapi_key=(os.getenv("PROXYAPI_KEY") or "").strip(),

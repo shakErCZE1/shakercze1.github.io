@@ -1,16 +1,18 @@
 # ИИ-бот заявок и ответов по прайсу 24/7 (Telegram + MAX)
 
-Живой демо-бот в Telegram: **[@SibPriceDemoBot](https://t.me/SibPriceDemoBot)**
+Живые демо-боты:
+- Telegram: **[@SibPriceDemoBot](https://t.me/SibPriceDemoBot)**
+- MAX: **[se1000020335_bot](https://max.ru/se1000020335_bot?start=kitchen)**
 
 Готовые deep-ссылки по 4 нишам:
-- Кухни и шкафы: `https://t.me/SibPriceDemoBot?start=kitchen`
-- Ремонт и потолки: `https://t.me/SibPriceDemoBot?start=remont`
-- Окна и балконы: `https://t.me/SibPriceDemoBot?start=okna`
-- Автосервис / детейлинг: `https://t.me/SibPriceDemoBot?start=auto`
-- QR-перехват отзывов: `https://t.me/SibPriceDemoBot?start=review_kitchen`
+- Кухни и шкафы: `https://t.me/SibPriceDemoBot?start=kitchen` · `https://max.ru/se1000020335_bot?start=kitchen`
+- Ремонт и потолки: `https://t.me/SibPriceDemoBot?start=remont` · `https://max.ru/se1000020335_bot?start=remont`
+- Окна и балконы: `https://t.me/SibPriceDemoBot?start=okna` · `https://max.ru/se1000020335_bot?start=okna`
+- Автосервис / детейлинг: `https://t.me/SibPriceDemoBot?start=auto` · `https://max.ru/se1000020335_bot?start=auto`
+- QR-перехват отзывов: `https://t.me/SibPriceDemoBot?start=review_kitchen` · `https://max.ru/se1000020335_bot?start=review_kitchen`
 
 Готовый шаблон продающего бота для малого бизнеса: кухни, ремонт и потолки, окна, автосервис / детейлинг.
-Вся логика, прайс, калькулятор, PDF-смета, перехват плохих отзывов по QR и SQLite-журнал работают в одном ядре для **Telegram** (`aiogram 3.x`) и **MAX** (`platform-api2.max.ru`).
+Вся логика, прайс, калькулятор, PDF-смета, перехват плохих отзывов по QR и SQLite-журнал работают в одном ядре для **Telegram** (`aiogram 3.x`) и **MAX** (`platform-api.max.ru`).
 
 ## Структура
 
@@ -58,7 +60,7 @@ $env:RUN_LIVE_LLM="1"
 
 - [docs/CLIENT_SETUP.md](docs/CLIENT_SETUP.md) — перенастройка под нового клиента за 15–20 минут.
 - [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md) — сценарий показа владельцу бизнеса за 30 секунд.
-- [docs/max_api_spec.md](docs/max_api_spec.md) — актуальная спецификация MAX Bot API (`platform-api2.max.ru`).
+- [docs/max_api_spec.md](docs/max_api_spec.md) — актуальная спецификация MAX Bot API (`platform-api.max.ru` по умолчанию + `platform-api2.max.ru`).
 - [docs/design_notes.md](docs/design_notes.md) — заметка по визуальному разбору зарубежных референсов.
 
 Контакт разработчика: `@snak_kozinak`.

@@ -65,8 +65,9 @@ async def _deliver_response(
                 )
             continue
 
-        # Обновляем карточку статуса на месте при нажатии кнопок на карточке заявки
-        if idx == 0 and edit_message is not None and "СТАТУС:" in msg.text.upper():
+        # Обновляем карточку статуса или шаг калькулятора на месте при нажатии inline-кнопок
+        msg_upper = msg.text.upper()
+        if idx == 0 and edit_message is not None and ("СТАТУС:" in msg_upper or "ШАГ " in msg_upper):
             try:
                 await edit_message.edit_text(text=msg.text, reply_markup=reply_markup)
                 continue
@@ -160,7 +161,7 @@ def create_telegram_router(engine: BotEngine, settings: Settings) -> Router:
         )
         res = await engine.handle(event)
         await callback.answer(res.callback_toast or None)
-        edit_msg = callback.message if data.startswith("lead_st:") else None
+        edit_msg = callback.message if data.startswith(("lead_st:", "calc_u:", "calc_1:", "calc_2:")) else None
         await _deliver_response(
             bot,
             callback.message.chat.id,

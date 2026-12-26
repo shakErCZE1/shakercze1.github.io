@@ -1,4 +1,4 @@
-"""Адаптер MAX Bot API (строго по docs/max_api_spec.md, platform-api2.max.ru)."""
+"""Адаптер MAX Bot API (строго по docs/max_api_spec.md, platform-api.max.ru)."""
 
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ class MaxApiClient:
     def __init__(
         self,
         token: str,
-        base_url: str = "https://platform-api2.max.ru",
+        base_url: str = "https://platform-api.max.ru",
         ca_bundle: str = "",
         timeout: float = 35.0,
         transport: httpx.AsyncBaseTransport | None = None,
@@ -36,6 +36,30 @@ class MaxApiClient:
         if self.ca_bundle:
             verify = self.ca_bundle
         self._verify = verify
+        self._client: httpx.AsyncClient | None = None
+
+    def _get_client(self) -> httpx.AsyncClient:
+        """Возвращает общий keep-alive HTTP-клиент без пересоздания TLS на каждый запрос."""
+        if self._client is None or self._client.is_closed:
+            kwargs: dict[str, Any] = {
+                "timeout": self.timeout,
+                "verify": self._verify,
+                "transport": self._transport,
+            }
+            if self._transport is None:
+                kwargs["limits"] = httpx.Limits(
+                    max_keepalive_connections=10,
+                    max_connections=20,
+                    keepalive_expiry=60.0,
+                )
+            self._client = httpx.AsyncClient(**kwargs)
+        return self._client
+
+    async def aclose(self) -> None:
+        """Аккуратно закрывает общий HTTP-клиент при завершении работы."""
+        if self._client is not None and not self._client.is_closed:
+            await self._client.aclose()
+        self._client = None
 
     def _headers(self, json_body: bool = True) -> dict[str, str]:
         # По официальной документации MAX: токен передаётся в Authorization БЕЗ слова "Bearer"
@@ -52,18 +76,14 @@ class MaxApiClient:
         json_data: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         url = f"{self.base_url}{path}"
-        async with httpx.AsyncClient(
-            timeout=self.timeout,
-            verify=self._verify,
-            transport=self._transport,
-        ) as client:
-            resp = await client.request(
-                method,
-                url,
-                headers=self._headers(json_body=json_data is not None),
-                params=params,
-                json=json_data,
-            )
+        client = self._get_client()
+        resp = await client.request(
+            method,
+            url,
+            headers=self._headers(json_body=json_data is not None),
+            params=params,
+            json=json_data,
+        )
         if resp.status_code >= 400:
             raise MaxApiError(f"MAX API {method} {path} -> HTTP {resp.status_code}: {resp.text[:240]}")
         if not resp.text.strip():
@@ -125,6 +145,9 @@ class MaxApiClient:
             body["notification"] = notification[:200]
         if message is not None:
             body["message"] = message
+        # Сервер MAX отклоняет пустое тело POST /answers ошибкой HTTP 400 (proto.payload)
+        if not body:
+            body["notification"] = "Готово"
         return await self._request(
             "POST",
             "/answers",
@@ -148,16 +171,12 @@ class MaxApiClient:
         if not upload_url:
             raise MaxApiError("MAX API /uploads не вернул URL загрузки файла.")
 
-        async with httpx.AsyncClient(
-            timeout=self.timeout,
-            verify=self._verify,
-            transport=self._transport,
-        ) as client:
-            resp = await client.post(
-                upload_url,
-                headers=self._headers(json_body=False),
-                files={"data": (filename, content, "application/pdf")},
-            )
+        client = self._get_client()
+        resp = await client.post(
+            upload_url,
+            headers=self._headers(json_body=False),
+            files={"data": (filename, content, "application/pdf")},
+        )
         if resp.status_code >= 400:
             raise MaxApiError(f"MAX upload HTTP {resp.status_code}: {resp.text[:240]}")
 

@@ -187,3 +187,27 @@ def test_cli_simulator_clean_eof_exit():
     assert proc.returncode == 0
     assert "Traceback" not in proc.stderr
     assert "EOFError" not in proc.stderr
+
+
+@pytest.mark.asyncio
+async def test_telegram_deliver_edits_calc_step_with_fallback():
+    fake_bot = AsyncMock()
+    fake_msg = AsyncMock()
+    resp = EngineResponse(
+        messages=[
+            OutgoingMessage(
+                text="Выбрано: 3 пог. м\n\nШаг 2 из 4. Выберите форму кухни",
+                buttons=[[InlineButton(text="Угловая", callback_data="calc_1:corner")]],
+            )
+        ]
+    )
+
+    await _deliver_response(fake_bot, 777, resp, edit_message=fake_msg)
+    fake_msg.edit_text.assert_awaited_once()
+    fake_bot.send_message.assert_not_awaited()
+
+    # Fallback на send_message, если Telegram не разрешил редактирование
+    fake_msg.edit_text.reset_mock()
+    fake_msg.edit_text.side_effect = RuntimeError("message can't be edited")
+    await _deliver_response(fake_bot, 777, resp, edit_message=fake_msg)
+    fake_bot.send_message.assert_awaited_once()

@@ -4,9 +4,9 @@
 
 ## 1. Базовый URL и TLS
 
-- **Актуальный базовый URL:** `https://platform-api2.max.ru`
-- Устаревшие домены `platform-api.max.ru` и `botapi.max.ru` не использовать.
-- **Сертификаты TLS:** инфраструктура использует корневой сертификат Минцифры РФ (`Russian Trusted Root CA`). В адаптере предусмотрен необязательный параметр `MAX_CA_BUNDLE` (путь к PEM-связке), чтобы на Linux/VPS можно было передать корневой сертификат без отключения проверки TLS.
+- **Базовый URL по умолчанию:** `https://platform-api.max.ru` — проверен на живом боте (`se1000020335_bot`), работает из коробки со строгой проверкой TLS (`HTTP 200` на `/me`, `/updates`, `/messages`, `/uploads`, `/answers`, `/actions`).
+- **Альтернативный контур:** `https://platform-api2.max.ru` — требует установки корневого сертификата Минцифры РФ (`Russian Trusted Root CA`). В адаптере для этого предусмотрен параметр `MAX_CA_BUNDLE` (путь к PEM-связке), без отключения проверки TLS.
+- Устаревший домен `botapi.max.ru` не использовать.
 
 ## 2. Авторизация и лимиты
 
@@ -29,7 +29,7 @@
 | `POST /subscriptions` | Регистрация Webhook (продакшен) | HTTPS порт 443; тело: `{"url": "...", "update_types": [...], "secret": "..."}` |
 | `DELETE /subscriptions?url=...` | Удаление Webhook | Снятие подписки |
 | `POST /messages?user_id=...` или `?chat_id=...` | Отправка сообщения | JSON: `text`, `format` (`"markdown"` \| `"html"`), `attachments` (`inline_keyboard`, `file`) |
-| `POST /answers?callback_id=...` | Ответ на callback-кнопку | JSON: `message` (обновление текста/клавиатуры) и/или `notification` (краткий тост) |
+| `POST /answers?callback_id=...` | Ответ на callback-кнопку | JSON: `message` (обновление текста/клавиатуры на месте) и/или `notification` (краткий тост). **Важно:** пустое тело `{}` сервер отклоняет с `HTTP 400 proto.payload` (`'message' or 'notification' required`), поэтому адаптер всегда передаёт `message` или непустой `notification` |
 | `POST /uploads?type=file` | Получение URL загрузки файла | Возвращает `url` (и опционально `token`). Далее бинарные данные грузятся `POST <url>` (`multipart/form-data`, поле `data`), после чего полученный `token` передаётся в `POST /messages` |
 | `POST /chats/{chatId}/actions` | Индикатор действия | Тело `{"action": "typing_on"}` (другие значения: `sending_photo`, `sending_video`, `sending_audio`, `sending_file`) |
 
@@ -110,6 +110,8 @@
 }
 ```
 *(В разных версиях payload `callback_id` и `chat_id` могут встречаться как внутри `callback`/`message.recipient`, так и на верхнем уровне — парсер адаптера поддерживает оба варианта безопасно.)*
+
+> **Особенность личных диалогов MAX:** `user_id` пользователя и `chat_id` его личного диалога с ботом — это **два разных числа**. Поэтому в `.env` разделены `ADMIN_MAX_USER_ID` (проверка прав на `/admin` и `/reload`) и `ADMIN_MAX_CHAT_ID` (адрес доставки карточек заявок и отзывов).
 
 ## 6. Проверка подлинности Webhook
 

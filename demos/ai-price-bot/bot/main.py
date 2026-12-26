@@ -43,6 +43,7 @@ async def main() -> None:
     engine, db, _ = await build_runtime(settings)
 
     tasks: list[asyncio.Task] = []
+    max_client: MaxApiClient | None = None
     try:
         if settings.tg_bot_token:
             tasks.append(asyncio.create_task(run_telegram_polling(settings, engine), name="telegram"))
@@ -59,6 +60,7 @@ async def main() -> None:
                 client=max_client,
                 engine=engine,
                 admin_chat_id=settings.admin_max_chat_id,
+                admin_user_id=settings.admin_max_user_id,
             )
             tasks.append(asyncio.create_task(run_max_polling(max_adapter), name="max"))
         else:
@@ -75,6 +77,8 @@ async def main() -> None:
     finally:
         for t in tasks:
             t.cancel()
+        if max_client is not None:
+            await max_client.aclose()
         await db.close()
 
 

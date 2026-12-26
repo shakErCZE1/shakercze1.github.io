@@ -131,18 +131,38 @@ def parse_max_update(update: dict[str, Any]) -> tuple[IncomingEvent | None, str]
 class MaxAdapter:
     """Связывает MaxApiClient с единым BotEngine."""
 
-    def __init__(self, client: MaxApiClient, engine: BotEngine, admin_chat_id: int = 0) -> None:
+    def __init__(
+        self,
+        client: MaxApiClient,
+        engine: BotEngine,
+        admin_chat_id: int = 0,
+        admin_user_id: int = 0,
+    ) -> None:
         self.client = client
         self.engine = engine
         self.admin_chat_id = int(admin_chat_id or 0)
+        self.admin_user_id = int(admin_user_id or 0)
 
-    async def _send_outgoing(self, chat_id: int, msg: OutgoingMessage) -> None:
+    def _build_message_payload(self, msg: OutgoingMessage) -> dict[str, Any]:
+        """Собирает payload сообщения (text + inline_keyboard) для POST /answers."""
+        return {
+            "text": msg.text,
+            "attachments": build_max_inline_keyboard(msg.buttons, ask_contact=msg.ask_contact),
+        }
+
+    async def _send_outgoing(
+        self,
+        chat_id: int | None,
+        msg: OutgoingMessage,
+        user_id: int | None = None,
+    ) -> None:
         attachments = build_max_inline_keyboard(msg.buttons, ask_contact=msg.ask_contact)
         if msg.document is not None:
             token = await self.client.upload_file(msg.document.filename, msg.document.content)
             attachments.insert(0, {"type": "file", "payload": {"token": token}})
         await self.client.send_message(
             text=msg.text,
+            user_id=user_id,
             chat_id=chat_id,
             attachments=attachments or None,
         )
@@ -153,29 +173,67 @@ class MaxAdapter:
         if event is None:
             return False
 
-        try:
-            await self.client.send_action(event.chat_id, "typing_on")
-        except Exception:
-            pass
+        action = ""
+        if event.callback_data == "calc:pdf":
+            action = "sending_file"
+        elif not callback_id and event.text and not event.text.startswith("/"):
+            action = "typing_on"
+        if action:
+            try:
+                await self.client.send_action(event.chat_id, action)
+            except Exception:
+                pass
 
         response = await self.engine.handle(event)
+        sent_via_answer = False
 
         if callback_id:
-            try:
-                await self.client.answer_callback(
-                    callback_id=callback_id,
-                    notification=response.callback_toast or "",
-                )
-            except Exception as exc:
-                logger.warning("Ошибка POST /answers для %s: %s", callback_id, exc)
+            can_edit_in_place = (
+                len(response.messages) == 1
+                and response.messages[0].document is None
+                and not response.messages[0].ask_contact
+            )
+            if can_edit_in_place:
+                try:
+                    await self.client.answer_callback(
+                        callback_id=callback_id,
+                        notification=response.callback_toast or "",
+                        message=self._build_message_payload(response.messages[0]),
+                    )
+                    sent_via_answer = True
+                except Exception as exc:
+                    logger.warning(
+                        "Ошибка редактирования через POST /answers для %s, делаем fallback: %s",
+                        callback_id,
+                        exc,
+                    )
+                    try:
+                        await self.client.answer_callback(
+                            callback_id=callback_id,
+                            notification=response.callback_toast or "Готово",
+                        )
+                    except Exception as fallback_exc:
+                        logger.warning("Ошибка fallback POST /answers для %s: %s", callback_id, fallback_exc)
+            else:
+                try:
+                    await self.client.answer_callback(
+                        callback_id=callback_id,
+                        notification=response.callback_toast or "Готово",
+                    )
+                except Exception as exc:
+                    logger.warning("Ошибка POST /answers для %s: %s", callback_id, exc)
 
-        for msg in response.messages:
-            await self._send_outgoing(event.chat_id, msg)
+        if not sent_via_answer:
+            for msg in response.messages:
+                await self._send_outgoing(event.chat_id, msg)
 
-        if self.admin_chat_id:
+        if self.admin_chat_id or self.admin_user_id:
             for alert in response.admin_alerts:
                 try:
-                    await self._send_outgoing(self.admin_chat_id, alert)
+                    if self.admin_chat_id:
+                        await self._send_outgoing(self.admin_chat_id, alert)
+                    else:
+                        await self._send_outgoing(None, alert, user_id=self.admin_user_id)
                 except Exception as exc:
                     logger.warning("Не удалось отправить сигнал владельцу в MAX: %s", exc)
         return True

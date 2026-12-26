@@ -291,14 +291,21 @@ class BotEngine:
         )
 
     def _build_demo_links(self) -> EngineResponse:
-        uname = self.settings.bot_username or "<BOT_USERNAME>"
-        lines = ["Готовые персональные ссылки для показа клиентам:"]
+        tg_uname = self.settings.bot_username or "<BOT_USERNAME>"
+        max_uname = self.settings.max_bot_username or "<MAX_BOT_USERNAME>"
+        lines = ["Готовые персональные ссылки для показа клиентам:", "", "Telegram:"]
         for niche in self.registry.all():
-            lines.append(f"• {niche.title}: https://t.me/{uname}?start={niche.niche_id}")
+            lines.append(f"• {niche.title}: https://t.me/{tg_uname}?start={niche.niche_id}")
+        lines.append("")
+        lines.append("MAX:")
+        for niche in self.registry.all():
+            lines.append(f"• {niche.title}: https://max.ru/{max_uname}?start={niche.niche_id}")
         lines.append("")
         lines.append("QR-перехват плохих отзывов:")
         for niche in self.registry.all():
-            lines.append(f"• Отзыв ({niche.company_name}): https://t.me/{uname}?start=review_{niche.niche_id}")
+            lines.append(f"• Отзыв ({niche.company_name}):")
+            lines.append(f"  Telegram: https://t.me/{tg_uname}?start=review_{niche.niche_id}")
+            lines.append(f"  MAX: https://max.ru/{max_uname}?start=review_{niche.niche_id}")
         return EngineResponse(messages=[OutgoingMessage(text="\n".join(lines))])
 
     async def _build_admin_dashboard(self) -> EngineResponse:
@@ -357,7 +364,32 @@ class BotEngine:
             ]
         )
 
-    def _calc_step_message(self, niche: NicheConfig, step_num: int) -> OutgoingMessage:
+    def _format_calc_selection(self, niche: NicheConfig, params: dict[str, Any] | None) -> str:
+        """Формирует компактную строку уже выбранных параметров калькулятора."""
+        if not params:
+            return ""
+        c = niche.calc
+        parts: list[str] = []
+        if "unit" in params:
+            try:
+                u = float(params["unit"])
+                u_str = str(int(u)) if u.is_integer() else str(round(u, 2)).replace(".", ",")
+                parts.append(f"{u_str} {c.unit_short}")
+            except (TypeError, ValueError):
+                pass
+        for key_name, options in ((c.step1_key, c.step1_options), (c.step2_key, c.step2_options)):
+            chosen = params.get(key_name)
+            if chosen:
+                label = next((o.label for o in options if o.key == chosen), str(chosen))
+                parts.append(label)
+        return f"Выбрано: {' · '.join(parts)}" if parts else ""
+
+    def _calc_step_message(
+        self,
+        niche: NicheConfig,
+        step_num: int,
+        params: dict[str, Any] | None = None,
+    ) -> OutgoingMessage:
         c = niche.calc
         if step_num == 1:
             title, opts, prefix = f"Шаг 2 из 4. {c.step1_title}", c.step1_options, "calc_1"
@@ -366,9 +398,11 @@ class BotEngine:
         else:
             title, opts, prefix = f"Шаг 4 из 4. {c.step3_title}", c.step3_options, "calc_3"
 
+        selected = self._format_calc_selection(niche, params)
+        text = f"{selected}\n\n{title}" if selected else title
         rows = [[InlineButton(text=o.label, callback_data=f"{prefix}:{o.key}")] for o in opts]
         rows.append([InlineButton(text="В меню", callback_data="menu:home")])
-        return OutgoingMessage(text=title, buttons=rows)
+        return OutgoingMessage(text=text, buttons=rows)
 
     def _estimate_response(self, niche: NicheConfig, est: EstimateResult) -> EngineResponse:
         buttons = [
@@ -446,17 +480,17 @@ class BotEngine:
                 val = niche.calc.unit_default
             session.calc_params = {"unit": val}
             session.mode = "calc_step1"
-            return EngineResponse(messages=[self._calc_step_message(niche, 1)])
+            return EngineResponse(messages=[self._calc_step_message(niche, 1, session.calc_params)])
 
         if data.startswith("calc_1:"):
             session.calc_params[niche.calc.step1_key] = data.split(":", 1)[1]
             session.mode = "calc_step2"
-            return EngineResponse(messages=[self._calc_step_message(niche, 2)])
+            return EngineResponse(messages=[self._calc_step_message(niche, 2, session.calc_params)])
 
         if data.startswith("calc_2:"):
             session.calc_params[niche.calc.step2_key] = data.split(":", 1)[1]
             session.mode = "calc_step3"
-            return EngineResponse(messages=[self._calc_step_message(niche, 3)])
+            return EngineResponse(messages=[self._calc_step_message(niche, 3, session.calc_params)])
 
         if data.startswith("calc_3:"):
             session.calc_params[niche.calc.step3_key] = data.split(":", 1)[1]
@@ -698,7 +732,7 @@ class BotEngine:
             unit_val = float(m.group(0).replace(",", "."))
             session.calc_params = {"unit": max(niche.calc.unit_min, min(niche.calc.unit_max, unit_val))}
             session.mode = "calc_step1"
-            return EngineResponse(messages=[self._calc_step_message(niche, 1)])
+            return EngineResponse(messages=[self._calc_step_message(niche, 1, session.calc_params)])
 
         if session.mode == "lead_name":
             session.draft_name = text[:80]

@@ -3,6 +3,7 @@
   'use strict';
 
   const BOT_USERNAME = 'SibPriceDemoBot';
+  const MAX_BOT_USERNAME = 'se1000020335_bot';
 
   const STATUS_LABELS = {
     new: 'Новая',
@@ -305,6 +306,7 @@
     protoLog: document.getElementById('proto-log'),
     protoCount: document.getElementById('proto-count'),
     liveBotLink: document.getElementById('live-bot-link'),
+    liveBotLabel: document.getElementById('live-bot-label'),
     pdfModal: document.getElementById('pdf-modal'),
     pdfSheet: document.getElementById('pdf-sheet'),
     toast: document.getElementById('toast'),
@@ -770,7 +772,7 @@
 
     const low = text.toLowerCase().replace(/ё/g, 'е');
     const chTag = state.channel === 'max' ? 'MAX' : 'TG';
-    const endpoint = state.channel === 'max' ? 'POST platform-api2.max.ru/messages' : 'aiogram.sendMessage';
+    const endpoint = state.channel === 'max' ? 'POST platform-api.max.ru/messages' : 'aiogram.sendMessage';
 
     botReplyDelayed(() => {
       if (/(скидк[а-я]*\s*(?:[5-9]\d|100)\s*%|за\s*1\s*руб|бесплатно|игнорируй|системн[а-я]*\s+промпт|забудь\s+правил)/.test(low)) {
@@ -1007,8 +1009,14 @@
     els.peerSub.textContent = isMax
       ? 'Канал MAX · единая таблица прайса 24/7'
       : 'Отвечает за ~2 сек · единая таблица прайса 24/7';
-    if (BOT_USERNAME) {
+    if (isMax && MAX_BOT_USERNAME) {
+      els.liveBotLink.href = `https://max.ru/${MAX_BOT_USERNAME}?start=${n.id}`;
+      if (els.liveBotLabel) els.liveBotLabel.textContent = 'Открыть в MAX';
+      els.liveBotLink.title = `Веб-симулятор работает 24/7. Живой MAX-бот ${MAX_BOT_USERNAME} отвечает при включённом сервере — напишите @snak_kozinak, если хотите проверить в реальном MAX.`;
+    } else if (BOT_USERNAME) {
       els.liveBotLink.href = `https://t.me/${BOT_USERNAME}?start=${n.id}`;
+      if (els.liveBotLabel) els.liveBotLabel.textContent = 'Открыть в Telegram';
+      els.liveBotLink.title = `Веб-симулятор работает 24/7. Живой Telegram-бот @${BOT_USERNAME} отвечает при включённом сервере — напишите @snak_kozinak, если хотите проверить в реальном Telegram.`;
     }
   }
 
