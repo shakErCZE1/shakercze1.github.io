@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-26 15:57",
+    "exported_at": "2026-12-26 17:57",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 183,
+    "total_external_leads": 184,
     "total_hh_vacancies": 277,
-    "total_processed": 675,
+    "total_processed": 676,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 20,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 126,
+      "tg": 127,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 1,
       "tg": 60
     },
-    "latest_event_at": "2026-12-26 15:41",
+    "latest_event_at": "2026-12-26 17:31",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:designwork_vacansii:9748",
+      "source_group": "tg",
+      "source_label": "TG @designwork_vacansii",
+      "title": "3D Motion Designer для образовательной платформы — от $700 Команда ищет моушн-дизайнера для серии ви...",
+      "summary": "3D Motion Designer для образовательной платформы — от $700 Команда ищет моушн-дизайнера для серии видеоуроков о работе с ИИ-сервисами. Зритель должен видеть каждый шаг и суметь самостоятельно повторить его. 🎯 Задачи: — Воссоздава…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/designwork_vacansii/9748",
+      "published_label": "2026-12-26 17:31",
+      "sort_ts": "2026-12-26 17:31",
+      "category": "TG @designwork_vacansii",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:Python_Jbs:1612",
       "source_group": "tg",
@@ -1497,23 +1514,6 @@ window.LIVE_FEED_FALLBACK = {
       "budget_num": 400000,
       "budget_label": "400 000 ₽",
       "url": "https://t.me/program_job/7358",
-      "published_label": "2026-12-19 09:26",
-      "sort_ts": "2026-12-19 09:26",
-      "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7364",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "нужно сделать сайт для салона автомобилей, сколько будет стоить и какие сроки? бюджет 200.000 ➖ ➖ ➖...",
-      "summary": "нужно сделать сайт для салона автомобилей, сколько будет стоить и какие сроки? бюджет 200.000 ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @hetoniko",
-      "budget_num": 200,
-      "budget_label": "200 ₽",
-      "url": "https://t.me/program_job/7364",
       "published_label": "2026-12-19 09:26",
       "sort_ts": "2026-12-19 09:26",
       "category": "TG @program_job",
