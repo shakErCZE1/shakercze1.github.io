@@ -1,0 +1,10 @@
+В каталоге размещены свободные шрифты с полной поддержкой кириллицы и символа рубля (₽)
+для встроенной генерации PDF-смет через ReportLab (работает одинаково на Windows и Linux VPS):
+
+1. IBM Plex Sans (Regular, Medium, Bold)
+   Источник: https://github.com/IBM/plex
+   Лицензия: SIL Open Font License 1.1 (OFL-1.1)
+
+2. JetBrains Mono (Regular, SemiBold)
+   Источник: https://github.com/JetBrains/JetBrainsMono
+   Лицензия: SIL Open Font License 1.1 (OFL-1.1)

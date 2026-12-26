@@ -1,0 +1,17 @@
+[Unit]
+Description=AI Price & Leads Bot (Telegram + MAX)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/ai-price-bot
+EnvironmentFile=/opt/ai-price-bot/.env
+ExecStart=/opt/ai-price-bot/.venv/bin/python main.py
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

@@ -21,3 +21,9 @@ __pycache__/
 .pytest_cache/
 .venv/
 venv/
+
+# Локальные секреты, логи и рабочие данные нового демо-бота
+secrets.json
+*.log
+demos/ai-price-bot/bot/tmp/
+demos/ai-price-bot/bot/data/
