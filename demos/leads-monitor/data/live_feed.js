@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-26 20:57",
+    "exported_at": "2026-12-26 21:27",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 185,
+    "total_external_leads": 186,
     "total_hh_vacancies": 278,
-    "total_processed": 678,
+    "total_processed": 679,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 20,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 128,
+      "tg": 129,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 1,
       "tg": 60
     },
-    "latest_event_at": "2026-12-26 20:40",
+    "latest_event_at": "2026-12-26 21:00",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:freelancce:17254",
+      "source_group": "tg",
+      "source_label": "TG @freelancce",
+      "title": "Монтажёр Reels с навыками работы с ИИ Нужно создавать Reels с помощью нейросетей и автоматизироват...",
+      "summary": "Монтажёр Reels с навыками работы с ИИ Нужно создавать Reels с помощью нейросетей и автоматизировать операции, которые обычно выполняют вручную в CapCut. ✅ Требования: — Умение писать промпты, понимать возможности ИИ-инструментов…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/freelancce/17254",
+      "published_label": "2026-12-26 21:00",
+      "sort_ts": "2026-12-26 21:00",
+      "category": "TG @freelancce",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7465",
       "source_group": "tg",
@@ -1517,23 +1534,6 @@ window.LIVE_FEED_FALLBACK = {
       "budget_num": 0,
       "budget_label": "а и ресурсов",
       "url": "https://t.me/program_job/7353",
-      "published_label": "2026-12-19 09:26",
-      "sort_ts": "2026-12-19 09:26",
-      "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7356",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "!!!Hiring!!!: Web3 Full-Stack Developer -Experience: 1–3 Years -Work Type: 100% Remote -Contract: Pr...",
-      "summary": "!!!Hiring!!!: Web3 Full-Stack Developer -Experience: 1–3 Years -Work Type: 100% Remote -Contract: Project-Based -Required Skills: React, Next.js, Node.js, TypeScript, Solidity, Smart Contracts, Web3.js, Ethers.js, Viem & Blockcha…",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/program_job/7356",
       "published_label": "2026-12-19 09:26",
       "sort_ts": "2026-12-19 09:26",
       "category": "TG @program_job",
