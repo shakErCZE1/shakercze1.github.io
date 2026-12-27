@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-27 15:57",
+    "exported_at": "2026-12-27 17:27",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 188,
+    "total_external_leads": 189,
     "total_hh_vacancies": 279,
-    "total_processed": 682,
+    "total_processed": 683,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@
       "work24": 20,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 131,
+      "tg": 132,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@
       "freelancejob": 1,
       "tg": 60
     },
-    "latest_event_at": "2026-12-27 15:47",
+    "latest_event_at": "2026-12-27 17:01",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:freelancce:17260",
+      "source_group": "tg",
+      "source_label": "TG @freelancce",
+      "title": "Ассистент по внедрению ИИ в маркетинговом агентстве Руководитель агентства и нескольких параллельн...",
+      "summary": "Ассистент по внедрению ИИ в маркетинговом агентстве Руководитель агентства и нескольких параллельных проектов ищет помощника, который будет следить за новыми инструментами ИИ, проверять их на практике и предлагать способы упрости…",
+      "budget_num": 0,
+      "budget_label": "плюс бонусы за внедрения и результа",
+      "url": "https://t.me/freelancce/17260",
+      "published_label": "2026-12-27 17:01",
+      "sort_ts": "2026-12-27 17:01",
+      "category": "TG @freelancce",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7468",
       "source_group": "tg",
@@ -1517,23 +1534,6 @@
       "budget_num": 25000,
       "budget_label": "25 000 ₽",
       "url": "https://t.me/program_job/7349",
-      "published_label": "2026-12-19 09:26",
-      "sort_ts": "2026-12-19 09:26",
-      "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7350",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "#ищу #верстка #редактор #дизайнер PDF Есть готовый PDF мануал к курсу на 130-150 страниц Дизайн и оф...",
-      "summary": "#ищу #верстка #редактор #дизайнер PDF Есть готовый PDF мануал к курсу на 130-150 страниц Дизайн и оформление уже подобрано и сгенерировано с помощью codex Надо доделать дизайн мануала, правильную верстку, оформление пунктов, заго…",
-      "budget_num": 130,
-      "budget_label": "130 ₽",
-      "url": "https://t.me/program_job/7350",
       "published_label": "2026-12-19 09:26",
       "sort_ts": "2026-12-19 09:26",
       "category": "TG @program_job",
