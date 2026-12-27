@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-26 23:57",
+    "exported_at": "2026-12-27 15:57",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 187,
+    "total_external_leads": 188,
     "total_hh_vacancies": 279,
-    "total_processed": 681,
+    "total_processed": 682,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 20,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 130,
+      "tg": 131,
       "other": 3
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 1,
       "tg": 60
     },
-    "latest_event_at": "2026-12-26 22:53",
+    "latest_event_at": "2026-12-27 15:47",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7468",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "Есть работа для разработчик сайта ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @amirkhanc4ik",
+      "summary": "Есть работа для разработчик сайта ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @amirkhanc4ik",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7468",
+      "published_label": "2026-12-27 15:47",
+      "sort_ts": "2026-12-27 15:47",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7466",
       "source_group": "tg",
@@ -1517,23 +1534,6 @@ window.LIVE_FEED_FALLBACK = {
       "budget_num": 130,
       "budget_label": "130 ₽",
       "url": "https://t.me/program_job/7350",
-      "published_label": "2026-12-19 09:26",
-      "sort_ts": "2026-12-19 09:26",
-      "category": "TG @program_job",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7352",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "#ищу #сайт #wordpress Строительной компании нужен лендинг на WordPress. Нужно сверстать одну адаптив...",
-      "summary": "#ищу #сайт #wordpress Строительной компании нужен лендинг на WordPress. Нужно сверстать одну адаптивную страницу, добавить форму заявки и подключить метрику. Макет передадим в Figma. Важно точно сверстать страницу и обеспечить бы…",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/program_job/7352",
       "published_label": "2026-12-19 09:26",
       "sort_ts": "2026-12-19 09:26",
       "category": "TG @program_job",
