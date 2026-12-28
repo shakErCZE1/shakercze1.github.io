@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-28 15:58",
+    "exported_at": "2026-12-28 16:28",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 191,
+    "total_external_leads": 192,
     "total_hh_vacancies": 281,
-    "total_processed": 687,
+    "total_processed": 688,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@
       "work24": 21,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 132,
+      "tg": 133,
       "other": 4
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@
       "freelancejob": 1,
       "tg": 59
     },
-    "latest_event_at": "2026-12-28 00:18",
+    "latest_event_at": "2026-12-28 16:24",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7474",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "#ищу #битрикс24 Спеца который может сделать интеграцию тильда с битрикс 24 Напишите мне ➖ ➖ ➖ ➖ ➖ ➖...",
+      "summary": "#ищу #битрикс24 Спеца который может сделать интеграцию тильда с битрикс 24 Напишите мне ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @gotoflow",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7474",
+      "published_label": "2026-12-28 16:24",
+      "sort_ts": "2026-12-28 16:24",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:w24:41214",
       "source_group": "work24",
@@ -1520,23 +1537,6 @@
       "published_label": "2026-12-19 17:58",
       "sort_ts": "2026-12-19 17:58",
       "category": "Work24",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7372",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "#Верстальщик Строительной компании нужен лендинг на WordPress. Нужно сверстать адаптивную страницу п...",
-      "summary": "#Верстальщик Строительной компании нужен лендинг на WordPress. Нужно сверстать адаптивную страницу по макету Figma, добавить форму заявки, подключить метрику и обеспечить быструю загрузку. Бюджет 30к₽, срок — неделя 📝 @olga_selez…",
-      "budget_num": 30000,
-      "budget_label": "30 000 ₽",
-      "url": "https://t.me/program_job/7372",
-      "published_label": "2026-12-19 17:40",
-      "sort_ts": "2026-12-19 17:40",
-      "category": "TG @program_job",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
