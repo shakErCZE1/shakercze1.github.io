@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-28 16:28",
+    "exported_at": "2026-12-28 16:58",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 192,
+    "total_external_leads": 193,
     "total_hh_vacancies": 281,
-    "total_processed": 688,
+    "total_processed": 689,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@
       "work24": 21,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 133,
+      "tg": 134,
       "other": 4
     },
     "feed_breakdown": {
@@ -28,17 +28,34 @@
       "kwork": 4,
       "hh": 17,
       "fl": 7,
-      "work24": 9,
+      "work24": 8,
       "workspace": 0,
       "freelancejob": 1,
-      "tg": 59
+      "tg": 60
     },
-    "latest_event_at": "2026-12-28 16:24",
+    "latest_event_at": "2026-12-28 16:30",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7476",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "Ищу разработчика сайтов подробности в Личку. ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @Alesey_PS",
+      "summary": "Ищу разработчика сайтов подробности в Личку. ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @Alesey_PS",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7476",
+      "published_label": "2026-12-28 16:30",
+      "sort_ts": "2026-12-28 16:30",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7474",
       "source_group": "tg",
@@ -1520,23 +1537,6 @@
       "published_label": "2026-12-19 19:13",
       "sort_ts": "2026-12-19 19:13",
       "category": "FL.ru",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:w24:39456",
-      "source_group": "work24",
-      "source_label": "Work24",
-      "title": "Все быстро и качественно",
-      "summary": "Открыт 19 Дек в 13:59 Открыт Все быстро и качественно Дизайн в маркетплейсах 6 250 ₽ 19 Дек в 21:55",
-      "budget_num": 6250,
-      "budget_label": "6 250 ₽",
-      "url": "https://work24.ru/order/39456-vse-bystro-i-kachestvenno",
-      "published_label": "2026-12-19 17:58",
-      "sort_ts": "2026-12-19 17:58",
-      "category": "Work24",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
