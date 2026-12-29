@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-29 18:58",
+    "exported_at": "2026-12-29 20:28",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 202,
+    "total_external_leads": 203,
     "total_hh_vacancies": 281,
-    "total_processed": 698,
+    "total_processed": 699,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 22,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 141,
+      "tg": 142,
       "other": 4
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 1,
       "tg": 63
     },
-    "latest_event_at": "2026-12-29 18:49",
+    "latest_event_at": "2026-12-29 20:07",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7498",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "Привет 👋 Ищу разработчика сайта визитки для кафе ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @bigboss1ik",
+      "summary": "Привет 👋 Ищу разработчика сайта визитки для кафе ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @bigboss1ik",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7498",
+      "published_label": "2026-12-29 20:07",
+      "sort_ts": "2026-12-29 20:07",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:Jobs_for_IT:1843",
       "source_group": "tg",
@@ -1520,23 +1537,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-20 21:50",
       "sort_ts": "2026-12-20 21:50",
       "category": "Work24",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:vakansii_it:5420",
-      "source_group": "tg",
-      "source_label": "TG @vakansii_it",
-      "title": "Инженер-программист Компания: ООО \"НПФ БЕРКУТ\" Зарплата: 80 000 – 100 000 ₽ Удалённая работа Требова...",
-      "summary": "Инженер-программист Компания: ООО \"НПФ БЕРКУТ\" Зарплата: 80 000 – 100 000 ₽ Удалённая работа Требования • Высшее или незаконченное высшее техническое образование • Уверенное владение Python 3.x и стандартными библиотеками • Умени…",
-      "budget_num": 80000,
-      "budget_label": "80 000 ₽",
-      "url": "https://t.me/vakansii_it/5420",
-      "published_label": "2026-12-20 21:12",
-      "sort_ts": "2026-12-20 21:12",
-      "category": "TG @vakansii_it",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
