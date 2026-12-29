@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-29 04:28",
+    "exported_at": "2026-12-29 15:28",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 198,
+    "total_external_leads": 199,
     "total_hh_vacancies": 281,
-    "total_processed": 694,
+    "total_processed": 695,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 22,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 137,
+      "tg": 138,
       "other": 4
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@ window.LIVE_FEED_FALLBACK = {
       "freelancejob": 1,
       "tg": 61
     },
-    "latest_event_at": "2026-12-29 04:16",
+    "latest_event_at": "2026-12-29 15:01",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:udafrii:16772",
+      "source_group": "tg",
+      "source_label": "TG @udafrii",
+      "title": "3D-аниматор для роликов по Roblox (Blender) Ищут аниматора для долгосрочного сотрудничества. Коман...",
+      "summary": "3D-аниматор для роликов по Roblox (Blender) Ищут аниматора для долгосрочного сотрудничества. Команда ежедневно передаёт заказы, готовые сценарии, озвучку и технические задания. 🎯 Задачи: — Ставить сцены в Blender, анимировать пер…",
+      "budget_num": 0,
+      "budget_label": "$40–50 за ролик",
+      "url": "https://t.me/udafrii/16772",
+      "published_label": "2026-12-29 15:01",
+      "sort_ts": "2026-12-29 15:01",
+      "category": "TG @udafrii",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7489",
       "source_group": "tg",
@@ -1520,23 +1537,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-20 16:49",
       "sort_ts": "2026-12-20 16:49",
       "category": "FL.ru",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:makingmoney:310",
-      "source_group": "tg",
-      "source_label": "TG @makingmoney",
-      "title": "Morning Money Digest - Sunday, 20 December 2026 Good morning, money makers! ☀️ Here's your Sunday ro...",
-      "summary": "Morning Money Digest - Sunday, 20 December 2026 Good morning, money makers! ☀️ Here's your Sunday roundup — the stories worth your attention before the week kicks off. Side Hustles & Online Income - Thinking about starting a lawn…",
-      "budget_num": 0,
-      "budget_label": "По договорённости",
-      "url": "https://t.me/makingmoney/310",
-      "published_label": "2026-12-20 15:00",
-      "sort_ts": "2026-12-20 15:00",
-      "category": "TG @makingmoney",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
