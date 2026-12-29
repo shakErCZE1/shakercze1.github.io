@@ -1,12 +1,12 @@
 window.LIVE_FEED_FALLBACK = {
   "stats": {
-    "exported_at": "2026-12-29 18:28",
+    "exported_at": "2026-12-29 18:58",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 201,
+    "total_external_leads": 202,
     "total_hh_vacancies": 281,
-    "total_processed": 697,
+    "total_processed": 698,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@ window.LIVE_FEED_FALLBACK = {
       "work24": 22,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 140,
+      "tg": 141,
       "other": 4
     },
     "feed_breakdown": {
@@ -28,17 +28,34 @@ window.LIVE_FEED_FALLBACK = {
       "kwork": 4,
       "hh": 17,
       "fl": 5,
-      "work24": 8,
+      "work24": 7,
       "workspace": 0,
       "freelancejob": 1,
-      "tg": 62
+      "tg": 63
     },
-    "latest_event_at": "2026-12-29 18:11",
+    "latest_event_at": "2026-12-29 18:49",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:Jobs_for_IT:1843",
+      "source_group": "tg",
+      "source_label": "TG @Jobs_for_IT",
+      "title": "#ищу #python #sql #автоматизация Привет! Меня зовут Егор. Ищу удалённую проектную работу, разовые за...",
+      "summary": "#ищу #python #sql #автоматизация Привет! Меня зовут Егор. Ищу удалённую проектную работу, разовые задачи или сотрудничество с командой. Есть опыт бизнес-анализа, Python, SQL, API и интеграций CRM. Интересны задачи по автоматизаци…",
+      "budget_num": 0,
+      "budget_label": "по задаче",
+      "url": "https://t.me/Jobs_for_IT/1843",
+      "published_label": "2026-12-29 18:49",
+      "sort_ts": "2026-12-29 18:49",
+      "category": "TG @Jobs_for_IT",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:program_job:7496",
       "source_group": "tg",
@@ -1520,23 +1537,6 @@ window.LIVE_FEED_FALLBACK = {
       "published_label": "2026-12-20 21:12",
       "sort_ts": "2026-12-20 21:12",
       "category": "TG @vakansii_it",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:w24:40615",
-      "source_group": "work24",
-      "source_label": "Work24",
-      "title": "Карточки товара",
-      "summary": "Открыт 20 Дек в 15:46 Открыт Карточки товара Маркетплейсы 200 ₽ 31 Дек в 23:55",
-      "budget_num": 200,
-      "budget_label": "200 ₽",
-      "url": "https://work24.ru/order/40615-kartochki-tovara",
-      "published_label": "2026-12-20 19:47",
-      "sort_ts": "2026-12-20 19:47",
-      "category": "Work24",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
