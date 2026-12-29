@@ -1,12 +1,12 @@
 {
   "stats": {
-    "exported_at": "2026-12-29 16:28",
+    "exported_at": "2026-12-29 18:28",
     "timezone": "UTC+7",
     "total_kwork_seen": 215,
     "total_kwork_evaluated": 112,
-    "total_external_leads": 200,
+    "total_external_leads": 201,
     "total_hh_vacancies": 281,
-    "total_processed": 696,
+    "total_processed": 697,
     "active_sources_count": 31,
     "tg_channels_count": 25,
     "platforms_count": 6,
@@ -20,7 +20,7 @@
       "work24": 22,
       "workspace": 5,
       "freelancejob": 4,
-      "tg": 139,
+      "tg": 140,
       "other": 4
     },
     "feed_breakdown": {
@@ -33,12 +33,29 @@
       "freelancejob": 1,
       "tg": 62
     },
-    "latest_event_at": "2026-12-29 16:00",
+    "latest_event_at": "2026-12-29 18:11",
     "bot_username": "KworkMonitoriBot",
     "author_tg": "@snak_kozinak",
     "intervals": "25–180 сек"
   },
   "items": [
+    {
+      "id": "ext:tg:program_job:7496",
+      "source_group": "tg",
+      "source_label": "TG @program_job",
+      "title": "Andersen is hiring a Java Developer in Uzbekistan Project: a digital banking SuperApp for a major fi...",
+      "summary": "Andersen is hiring a Java Developer in Uzbekistan Project: a digital banking SuperApp for a major financial institution — secure banking services, payment processing, and seamless system integrations. What you'll do: — Develop, d…",
+      "budget_num": 0,
+      "budget_label": "По договорённости",
+      "url": "https://t.me/program_job/7496",
+      "published_label": "2026-12-29 18:11",
+      "sort_ts": "2026-12-29 18:11",
+      "category": "TG @program_job",
+      "offers_count": null,
+      "hired_percent": null,
+      "fit_score": null,
+      "risk_verdict": ""
+    },
     {
       "id": "ext:tg:designwork_vacansii:9767",
       "source_group": "tg",
@@ -1520,23 +1537,6 @@
       "published_label": "2026-12-20 19:47",
       "sort_ts": "2026-12-20 19:47",
       "category": "Work24",
-      "offers_count": null,
-      "hired_percent": null,
-      "fit_score": null,
-      "risk_verdict": ""
-    },
-    {
-      "id": "ext:tg:program_job:7385",
-      "source_group": "tg",
-      "source_label": "TG @program_job",
-      "title": "Ищу того, кто сделает лендинг, бюджет до 150$, на Тильде. Пишите в лс. ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты:...",
-      "summary": "Ищу того, кто сделает лендинг, бюджет до 150$, на Тильде. Пишите в лс. ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ Контакты: @Lolita184",
-      "budget_num": 150,
-      "budget_label": "150 ₽",
-      "url": "https://t.me/program_job/7385",
-      "published_label": "2026-12-20 18:59",
-      "sort_ts": "2026-12-20 18:59",
-      "category": "TG @program_job",
       "offers_count": null,
       "hired_percent": null,
       "fit_score": null,
